@@ -53,11 +53,11 @@ class InlineResponse4004 implements ArrayAccess
       * @var string[]
       */
     protected static $swaggerTypes = [
-        'correlationId' => 'string',
-        'details' => '\CyberSource\Model\Flex400ErrorResponseDetails[]',
-        'informationLink' => 'string',
+        'submitTimeUtc' => 'string',
+        'status' => 'string',
         'message' => 'string',
-        'reason' => 'string'
+        'reason' => 'string',
+        'details' => '\CyberSource\Model\InlineResponse4004Details[]'
     ];
 
     /**
@@ -65,11 +65,11 @@ class InlineResponse4004 implements ArrayAccess
       * @var string[]
       */
     protected static $swaggerFormats = [
-        'correlationId' => null,
-        'details' => null,
-        'informationLink' => null,
+        'submitTimeUtc' => null,
+        'status' => null,
         'message' => null,
-        'reason' => null
+        'reason' => null,
+        'details' => null
     ];
 
     public static function swaggerTypes()
@@ -87,11 +87,11 @@ class InlineResponse4004 implements ArrayAccess
      * @var string[]
      */
     protected static $attributeMap = [
-        'correlationId' => 'correlationId',
-        'details' => 'details',
-        'informationLink' => 'informationLink',
+        'submitTimeUtc' => 'submitTimeUtc',
+        'status' => 'status',
         'message' => 'message',
-        'reason' => 'reason'
+        'reason' => 'reason',
+        'details' => 'details'
     ];
 
 
@@ -100,11 +100,11 @@ class InlineResponse4004 implements ArrayAccess
      * @var string[]
      */
     protected static $setters = [
-        'correlationId' => 'setCorrelationId',
-        'details' => 'setDetails',
-        'informationLink' => 'setInformationLink',
+        'submitTimeUtc' => 'setSubmitTimeUtc',
+        'status' => 'setStatus',
         'message' => 'setMessage',
-        'reason' => 'setReason'
+        'reason' => 'setReason',
+        'details' => 'setDetails'
     ];
 
 
@@ -113,11 +113,11 @@ class InlineResponse4004 implements ArrayAccess
      * @var string[]
      */
     protected static $getters = [
-        'correlationId' => 'getCorrelationId',
-        'details' => 'getDetails',
-        'informationLink' => 'getInformationLink',
+        'submitTimeUtc' => 'getSubmitTimeUtc',
+        'status' => 'getStatus',
         'message' => 'getMessage',
-        'reason' => 'getReason'
+        'reason' => 'getReason',
+        'details' => 'getDetails'
     ];
 
     public static function attributeMap()
@@ -151,11 +151,11 @@ class InlineResponse4004 implements ArrayAccess
      */
     public function __construct(array $data = null)
     {
-        $this->container['correlationId'] = isset($data['correlationId']) ? $data['correlationId'] : null;
-        $this->container['details'] = isset($data['details']) ? $data['details'] : null;
-        $this->container['informationLink'] = isset($data['informationLink']) ? $data['informationLink'] : null;
+        $this->container['submitTimeUtc'] = isset($data['submitTimeUtc']) ? $data['submitTimeUtc'] : null;
+        $this->container['status'] = isset($data['status']) ? $data['status'] : null;
         $this->container['message'] = isset($data['message']) ? $data['message'] : null;
         $this->container['reason'] = isset($data['reason']) ? $data['reason'] : null;
+        $this->container['details'] = isset($data['details']) ? $data['details'] : null;
     }
 
     /**
@@ -167,12 +167,6 @@ class InlineResponse4004 implements ArrayAccess
     {
         $invalid_properties = [];
 
-        if ($this->container['message'] === null) {
-            $invalid_properties[] = "'message' can't be null";
-        }
-        if ($this->container['reason'] === null) {
-            $invalid_properties[] = "'reason' can't be null";
-        }
         return $invalid_properties;
     }
 
@@ -185,75 +179,48 @@ class InlineResponse4004 implements ArrayAccess
     public function valid()
     {
 
-        if ($this->container['message'] === null) {
-            return false;
-        }
-        if ($this->container['reason'] === null) {
-            return false;
-        }
         return true;
     }
 
 
     /**
-     * Gets correlationId
+     * Gets submitTimeUtc
      * @return string
      */
-    public function getCorrelationId()
+    public function getSubmitTimeUtc()
     {
-        return $this->container['correlationId'];
+        return $this->container['submitTimeUtc'];
     }
 
     /**
-     * Sets correlationId
-     * @param string $correlationId
+     * Sets submitTimeUtc
+     * @param string $submitTimeUtc Time verification was requested  Format: `YYYY-MM-DDThhmmssZ`, where: - `T`:  Separates the date and the time - `Z`:  Indicates Coordinated Universal Time (UTC), also known as Greenwich Mean Time (GMT)  Example:  `2020-01-11T224757Z` equals January 11, 2020, at 22:47:57 (10:47:57 p.m.)
      * @return $this
      */
-    public function setCorrelationId($correlationId)
+    public function setSubmitTimeUtc($submitTimeUtc)
     {
-        $this->container['correlationId'] = $correlationId;
+        $this->container['submitTimeUtc'] = $submitTimeUtc;
 
         return $this;
     }
 
     /**
-     * Gets details
-     * @return \CyberSource\Model\Flex400ErrorResponseDetails[]
-     */
-    public function getDetails()
-    {
-        return $this->container['details'];
-    }
-
-    /**
-     * Sets details
-     * @param \CyberSource\Model\Flex400ErrorResponseDetails[] $details
-     * @return $this
-     */
-    public function setDetails($details)
-    {
-        $this->container['details'] = $details;
-
-        return $this;
-    }
-
-    /**
-     * Gets informationLink
+     * Gets status
      * @return string
      */
-    public function getInformationLink()
+    public function getStatus()
     {
-        return $this->container['informationLink'];
+        return $this->container['status'];
     }
 
     /**
-     * Sets informationLink
-     * @param string $informationLink
+     * Sets status
+     * @param string $status Possible values:   - `INVALID_REQUEST`
      * @return $this
      */
-    public function setInformationLink($informationLink)
+    public function setStatus($status)
     {
-        $this->container['informationLink'] = $informationLink;
+        $this->container['status'] = $status;
 
         return $this;
     }
@@ -269,7 +236,7 @@ class InlineResponse4004 implements ArrayAccess
 
     /**
      * Sets message
-     * @param string $message
+     * @param string $message The detail message related to the status and reason
      * @return $this
      */
     public function setMessage($message)
@@ -290,12 +257,33 @@ class InlineResponse4004 implements ArrayAccess
 
     /**
      * Sets reason
-     * @param string $reason Possible values: - INVALID_APIKEY - INVALID_SHIPPING_INPUT_PARAMS - CAPTURE_CONTEXT_INVALID - CAPTURE_CONTEXT_EXPIRED - SDK_XHR_ERROR - UNIFIEDPAYMENTS_VALIDATION_PARAMS - UNIFIEDPAYMENTS_VALIDATION_FIELDS - UNIFIEDPAYMENT_PAYMENT_PARAMITERS - CREATE_TOKEN_TIMEOUT - CREATE_TOKEN_XHR_ERROR - SHOW_LOAD_CONTAINER_SELECTOR - SHOW_LOAD_INVALID_CONTAINER - SHOW_TOKEN_TIMEOUT - SHOW_TOKEN_XHR_ERROR - SHOW_PAYMENT_TIMEOUT
+     * @param string $reason The reason of the status.  Possible values:   - `INVALID_REQUEST`
      * @return $this
      */
     public function setReason($reason)
     {
         $this->container['reason'] = $reason;
+
+        return $this;
+    }
+
+    /**
+     * Gets details
+     * @return \CyberSource\Model\InlineResponse4004Details[]
+     */
+    public function getDetails()
+    {
+        return $this->container['details'];
+    }
+
+    /**
+     * Sets details
+     * @param \CyberSource\Model\InlineResponse4004Details[] $details
+     * @return $this
+     */
+    public function setDetails($details)
+    {
+        $this->container['details'] = $details;
 
         return $this;
     }

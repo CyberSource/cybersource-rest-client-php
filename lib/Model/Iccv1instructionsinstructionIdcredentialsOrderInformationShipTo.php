@@ -318,7 +318,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo implements
 
     /**
      * Sets district
-     * @param string $district Name of the business; Name of the community; c/o Name etc. Notes - Shipping Address - The final recipient's name will be captured  in deliveryContacts field. Billing Address - The Card Holder or Consumer Name will be recorded as part of Card or Order Information.
+     * @param string $district (Optional) Name of the business; Name of the community; c/o Name etc. Notes - Shipping Address - The final recipient's name will be captured  in deliveryContacts field. Billing Address - The Card Holder or Consumer Name will be recorded as part of Card or Order Information.
      * @return $this
      */
     public function setDistrict($district)
@@ -360,7 +360,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo implements
 
     /**
      * Sets address2
-     * @param string $address2 Address line 2.
+     * @param string $address2 (Optional) Address line 2.
      * @return $this
      */
     public function setAddress2($address2)
@@ -381,7 +381,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo implements
 
     /**
      * Sets address3
-     * @param string $address3 Address line 3.
+     * @param string $address3 (Optional) Address line 3.
      * @return $this
      */
     public function setAddress3($address3)
@@ -444,7 +444,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo implements
 
     /**
      * Sets country
-     * @param string $country Address country code ISO 3166-1 alpha-2 country code.
+     * @param string $country (Required) Address country code ISO 3166-1 alpha-2 country code.
      * @return $this
      */
     public function setCountry($country)
@@ -465,7 +465,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo implements
 
     /**
      * Sets postalCode
-     * @param string $postalCode Address zip/postal code Conditionality - When used with the DPA Registration operation in th Management Service APIs  at least one of the following is required.   - both city and state   - zip Required if this is a shipping address in a valid format for the country and has a postal code or zip code
+     * @param string $postalCode (Conditional) Address zip/postal code Conditionality - When used with the DPA Registration operation in th Management Service APIs  at least one of the following is required.   - both city and state   - zip Required if this is a shipping address in a valid format for the country and has a postal code or zip code
      * @return $this
      */
     public function setPostalCode($postalCode)
@@ -486,7 +486,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo implements
 
     /**
      * Sets createTime
-     * @param string $createTime Date and time the address was created. UTC time in Unix epoch format.
+     * @param string $createTime (Optional) Date and time the address was created. UTC time in Unix epoch format.
      * @return $this
      */
     public function setCreateTime($createTime)
@@ -507,7 +507,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo implements
 
     /**
      * Sets lastUsedTime
-     * @param string $lastUsedTime Date and time the address was last used. UTC time in Unix epoch format.
+     * @param string $lastUsedTime (Optional) Date and time the address was last used. UTC time in Unix epoch format.
      * @return $this
      */
     public function setLastUsedTime($lastUsedTime)
@@ -528,7 +528,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo implements
 
     /**
      * Sets firstName
-     * @param string $firstName First name of the recipient.
+     * @param string $firstName (Optional) First name of the recipient.
      * @return $this
      */
     public function setFirstName($firstName)
@@ -549,7 +549,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo implements
 
     /**
      * Sets middleName
-     * @param string $middleName Middle name of the recipient.
+     * @param string $middleName (Optional) Middle name of the recipient.
      * @return $this
      */
     public function setMiddleName($middleName)
@@ -570,7 +570,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo implements
 
     /**
      * Sets lastName
-     * @param string $lastName Last name of the recipient.
+     * @param string $lastName (Optional) Last name of the recipient.
      * @return $this
      */
     public function setLastName($lastName)
@@ -591,7 +591,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo implements
 
     /**
      * Sets email
-     * @param string $email Consumer-provided email address.
+     * @param string $email (Optional) Consumer-provided email address.
      * @return $this
      */
     public function setEmail($email)
@@ -612,7 +612,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo implements
 
     /**
      * Sets countryCallingCode
-     * @param string $countryCallingCode Phone number country code as defined by the International Telecommunication Union.
+     * @param string $countryCallingCode (Required) Phone number country code as defined by the International Telecommunication Union.
      * @return $this
      */
     public function setCountryCallingCode($countryCallingCode)
@@ -633,7 +633,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo implements
 
     /**
      * Sets phoneNumber
-     * @param string $phoneNumber Phone number without country code.
+     * @param string $phoneNumber (Required) Phone number without country code.
      * @return $this
      */
     public function setPhoneNumber($phoneNumber)
@@ -654,7 +654,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo implements
 
     /**
      * Sets numberIsVoiceOnly
-     * @param bool $numberIsVoiceOnly Indicates that the phone number provided is not capable of receiving text messages.
+     * @param bool $numberIsVoiceOnly (Optional) Indicates that the phone number provided is not capable of receiving text messages.
      * @return $this
      */
     public function setNumberIsVoiceOnly($numberIsVoiceOnly)
@@ -675,7 +675,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo implements
 
     /**
      * Sets instructions
-     * @param string $instructions Consumer-provided delivery instructions.
+     * @param string $instructions (Optional) Consumer-provided delivery instructions.
      * @return $this
      */
     public function setInstructions($instructions)

@@ -34,7 +34,7 @@ use \ArrayAccess;
  * Iccv1tokensPaymentInformation Class Doc Comment
  *
  * @category    Class
- * @description Payment Information data. References the tokenized payment card to use for this transaction. At least one of customer, paymentInstrument, or instrumentIdentifier must be provided. The instrumentIdentifier is the most commonly used reference. If you have a TMS instrument identifier, provide it in instrumentIdentifier.id.
+ * @description Payment Information data. References the tokenized payment card to use for this transaction. At least one of customer, paymentInstrument, instrumentIdentifier, or tokenizedCard must be provided. The instrumentIdentifier is the most commonly used reference. If you have a TMS instrument identifier, provide it in instrumentIdentifier.id.
  * @package     CyberSource
  * @author      Swagger Codegen team
  * @link        https://github.com/swagger-api/swagger-codegen
@@ -56,7 +56,8 @@ class Iccv1tokensPaymentInformation implements ArrayAccess
     protected static $swaggerTypes = [
         'customer' => '\CyberSource\Model\Iccv1tokensPaymentInformationCustomer',
         'paymentInstrument' => '\CyberSource\Model\Iccv1tokensPaymentInformationPaymentInstrument',
-        'instrumentIdentifier' => '\CyberSource\Model\Iccv1tokensPaymentInformationInstrumentIdentifier'
+        'instrumentIdentifier' => '\CyberSource\Model\Iccv1tokensPaymentInformationInstrumentIdentifier',
+        'tokenizedCard' => '\CyberSource\Model\Iccv1tokensPaymentInformationTokenizedCard'
     ];
 
     /**
@@ -66,7 +67,8 @@ class Iccv1tokensPaymentInformation implements ArrayAccess
     protected static $swaggerFormats = [
         'customer' => null,
         'paymentInstrument' => null,
-        'instrumentIdentifier' => null
+        'instrumentIdentifier' => null,
+        'tokenizedCard' => null
     ];
 
     public static function swaggerTypes()
@@ -86,7 +88,8 @@ class Iccv1tokensPaymentInformation implements ArrayAccess
     protected static $attributeMap = [
         'customer' => 'customer',
         'paymentInstrument' => 'paymentInstrument',
-        'instrumentIdentifier' => 'instrumentIdentifier'
+        'instrumentIdentifier' => 'instrumentIdentifier',
+        'tokenizedCard' => 'tokenizedCard'
     ];
 
 
@@ -97,7 +100,8 @@ class Iccv1tokensPaymentInformation implements ArrayAccess
     protected static $setters = [
         'customer' => 'setCustomer',
         'paymentInstrument' => 'setPaymentInstrument',
-        'instrumentIdentifier' => 'setInstrumentIdentifier'
+        'instrumentIdentifier' => 'setInstrumentIdentifier',
+        'tokenizedCard' => 'setTokenizedCard'
     ];
 
 
@@ -108,7 +112,8 @@ class Iccv1tokensPaymentInformation implements ArrayAccess
     protected static $getters = [
         'customer' => 'getCustomer',
         'paymentInstrument' => 'getPaymentInstrument',
-        'instrumentIdentifier' => 'getInstrumentIdentifier'
+        'instrumentIdentifier' => 'getInstrumentIdentifier',
+        'tokenizedCard' => 'getTokenizedCard'
     ];
 
     public static function attributeMap()
@@ -145,6 +150,7 @@ class Iccv1tokensPaymentInformation implements ArrayAccess
         $this->container['customer'] = isset($data['customer']) ? $data['customer'] : null;
         $this->container['paymentInstrument'] = isset($data['paymentInstrument']) ? $data['paymentInstrument'] : null;
         $this->container['instrumentIdentifier'] = isset($data['instrumentIdentifier']) ? $data['instrumentIdentifier'] : null;
+        $this->container['tokenizedCard'] = isset($data['tokenizedCard']) ? $data['tokenizedCard'] : null;
     }
 
     /**
@@ -156,9 +162,6 @@ class Iccv1tokensPaymentInformation implements ArrayAccess
     {
         $invalid_properties = [];
 
-        if ($this->container['instrumentIdentifier'] === null) {
-            $invalid_properties[] = "'instrumentIdentifier' can't be null";
-        }
         return $invalid_properties;
     }
 
@@ -171,9 +174,6 @@ class Iccv1tokensPaymentInformation implements ArrayAccess
     public function valid()
     {
 
-        if ($this->container['instrumentIdentifier'] === null) {
-            return false;
-        }
         return true;
     }
 
@@ -237,6 +237,27 @@ class Iccv1tokensPaymentInformation implements ArrayAccess
     public function setInstrumentIdentifier($instrumentIdentifier)
     {
         $this->container['instrumentIdentifier'] = $instrumentIdentifier;
+
+        return $this;
+    }
+
+    /**
+     * Gets tokenizedCard
+     * @return \CyberSource\Model\Iccv1tokensPaymentInformationTokenizedCard
+     */
+    public function getTokenizedCard()
+    {
+        return $this->container['tokenizedCard'];
+    }
+
+    /**
+     * Sets tokenizedCard
+     * @param \CyberSource\Model\Iccv1tokensPaymentInformationTokenizedCard $tokenizedCard
+     * @return $this
+     */
+    public function setTokenizedCard($tokenizedCard)
+    {
+        $this->container['tokenizedCard'] = $tokenizedCard;
 
         return $this;
     }

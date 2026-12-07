@@ -34,7 +34,7 @@ use \ArrayAccess;
  * Iccv1instructionsinstructionIdconfirmationsMerchantInformation Class Doc Comment
  *
  * @category    Class
- * @description Merchant Information data
+ * @description (Optional) Merchant Information data
  * @package     CyberSource
  * @author      Swagger Codegen team
  * @link        https://github.com/swagger-api/swagger-codegen
@@ -56,7 +56,8 @@ class Iccv1instructionsinstructionIdconfirmationsMerchantInformation implements 
     protected static $swaggerTypes = [
         'merchantId' => 'string',
         'merchantName' => 'string',
-        'categoryCode' => 'string'
+        'categoryCode' => 'string',
+        'merchantDescriptor' => '\CyberSource\Model\Iccv1instructionsinstructionIdconfirmationsMerchantInformationMerchantDescriptor'
     ];
 
     /**
@@ -66,7 +67,8 @@ class Iccv1instructionsinstructionIdconfirmationsMerchantInformation implements 
     protected static $swaggerFormats = [
         'merchantId' => null,
         'merchantName' => null,
-        'categoryCode' => null
+        'categoryCode' => null,
+        'merchantDescriptor' => null
     ];
 
     public static function swaggerTypes()
@@ -86,7 +88,8 @@ class Iccv1instructionsinstructionIdconfirmationsMerchantInformation implements 
     protected static $attributeMap = [
         'merchantId' => 'merchantId',
         'merchantName' => 'merchantName',
-        'categoryCode' => 'categoryCode'
+        'categoryCode' => 'categoryCode',
+        'merchantDescriptor' => 'merchantDescriptor'
     ];
 
 
@@ -97,7 +100,8 @@ class Iccv1instructionsinstructionIdconfirmationsMerchantInformation implements 
     protected static $setters = [
         'merchantId' => 'setMerchantId',
         'merchantName' => 'setMerchantName',
-        'categoryCode' => 'setCategoryCode'
+        'categoryCode' => 'setCategoryCode',
+        'merchantDescriptor' => 'setMerchantDescriptor'
     ];
 
 
@@ -108,7 +112,8 @@ class Iccv1instructionsinstructionIdconfirmationsMerchantInformation implements 
     protected static $getters = [
         'merchantId' => 'getMerchantId',
         'merchantName' => 'getMerchantName',
-        'categoryCode' => 'getCategoryCode'
+        'categoryCode' => 'getCategoryCode',
+        'merchantDescriptor' => 'getMerchantDescriptor'
     ];
 
     public static function attributeMap()
@@ -145,6 +150,7 @@ class Iccv1instructionsinstructionIdconfirmationsMerchantInformation implements 
         $this->container['merchantId'] = isset($data['merchantId']) ? $data['merchantId'] : null;
         $this->container['merchantName'] = isset($data['merchantName']) ? $data['merchantName'] : null;
         $this->container['categoryCode'] = isset($data['categoryCode']) ? $data['categoryCode'] : null;
+        $this->container['merchantDescriptor'] = isset($data['merchantDescriptor']) ? $data['merchantDescriptor'] : null;
     }
 
     /**
@@ -183,7 +189,7 @@ class Iccv1instructionsinstructionIdconfirmationsMerchantInformation implements 
 
     /**
      * Sets merchantId
-     * @param string $merchantId Reference identifier of the Merchant
+     * @param string $merchantId (Optional) Reference identifier of the Merchant
      * @return $this
      */
     public function setMerchantId($merchantId)
@@ -204,7 +210,7 @@ class Iccv1instructionsinstructionIdconfirmationsMerchantInformation implements 
 
     /**
      * Sets merchantName
-     * @param string $merchantName Merchant name
+     * @param string $merchantName (Optional) Merchant name
      * @return $this
      */
     public function setMerchantName($merchantName)
@@ -225,12 +231,33 @@ class Iccv1instructionsinstructionIdconfirmationsMerchantInformation implements 
 
     /**
      * Sets categoryCode
-     * @param string $categoryCode Merchant Category Code (MCC). Describes the merchant's type of business, product or service
+     * @param string $categoryCode (Optional) Merchant Category Code (MCC). Describes the merchant's type of business, product or service. Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setCategoryCode($categoryCode)
     {
         $this->container['categoryCode'] = $categoryCode;
+
+        return $this;
+    }
+
+    /**
+     * Gets merchantDescriptor
+     * @return \CyberSource\Model\Iccv1instructionsinstructionIdconfirmationsMerchantInformationMerchantDescriptor
+     */
+    public function getMerchantDescriptor()
+    {
+        return $this->container['merchantDescriptor'];
+    }
+
+    /**
+     * Sets merchantDescriptor
+     * @param \CyberSource\Model\Iccv1instructionsinstructionIdconfirmationsMerchantInformationMerchantDescriptor $merchantDescriptor
+     * @return $this
+     */
+    public function setMerchantDescriptor($merchantDescriptor)
+    {
+        $this->container['merchantDescriptor'] = $merchantDescriptor;
 
         return $this;
     }

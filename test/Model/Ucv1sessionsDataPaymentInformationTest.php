@@ -82,4 +82,11 @@ class Ucv1sessionsDataPaymentInformationTest extends \PHPUnit\Framework\TestCase
     public function testPropertyCard()
     {
     }
+
+    /**
+     * Test attribute "eWallet"
+     */
+    public function testPropertyEWallet()
+    {
+    }
 }

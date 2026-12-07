@@ -34,7 +34,7 @@ use \ArrayAccess;
  * Iccv1tokensBillTo Class Doc Comment
  *
  * @category    Class
- * @description Consumer billing information.  Required during card enrollment to identify the cardholder.
+ * @description Consumer billing information.  Required during card enrollment to identify the cardholder. Only accepted on Enroll a card; the purchase-intent operations do not accept billTo.
  * @package     CyberSource
  * @author      Swagger Codegen team
  * @link        https://github.com/swagger-api/swagger-codegen
@@ -231,7 +231,7 @@ class Iccv1tokensBillTo implements ArrayAccess
 
     /**
      * Sets firstName
-     * @param string $firstName Consumer-provided first name.
+     * @param string $firstName (Optional) Consumer-provided first name.
      * @return $this
      */
     public function setFirstName($firstName)
@@ -252,7 +252,7 @@ class Iccv1tokensBillTo implements ArrayAccess
 
     /**
      * Sets lastName
-     * @param string $lastName Consumer-provided last name.
+     * @param string $lastName (Optional) Consumer-provided last name.
      * @return $this
      */
     public function setLastName($lastName)
@@ -273,7 +273,7 @@ class Iccv1tokensBillTo implements ArrayAccess
 
     /**
      * Sets fullName
-     * @param string $fullName Consumer-provided full name.
+     * @param string $fullName (Optional) Consumer-provided full name.
      * @return $this
      */
     public function setFullName($fullName)
@@ -294,7 +294,7 @@ class Iccv1tokensBillTo implements ArrayAccess
 
     /**
      * Sets email
-     * @param string $email Consumer-provided email address.
+     * @param string $email (Optional) Consumer-provided email address.
      * @return $this
      */
     public function setEmail($email)
@@ -315,7 +315,7 @@ class Iccv1tokensBillTo implements ArrayAccess
 
     /**
      * Sets countryCallingCode
-     * @param string $countryCallingCode Phone number country code as defined by the International Telecommunication Union.
+     * @param string $countryCallingCode (Required) Phone number country code as defined by the International Telecommunication Union.
      * @return $this
      */
     public function setCountryCallingCode($countryCallingCode)
@@ -336,7 +336,7 @@ class Iccv1tokensBillTo implements ArrayAccess
 
     /**
      * Sets phoneNumber
-     * @param string $phoneNumber Phone number without country code.
+     * @param string $phoneNumber (Required) Phone number without country code.
      * @return $this
      */
     public function setPhoneNumber($phoneNumber)
@@ -357,7 +357,7 @@ class Iccv1tokensBillTo implements ArrayAccess
 
     /**
      * Sets numberIsVoiceOnly
-     * @param bool $numberIsVoiceOnly Indicates that the phone number provided is not capable of receiving text messages.
+     * @param bool $numberIsVoiceOnly (Optional) Indicates that the phone number provided is not capable of receiving text messages.
      * @return $this
      */
     public function setNumberIsVoiceOnly($numberIsVoiceOnly)
@@ -378,7 +378,7 @@ class Iccv1tokensBillTo implements ArrayAccess
 
     /**
      * Sets country
-     * @param string $country Consumer-provided country code. ISO 3166-1 alpha-2 country code.
+     * @param string $country (Required) Consumer-provided country code. ISO 3166-1 alpha-2 country code.
      * @return $this
      */
     public function setCountry($country)

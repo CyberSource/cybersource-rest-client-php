@@ -243,7 +243,7 @@ class Iccv1instructionsMandates implements ArrayAccess
 
     /**
      * Sets mandateId
-     * @param string $mandateId Unique identifier with in the context of a purchase-intent for the mandate.   Assigned by Partner. Id shall not be reused when a mandate is updated/deleted.
+     * @param string $mandateId (Required) Unique identifier with in the context of a purchase-intent for the mandate.   Assigned by Partner. Id shall not be reused when a mandate is updated/deleted.   The service does not check for reuse, so your integration must generate a new mandateId for each new or changed mandate.
      * @return $this
      */
     public function setMandateId($mandateId)
@@ -264,7 +264,7 @@ class Iccv1instructionsMandates implements ArrayAccess
 
     /**
      * Sets preferredMerchantName
-     * @param string $preferredMerchantName User merchant preference.
+     * @param string $preferredMerchantName (Optional) User merchant preference.
      * @return $this
      */
     public function setPreferredMerchantName($preferredMerchantName)
@@ -285,7 +285,7 @@ class Iccv1instructionsMandates implements ArrayAccess
 
     /**
      * Sets merchantCategory
-     * @param string $merchantCategory Merchant category Description.
+     * @param string $merchantCategory (Optional) Merchant category Description.
      * @return $this
      */
     public function setMerchantCategory($merchantCategory)
@@ -306,7 +306,7 @@ class Iccv1instructionsMandates implements ArrayAccess
 
     /**
      * Sets merchantCategoryCode
-     * @param string $merchantCategoryCode Merchant category Code. Once it is checked, it has to be valid merchant category code. Ex:\" 5311\"
+     * @param string $merchantCategoryCode (Optional) Merchant category Code. Once it is checked, it has to be valid merchant category code. Ex:\" 5311\"
      * @return $this
      */
     public function setMerchantCategoryCode($merchantCategoryCode)
@@ -369,7 +369,7 @@ class Iccv1instructionsMandates implements ArrayAccess
 
     /**
      * Sets effectiveUntilTime
-     * @param string $effectiveUntilTime UTC time in Unix epoch format.
+     * @param string $effectiveUntilTime (Required) UTC time in Unix epoch seconds, maximum 12 characters. The maximum allowed duration varies by region.   Must be a future time when you initiate or update a purchase intent. If it is in the past, the request is rejected with HTTP 400 and the message \"effectiveUntilTime must be a future time\"; send a future value and retry.   Once this time passes, retrieving payment credentials for the purchase intent returns a DECLINED status; create a new purchase intent.
      * @return $this
      */
     public function setEffectiveUntilTime($effectiveUntilTime)
@@ -390,7 +390,7 @@ class Iccv1instructionsMandates implements ArrayAccess
 
     /**
      * Sets quantity
-     * @param string $quantity Quantity of the product.
+     * @param string $quantity (Optional) Quantity of the product.
      * @return $this
      */
     public function setQuantity($quantity)
@@ -411,7 +411,7 @@ class Iccv1instructionsMandates implements ArrayAccess
 
     /**
      * Sets description
-     * @param string $description Description of the product.
+     * @param string $description (Required) Description of the product.
      * @return $this
      */
     public function setDescription($description)

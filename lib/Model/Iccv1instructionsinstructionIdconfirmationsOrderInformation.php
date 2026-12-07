@@ -34,6 +34,7 @@ use \ArrayAccess;
  * Iccv1instructionsinstructionIdconfirmationsOrderInformation Class Doc Comment
  *
  * @category    Class
+ * @description (Conditional) Required (with amountDetail) for purchase intents created with Credentials for instruction; optional for other purchase intents.
  * @package     CyberSource
  * @author      Swagger Codegen team
  * @link        https://github.com/swagger-api/swagger-codegen
@@ -197,6 +198,9 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation implements Arr
     {
         $invalid_properties = [];
 
+        if ($this->container['amountDetail'] === null) {
+            $invalid_properties[] = "'amountDetail' can't be null";
+        }
         return $invalid_properties;
     }
 
@@ -209,6 +213,9 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation implements Arr
     public function valid()
     {
 
+        if ($this->container['amountDetail'] === null) {
+            return false;
+        }
         return true;
     }
 
@@ -224,7 +231,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation implements Arr
 
     /**
      * Sets orderId
-     * @param string $orderId Unique identifier for the order
+     * @param string $orderId (Optional) Unique identifier for the order. Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setOrderId($orderId)
@@ -245,7 +252,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation implements Arr
 
     /**
      * Sets orderStatus
-     * @param string $orderStatus Status of the order
+     * @param string $orderStatus (Optional) Status of the order. Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setOrderStatus($orderStatus)
@@ -266,7 +273,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation implements Arr
 
     /**
      * Sets orderDate
-     * @param string $orderDate Order date (UTC time in Epoch format)
+     * @param string $orderDate (Optional) Order date (UTC time in Epoch format). Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setOrderDate($orderDate)
@@ -287,7 +294,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation implements Arr
 
     /**
      * Sets expectedDeliveryDate
-     * @param string $expectedDeliveryDate Expected delivery date for the order (UTC time in Epoch format)
+     * @param string $expectedDeliveryDate (Optional) Expected delivery date for the order (UTC time in Epoch format). Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setExpectedDeliveryDate($expectedDeliveryDate)
@@ -371,7 +378,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation implements Arr
 
     /**
      * Sets trackingId
-     * @param string $trackingId Tracking ID for the shipment
+     * @param string $trackingId (Optional) Tracking ID for the shipment. Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setTrackingId($trackingId)
@@ -392,7 +399,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation implements Arr
 
     /**
      * Sets carrier
-     * @param string $carrier Shipping carrier or provider
+     * @param string $carrier (Optional) Shipping carrier or provider. Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setCarrier($carrier)
@@ -413,7 +420,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation implements Arr
 
     /**
      * Sets lineItems
-     * @param \CyberSource\Model\Iccv1instructionsinstructionIdcredentialsOrderInformationLineItems[] $lineItems
+     * @param \CyberSource\Model\Iccv1instructionsinstructionIdcredentialsOrderInformationLineItems[] $lineItems (Optional) Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setLineItems($lineItems)

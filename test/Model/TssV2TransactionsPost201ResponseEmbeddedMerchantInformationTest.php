@@ -82,4 +82,11 @@ class TssV2TransactionsPost201ResponseEmbeddedMerchantInformationTest extends \P
     public function testPropertyResellerId()
     {
     }
+
+    /**
+     * Test attribute "acquirerId"
+     */
+    public function testPropertyAcquirerId()
+    {
+    }
 }

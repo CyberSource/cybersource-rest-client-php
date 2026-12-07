@@ -34,7 +34,7 @@ use \ArrayAccess;
  * IccShippingDetails Class Doc Comment
  *
  * @category    Class
- * @description Shipping Details data.
+ * @description (Optional) Ignored for purchase intents created with Credentials for instruction.
  * @package     CyberSource
  * @author      Swagger Codegen team
  * @link        https://github.com/swagger-api/swagger-codegen
@@ -171,7 +171,7 @@ class IccShippingDetails implements ArrayAccess
 
     /**
      * Sets shippingMethod
-     * @param string $shippingMethod Method of shipping (e.g., Standard, Express)
+     * @param string $shippingMethod (Optional) Method of shipping (e.g., Standard, Express)
      * @return $this
      */
     public function setShippingMethod($shippingMethod)

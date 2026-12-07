@@ -32,7 +32,7 @@ namespace CyberSource;
  * Iccv1instructionsinstructionIdcredentialsOrderInformationTest Class Doc Comment
  *
  * @category    Class */
-// * @description Order information.
+// * @description (Required) Order information for this transaction.
 /**
  * @package     CyberSource
  * @author      Swagger Codegen team

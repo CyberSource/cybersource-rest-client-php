@@ -55,6 +55,7 @@ class AgenticCardEnrollmentResponse202 implements ArrayAccess
     protected static $swaggerTypes = [
         'clientCorrelationId' => 'string',
         'status' => 'string',
+        'tokenizedCardId' => 'string',
         'pendingEvents' => 'string[]'
     ];
 
@@ -65,6 +66,7 @@ class AgenticCardEnrollmentResponse202 implements ArrayAccess
     protected static $swaggerFormats = [
         'clientCorrelationId' => null,
         'status' => null,
+        'tokenizedCardId' => null,
         'pendingEvents' => null
     ];
 
@@ -85,6 +87,7 @@ class AgenticCardEnrollmentResponse202 implements ArrayAccess
     protected static $attributeMap = [
         'clientCorrelationId' => 'clientCorrelationId',
         'status' => 'status',
+        'tokenizedCardId' => 'tokenizedCardId',
         'pendingEvents' => 'pendingEvents'
     ];
 
@@ -96,6 +99,7 @@ class AgenticCardEnrollmentResponse202 implements ArrayAccess
     protected static $setters = [
         'clientCorrelationId' => 'setClientCorrelationId',
         'status' => 'setStatus',
+        'tokenizedCardId' => 'setTokenizedCardId',
         'pendingEvents' => 'setPendingEvents'
     ];
 
@@ -107,6 +111,7 @@ class AgenticCardEnrollmentResponse202 implements ArrayAccess
     protected static $getters = [
         'clientCorrelationId' => 'getClientCorrelationId',
         'status' => 'getStatus',
+        'tokenizedCardId' => 'getTokenizedCardId',
         'pendingEvents' => 'getPendingEvents'
     ];
 
@@ -143,6 +148,7 @@ class AgenticCardEnrollmentResponse202 implements ArrayAccess
     {
         $this->container['clientCorrelationId'] = isset($data['clientCorrelationId']) ? $data['clientCorrelationId'] : null;
         $this->container['status'] = isset($data['status']) ? $data['status'] : null;
+        $this->container['tokenizedCardId'] = isset($data['tokenizedCardId']) ? $data['tokenizedCardId'] : null;
         $this->container['pendingEvents'] = isset($data['pendingEvents']) ? $data['pendingEvents'] : null;
     }
 
@@ -209,12 +215,33 @@ class AgenticCardEnrollmentResponse202 implements ArrayAccess
 
     /**
      * Sets status
-     * @param string $status Enrollment status.
+     * @param string $status Enrollment status.   Possible values:   - `PENDING` - enrollment is not yet complete. Complete the authentication flow indicated by `pendingEvents` (for example, a Passkey assertion) to finish enrollment.   - `EXPIRED` - the enrollment attempt is no longer usable. Re-enroll the card.   - `CANCELLED` - the enrollment attempt was cancelled. Re-enroll the card.
      * @return $this
      */
     public function setStatus($status)
     {
         $this->container['status'] = $status;
+
+        return $this;
+    }
+
+    /**
+     * Gets tokenizedCardId
+     * @return string
+     */
+    public function getTokenizedCardId()
+    {
+        return $this->container['tokenizedCardId'];
+    }
+
+    /**
+     * Sets tokenizedCardId
+     * @param string $tokenizedCardId Resolved tokenizedCardId when the enroll request used paymentInformation.transientToken. Not present when the request used another payment reference. Use this value as paymentInformation.tokenizedCard.id in subsequent purchase-intent and credential operations.
+     * @return $this
+     */
+    public function setTokenizedCardId($tokenizedCardId)
+    {
+        $this->container['tokenizedCardId'] = $tokenizedCardId;
 
         return $this;
     }
@@ -230,7 +257,7 @@ class AgenticCardEnrollmentResponse202 implements ArrayAccess
 
     /**
      * Sets pendingEvents
-     * @param string[] $pendingEvents Set of events that are pending completion.
+     * @param string[] $pendingEvents Set of events that are pending completion.   Possible values:   - `PENDING_CARDHOLDER_AUTHENTICATION` - complete cardholder authentication (for example, a Passkey assertion) to finish enrollment.
      * @return $this
      */
     public function setPendingEvents($pendingEvents)

@@ -53,7 +53,7 @@ class TssV2TransactionsPost201ResponseEmbedded implements ArrayAccess
       * @var string[]
       */
     protected static $swaggerTypes = [
-        'transactionSummaries' => '\CyberSource\Model\TssV2TransactionsPost201ResponseEmbeddedTransactionSummaries[]'
+        'transactionSummaries' => '\CyberSource\Model\TransactionSummaries[]'
     ];
 
     /**
@@ -161,7 +161,7 @@ class TssV2TransactionsPost201ResponseEmbedded implements ArrayAccess
 
     /**
      * Gets transactionSummaries
-     * @return \CyberSource\Model\TssV2TransactionsPost201ResponseEmbeddedTransactionSummaries[]
+     * @return \CyberSource\Model\TransactionSummaries[]
      */
     public function getTransactionSummaries()
     {
@@ -170,7 +170,7 @@ class TssV2TransactionsPost201ResponseEmbedded implements ArrayAccess
 
     /**
      * Sets transactionSummaries
-     * @param \CyberSource\Model\TssV2TransactionsPost201ResponseEmbeddedTransactionSummaries[] $transactionSummaries transaction search summary
+     * @param \CyberSource\Model\TransactionSummaries[] $transactionSummaries transaction search summary
      * @return $this
      */
     public function setTransactionSummaries($transactionSummaries)

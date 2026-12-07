@@ -64,7 +64,10 @@ class Ucv1sessionsDataOrderInformationAmountDetails implements ArrayAccess
         'subTotalAmount' => 'string',
         'serviceFeeAmount' => 'string',
         'taxAmount' => 'string',
-        'taxDetails' => '\CyberSource\Model\Ucv1sessionsDataOrderInformationAmountDetailsTaxDetails[]'
+        'taxDetails' => '\CyberSource\Model\Ucv1sessionsDataOrderInformationAmountDetailsTaxDetails[]',
+        'insuranceAmount' => 'string',
+        'exchangeRate' => 'string',
+        'exchangeRateTimeStamp' => 'string'
     ];
 
     /**
@@ -83,7 +86,10 @@ class Ucv1sessionsDataOrderInformationAmountDetails implements ArrayAccess
         'subTotalAmount' => null,
         'serviceFeeAmount' => null,
         'taxAmount' => null,
-        'taxDetails' => null
+        'taxDetails' => null,
+        'insuranceAmount' => null,
+        'exchangeRate' => null,
+        'exchangeRateTimeStamp' => null
     ];
 
     public static function swaggerTypes()
@@ -112,7 +118,10 @@ class Ucv1sessionsDataOrderInformationAmountDetails implements ArrayAccess
         'subTotalAmount' => 'subTotalAmount',
         'serviceFeeAmount' => 'serviceFeeAmount',
         'taxAmount' => 'taxAmount',
-        'taxDetails' => 'taxDetails'
+        'taxDetails' => 'taxDetails',
+        'insuranceAmount' => 'insuranceAmount',
+        'exchangeRate' => 'exchangeRate',
+        'exchangeRateTimeStamp' => 'exchangeRateTimeStamp'
     ];
 
 
@@ -132,7 +141,10 @@ class Ucv1sessionsDataOrderInformationAmountDetails implements ArrayAccess
         'subTotalAmount' => 'setSubTotalAmount',
         'serviceFeeAmount' => 'setServiceFeeAmount',
         'taxAmount' => 'setTaxAmount',
-        'taxDetails' => 'setTaxDetails'
+        'taxDetails' => 'setTaxDetails',
+        'insuranceAmount' => 'setInsuranceAmount',
+        'exchangeRate' => 'setExchangeRate',
+        'exchangeRateTimeStamp' => 'setExchangeRateTimeStamp'
     ];
 
 
@@ -152,7 +164,10 @@ class Ucv1sessionsDataOrderInformationAmountDetails implements ArrayAccess
         'subTotalAmount' => 'getSubTotalAmount',
         'serviceFeeAmount' => 'getServiceFeeAmount',
         'taxAmount' => 'getTaxAmount',
-        'taxDetails' => 'getTaxDetails'
+        'taxDetails' => 'getTaxDetails',
+        'insuranceAmount' => 'getInsuranceAmount',
+        'exchangeRate' => 'getExchangeRate',
+        'exchangeRateTimeStamp' => 'getExchangeRateTimeStamp'
     ];
 
     public static function attributeMap()
@@ -198,6 +213,9 @@ class Ucv1sessionsDataOrderInformationAmountDetails implements ArrayAccess
         $this->container['serviceFeeAmount'] = isset($data['serviceFeeAmount']) ? $data['serviceFeeAmount'] : null;
         $this->container['taxAmount'] = isset($data['taxAmount']) ? $data['taxAmount'] : null;
         $this->container['taxDetails'] = isset($data['taxDetails']) ? $data['taxDetails'] : null;
+        $this->container['insuranceAmount'] = isset($data['insuranceAmount']) ? $data['insuranceAmount'] : null;
+        $this->container['exchangeRate'] = isset($data['exchangeRate']) ? $data['exchangeRate'] : null;
+        $this->container['exchangeRateTimeStamp'] = isset($data['exchangeRateTimeStamp']) ? $data['exchangeRateTimeStamp'] : null;
     }
 
     /**
@@ -473,6 +491,69 @@ class Ucv1sessionsDataOrderInformationAmountDetails implements ArrayAccess
     public function setTaxDetails($taxDetails)
     {
         $this->container['taxDetails'] = $taxDetails;
+
+        return $this;
+    }
+
+    /**
+     * Gets insuranceAmount
+     * @return string
+     */
+    public function getInsuranceAmount()
+    {
+        return $this->container['insuranceAmount'];
+    }
+
+    /**
+     * Sets insuranceAmount
+     * @param string $insuranceAmount Amount being charged for the insurance fee.<br><br>  Optional field.
+     * @return $this
+     */
+    public function setInsuranceAmount($insuranceAmount)
+    {
+        $this->container['insuranceAmount'] = $insuranceAmount;
+
+        return $this;
+    }
+
+    /**
+     * Gets exchangeRate
+     * @return string
+     */
+    public function getExchangeRate()
+    {
+        return $this->container['exchangeRate'];
+    }
+
+    /**
+     * Sets exchangeRate
+     * @param string $exchangeRate Exchange rate returned by the DCC service. Includes a decimal point and a maximum of 4 decimal places.<br><br>  Optional field.
+     * @return $this
+     */
+    public function setExchangeRate($exchangeRate)
+    {
+        $this->container['exchangeRate'] = $exchangeRate;
+
+        return $this;
+    }
+
+    /**
+     * Gets exchangeRateTimeStamp
+     * @return string
+     */
+    public function getExchangeRateTimeStamp()
+    {
+        return $this->container['exchangeRateTimeStamp'];
+    }
+
+    /**
+     * Sets exchangeRateTimeStamp
+     * @param string $exchangeRateTimeStamp Time stamp for the exchange rate. This value is returned by the DCC service.<br><br>  Format: `YYYYMMDD~HH:MM` where ~ denotes a space.<br><br>  Optional field.
+     * @return $this
+     */
+    public function setExchangeRateTimeStamp($exchangeRateTimeStamp)
+    {
+        $this->container['exchangeRateTimeStamp'] = $exchangeRateTimeStamp;
 
         return $this;
     }

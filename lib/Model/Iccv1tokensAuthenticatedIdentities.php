@@ -189,7 +189,7 @@ class Iccv1tokensAuthenticatedIdentities implements ArrayAccess
 
     /**
      * Sets data
-     * @param string $data Data related to the authenticated identity.
+     * @param string $data (Optional) Data related to the authenticated identity.
      * @return $this
      */
     public function setData($data)
@@ -210,7 +210,7 @@ class Iccv1tokensAuthenticatedIdentities implements ArrayAccess
 
     /**
      * Sets provider
-     * @param string $provider Provider of the authenticated identity.
+     * @param string $provider (Optional) Provider of the authenticated identity.
      * @return $this
      */
     public function setProvider($provider)
@@ -231,7 +231,7 @@ class Iccv1tokensAuthenticatedIdentities implements ArrayAccess
 
     /**
      * Sets id
-     * @param string $id This is a distinctive and non-transparent identifier provided by VISA for correlation purposes in the previous, related API.   Field Mapping when authenticationMethodType is 'FIDO2':     - On Success: FidoResponse.identifier   - On Error: AuthContext.identifier
+     * @param string $id (Required) This is a distinctive and non-transparent identifier provided by VISA for correlation purposes in the previous, related API.   Field Mapping when authenticationMethodType is 'FIDO2':     - On Success: FidoResponse.identifier   - On Error: AuthContext.identifier
      * @return $this
      */
     public function setId($id)

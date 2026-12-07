@@ -79,6 +79,7 @@ class TssV2TransactionsGet200Response implements ArrayAccess
         'unscheduledPaymentInformation' => '\CyberSource\Model\Ptsv2paymentsUnscheduledPaymentInformation',
         'processingInformation' => '\CyberSource\Model\TssV2TransactionsGet200ResponseProcessingInformation',
         'processorInformation' => '\CyberSource\Model\TssV2TransactionsGet200ResponseProcessorInformation',
+        'acquirerInformation' => '\CyberSource\Model\TssV2TransactionsGet200ResponseAcquirerInformation',
         'recurringPaymentInformation' => '\CyberSource\Model\TssV2TransactionsGet200ResponseRecurringPaymentInformation',
         'pointOfSaleInformation' => '\CyberSource\Model\TssV2TransactionsGet200ResponsePointOfSaleInformation',
         'riskInformation' => '\CyberSource\Model\TssV2TransactionsGet200ResponseRiskInformation',
@@ -118,6 +119,7 @@ class TssV2TransactionsGet200Response implements ArrayAccess
         'unscheduledPaymentInformation' => null,
         'processingInformation' => null,
         'processorInformation' => null,
+        'acquirerInformation' => null,
         'recurringPaymentInformation' => null,
         'pointOfSaleInformation' => null,
         'riskInformation' => null,
@@ -167,6 +169,7 @@ class TssV2TransactionsGet200Response implements ArrayAccess
         'unscheduledPaymentInformation' => 'unscheduledPaymentInformation',
         'processingInformation' => 'processingInformation',
         'processorInformation' => 'processorInformation',
+        'acquirerInformation' => 'acquirerInformation',
         'recurringPaymentInformation' => 'recurringPaymentInformation',
         'pointOfSaleInformation' => 'pointOfSaleInformation',
         'riskInformation' => 'riskInformation',
@@ -207,6 +210,7 @@ class TssV2TransactionsGet200Response implements ArrayAccess
         'unscheduledPaymentInformation' => 'setUnscheduledPaymentInformation',
         'processingInformation' => 'setProcessingInformation',
         'processorInformation' => 'setProcessorInformation',
+        'acquirerInformation' => 'setAcquirerInformation',
         'recurringPaymentInformation' => 'setRecurringPaymentInformation',
         'pointOfSaleInformation' => 'setPointOfSaleInformation',
         'riskInformation' => 'setRiskInformation',
@@ -247,6 +251,7 @@ class TssV2TransactionsGet200Response implements ArrayAccess
         'unscheduledPaymentInformation' => 'getUnscheduledPaymentInformation',
         'processingInformation' => 'getProcessingInformation',
         'processorInformation' => 'getProcessorInformation',
+        'acquirerInformation' => 'getAcquirerInformation',
         'recurringPaymentInformation' => 'getRecurringPaymentInformation',
         'pointOfSaleInformation' => 'getPointOfSaleInformation',
         'riskInformation' => 'getRiskInformation',
@@ -312,6 +317,7 @@ class TssV2TransactionsGet200Response implements ArrayAccess
         $this->container['unscheduledPaymentInformation'] = isset($data['unscheduledPaymentInformation']) ? $data['unscheduledPaymentInformation'] : null;
         $this->container['processingInformation'] = isset($data['processingInformation']) ? $data['processingInformation'] : null;
         $this->container['processorInformation'] = isset($data['processorInformation']) ? $data['processorInformation'] : null;
+        $this->container['acquirerInformation'] = isset($data['acquirerInformation']) ? $data['acquirerInformation'] : null;
         $this->container['recurringPaymentInformation'] = isset($data['recurringPaymentInformation']) ? $data['recurringPaymentInformation'] : null;
         $this->container['pointOfSaleInformation'] = isset($data['pointOfSaleInformation']) ? $data['pointOfSaleInformation'] : null;
         $this->container['riskInformation'] = isset($data['riskInformation']) ? $data['riskInformation'] : null;
@@ -887,6 +893,27 @@ class TssV2TransactionsGet200Response implements ArrayAccess
     public function setProcessorInformation($processorInformation)
     {
         $this->container['processorInformation'] = $processorInformation;
+
+        return $this;
+    }
+
+    /**
+     * Gets acquirerInformation
+     * @return \CyberSource\Model\TssV2TransactionsGet200ResponseAcquirerInformation
+     */
+    public function getAcquirerInformation()
+    {
+        return $this->container['acquirerInformation'];
+    }
+
+    /**
+     * Sets acquirerInformation
+     * @param \CyberSource\Model\TssV2TransactionsGet200ResponseAcquirerInformation $acquirerInformation
+     * @return $this
+     */
+    public function setAcquirerInformation($acquirerInformation)
+    {
+        $this->container['acquirerInformation'] = $acquirerInformation;
 
         return $this;
     }

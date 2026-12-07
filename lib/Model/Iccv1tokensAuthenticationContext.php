@@ -171,7 +171,7 @@ class Iccv1tokensAuthenticationContext implements ArrayAccess
 
     /**
      * Sets action
-     * @param string $action Authentication Context action.
+     * @param string $action (Optional) Authentication Context action.
      * @return $this
      */
     public function setAction($action)

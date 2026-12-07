@@ -53,7 +53,8 @@ class Ucv1sessionsDataPaymentInformation implements ArrayAccess
       * @var string[]
       */
     protected static $swaggerTypes = [
-        'card' => '\CyberSource\Model\Ucv1sessionsDataPaymentInformationCard'
+        'card' => '\CyberSource\Model\Ucv1sessionsDataPaymentInformationCard',
+        'eWallet' => '\CyberSource\Model\Upv1capturecontextsDataPaymentInformationEWallet'
     ];
 
     /**
@@ -61,7 +62,8 @@ class Ucv1sessionsDataPaymentInformation implements ArrayAccess
       * @var string[]
       */
     protected static $swaggerFormats = [
-        'card' => null
+        'card' => null,
+        'eWallet' => null
     ];
 
     public static function swaggerTypes()
@@ -79,7 +81,8 @@ class Ucv1sessionsDataPaymentInformation implements ArrayAccess
      * @var string[]
      */
     protected static $attributeMap = [
-        'card' => 'card'
+        'card' => 'card',
+        'eWallet' => 'eWallet'
     ];
 
 
@@ -88,7 +91,8 @@ class Ucv1sessionsDataPaymentInformation implements ArrayAccess
      * @var string[]
      */
     protected static $setters = [
-        'card' => 'setCard'
+        'card' => 'setCard',
+        'eWallet' => 'setEWallet'
     ];
 
 
@@ -97,7 +101,8 @@ class Ucv1sessionsDataPaymentInformation implements ArrayAccess
      * @var string[]
      */
     protected static $getters = [
-        'card' => 'getCard'
+        'card' => 'getCard',
+        'eWallet' => 'getEWallet'
     ];
 
     public static function attributeMap()
@@ -132,6 +137,7 @@ class Ucv1sessionsDataPaymentInformation implements ArrayAccess
     public function __construct(array $data = null)
     {
         $this->container['card'] = isset($data['card']) ? $data['card'] : null;
+        $this->container['eWallet'] = isset($data['eWallet']) ? $data['eWallet'] : null;
     }
 
     /**
@@ -176,6 +182,27 @@ class Ucv1sessionsDataPaymentInformation implements ArrayAccess
     public function setCard($card)
     {
         $this->container['card'] = $card;
+
+        return $this;
+    }
+
+    /**
+     * Gets eWallet
+     * @return \CyberSource\Model\Upv1capturecontextsDataPaymentInformationEWallet
+     */
+    public function getEWallet()
+    {
+        return $this->container['eWallet'];
+    }
+
+    /**
+     * Sets eWallet
+     * @param \CyberSource\Model\Upv1capturecontextsDataPaymentInformationEWallet $eWallet
+     * @return $this
+     */
+    public function setEWallet($eWallet)
+    {
+        $this->container['eWallet'] = $eWallet;
 
         return $this;
     }

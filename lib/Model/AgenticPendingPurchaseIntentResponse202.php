@@ -56,8 +56,7 @@ class AgenticPendingPurchaseIntentResponse202 implements ArrayAccess
         'clientCorrelationId' => 'string',
         'instructionId' => 'string',
         'status' => 'string',
-        'pendingEvents' => 'string[]',
-        'propertyName' => 'string'
+        'pendingEvents' => 'string[]'
     ];
 
     /**
@@ -68,8 +67,7 @@ class AgenticPendingPurchaseIntentResponse202 implements ArrayAccess
         'clientCorrelationId' => null,
         'instructionId' => null,
         'status' => null,
-        'pendingEvents' => null,
-        'propertyName' => null
+        'pendingEvents' => null
     ];
 
     public static function swaggerTypes()
@@ -90,8 +88,7 @@ class AgenticPendingPurchaseIntentResponse202 implements ArrayAccess
         'clientCorrelationId' => 'clientCorrelationId',
         'instructionId' => 'instructionId',
         'status' => 'status',
-        'pendingEvents' => 'pendingEvents',
-        'propertyName' => 'propertyName'
+        'pendingEvents' => 'pendingEvents'
     ];
 
 
@@ -103,8 +100,7 @@ class AgenticPendingPurchaseIntentResponse202 implements ArrayAccess
         'clientCorrelationId' => 'setClientCorrelationId',
         'instructionId' => 'setInstructionId',
         'status' => 'setStatus',
-        'pendingEvents' => 'setPendingEvents',
-        'propertyName' => 'setPropertyName'
+        'pendingEvents' => 'setPendingEvents'
     ];
 
 
@@ -116,8 +112,7 @@ class AgenticPendingPurchaseIntentResponse202 implements ArrayAccess
         'clientCorrelationId' => 'getClientCorrelationId',
         'instructionId' => 'getInstructionId',
         'status' => 'getStatus',
-        'pendingEvents' => 'getPendingEvents',
-        'propertyName' => 'getPropertyName'
+        'pendingEvents' => 'getPendingEvents'
     ];
 
     public static function attributeMap()
@@ -155,7 +150,6 @@ class AgenticPendingPurchaseIntentResponse202 implements ArrayAccess
         $this->container['instructionId'] = isset($data['instructionId']) ? $data['instructionId'] : null;
         $this->container['status'] = isset($data['status']) ? $data['status'] : null;
         $this->container['pendingEvents'] = isset($data['pendingEvents']) ? $data['pendingEvents'] : null;
-        $this->container['propertyName'] = isset($data['propertyName']) ? $data['propertyName'] : null;
     }
 
     /**
@@ -242,7 +236,7 @@ class AgenticPendingPurchaseIntentResponse202 implements ArrayAccess
 
     /**
      * Sets status
-     * @param string $status Purchase status.
+     * @param string $status Purchase status.   Possible values:   - `PENDING` - authentication or another listed pending event must be completed before the intent can proceed.   - `INPROGRESS` - the intent is still being processed. Obtain the current state by calling Retrieve payment credentials; there is no separate status-check operation.   - `ACTIVE` - the purchase intent is active and can be used.   - `COMPLETED` - the purchase intent has been fulfilled. Do not submit further transactions against it.   - `EXPIRED` - the intent is no longer usable. Create a new purchase intent.   - `CANCELLED` - the purchase intent was cancelled. Create a new purchase intent if the consumer still wants to make the purchase.
      * @return $this
      */
     public function setStatus($status)
@@ -269,27 +263,6 @@ class AgenticPendingPurchaseIntentResponse202 implements ArrayAccess
     public function setPendingEvents($pendingEvents)
     {
         $this->container['pendingEvents'] = $pendingEvents;
-
-        return $this;
-    }
-
-    /**
-     * Gets propertyName
-     * @return string
-     */
-    public function getPropertyName()
-    {
-        return $this->container['propertyName'];
-    }
-
-    /**
-     * Sets propertyName
-     * @param string $propertyName Name of the property related to the pending event.
-     * @return $this
-     */
-    public function setPropertyName($propertyName)
-    {
-        $this->container['propertyName'] = $propertyName;
 
         return $this;
     }

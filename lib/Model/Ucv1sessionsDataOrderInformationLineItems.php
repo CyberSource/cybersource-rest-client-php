@@ -84,6 +84,7 @@ class Ucv1sessionsDataOrderInformationLineItems implements ArrayAccess
         'productDescription' => 'string',
         'giftCardCurrency' => 'string',
         'shippingDestinationTypes' => 'string',
+        'shippingPreference' => 'string',
         'gift' => 'bool',
         'passenger' => '\CyberSource\Model\Upv1capturecontextsDataOrderInformationPassenger'
     ];
@@ -124,6 +125,7 @@ class Ucv1sessionsDataOrderInformationLineItems implements ArrayAccess
         'productDescription' => null,
         'giftCardCurrency' => null,
         'shippingDestinationTypes' => null,
+        'shippingPreference' => null,
         'gift' => null,
         'passenger' => null
     ];
@@ -174,6 +176,7 @@ class Ucv1sessionsDataOrderInformationLineItems implements ArrayAccess
         'productDescription' => 'productDescription',
         'giftCardCurrency' => 'giftCardCurrency',
         'shippingDestinationTypes' => 'shippingDestinationTypes',
+        'shippingPreference' => 'shippingPreference',
         'gift' => 'gift',
         'passenger' => 'passenger'
     ];
@@ -215,6 +218,7 @@ class Ucv1sessionsDataOrderInformationLineItems implements ArrayAccess
         'productDescription' => 'setProductDescription',
         'giftCardCurrency' => 'setGiftCardCurrency',
         'shippingDestinationTypes' => 'setShippingDestinationTypes',
+        'shippingPreference' => 'setShippingPreference',
         'gift' => 'setGift',
         'passenger' => 'setPassenger'
     ];
@@ -256,6 +260,7 @@ class Ucv1sessionsDataOrderInformationLineItems implements ArrayAccess
         'productDescription' => 'getProductDescription',
         'giftCardCurrency' => 'getGiftCardCurrency',
         'shippingDestinationTypes' => 'getShippingDestinationTypes',
+        'shippingPreference' => 'getShippingPreference',
         'gift' => 'getGift',
         'passenger' => 'getPassenger'
     ];
@@ -322,6 +327,7 @@ class Ucv1sessionsDataOrderInformationLineItems implements ArrayAccess
         $this->container['productDescription'] = isset($data['productDescription']) ? $data['productDescription'] : null;
         $this->container['giftCardCurrency'] = isset($data['giftCardCurrency']) ? $data['giftCardCurrency'] : null;
         $this->container['shippingDestinationTypes'] = isset($data['shippingDestinationTypes']) ? $data['shippingDestinationTypes'] : null;
+        $this->container['shippingPreference'] = isset($data['shippingPreference']) ? $data['shippingPreference'] : null;
         $this->container['gift'] = isset($data['gift']) ? $data['gift'] : null;
         $this->container['passenger'] = isset($data['passenger']) ? $data['passenger'] : null;
     }
@@ -998,6 +1004,27 @@ class Ucv1sessionsDataOrderInformationLineItems implements ArrayAccess
     public function setShippingDestinationTypes($shippingDestinationTypes)
     {
         $this->container['shippingDestinationTypes'] = $shippingDestinationTypes;
+
+        return $this;
+    }
+
+    /**
+     * Gets shippingPreference
+     * @return string
+     */
+    public function getShippingPreference()
+    {
+        return $this->container['shippingPreference'];
+    }
+
+    /**
+     * Sets shippingPreference
+     * @param string $shippingPreference Optional field that specifies how the shipping address is handled during PayPal checkout.  Possible values (case-sensitive): - `GET_FROM_FILE`: Uses the shipping address available from the customer's PayPal account. - `SET_PROVIDED_ADDRESS`: Uses the shipping address supplied in the `shipTo` object. The customer cannot change this address during PayPal checkout. A `shipTo` address must be provided when using this value; otherwise, PayPal will not be presented as an available payment option within Unified Checkout. - `NO_SHIPPING`: No shipping address is required. Use this value for transactions such as digital goods or services.  **Default behavior**  If `shippingPreference` is omitted: - If `requestShipping` = `false`, Unified Checkout uses `NO_SHIPPING`. - If `requestShipping` is `true` and a `shipTo` address is provided, Unified Checkout uses `SET_PROVIDED_ADDRESS`. - If `requestShipping` is `true` and no `shipTo` address is provided, Unified Checkout uses `GET_FROM_FILE`.
+     * @return $this
+     */
+    public function setShippingPreference($shippingPreference)
+    {
+        $this->container['shippingPreference'] = $shippingPreference;
 
         return $this;
     }

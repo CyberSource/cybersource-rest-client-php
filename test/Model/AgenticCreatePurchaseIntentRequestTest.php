@@ -119,6 +119,13 @@ class AgenticCreatePurchaseIntentRequestTest extends \PHPUnit\Framework\TestCase
     }
 
     /**
+     * Test attribute "consumer"
+     */
+    public function testPropertyConsumer()
+    {
+    }
+
+    /**
      * Test attribute "isRecurring"
      */
     public function testPropertyIsRecurring()

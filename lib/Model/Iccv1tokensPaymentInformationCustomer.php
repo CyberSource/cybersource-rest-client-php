@@ -34,7 +34,7 @@ use \ArrayAccess;
  * Iccv1tokensPaymentInformationCustomer Class Doc Comment
  *
  * @category    Class
- * @description Customer data.
+ * @description (Conditional) Customer data. At least one of customer, paymentInstrument, instrumentIdentifier, or tokenizedCard must be provided.
  * @package     CyberSource
  * @author      Swagger Codegen team
  * @link        https://github.com/swagger-api/swagger-codegen
@@ -171,7 +171,7 @@ class Iccv1tokensPaymentInformationCustomer implements ArrayAccess
 
     /**
      * Sets id
-     * @param string $id Unique identifier for the Customer token used in the transaction.
+     * @param string $id (Optional) Unique identifier for the Customer token used in the transaction.
      * @return $this
      */
     public function setId($id)

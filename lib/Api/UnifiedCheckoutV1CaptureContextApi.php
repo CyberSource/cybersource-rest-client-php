@@ -172,7 +172,7 @@ class UnifiedCheckoutV1CaptureContextApi
         }
 
         //MLE check and mle encryption for req body
-        $inboundMLEStatus = 'false';
+        $inboundMLEStatus = 'optional';
         if (MLEUtility::checkIsMLEForAPI($this->apiClient->merchantConfig, $inboundMLEStatus, "generateUnifiedCheckoutV1CaptureContext,generateUnifiedCheckoutV1CaptureContextWithHttpInfo")) {
             try {
                 $httpBody = MLEUtility::encryptRequestPayload($this->apiClient->merchantConfig, $httpBody, $_localHeaderContentType);
@@ -223,7 +223,7 @@ class UnifiedCheckoutV1CaptureContextApi
                     $e->setResponseObject($data);
                     break;
                 case 400:
-                    $data = $this->apiClient->getSerializer()->deserialize($e->getResponseBody(), '\CyberSource\Model\InlineResponse4004', $e->getResponseHeaders());
+                    $data = $this->apiClient->getSerializer()->deserialize($e->getResponseBody(), '\CyberSource\Model\ErrorInfov1', $e->getResponseHeaders());
                     $e->setResponseObject($data);
                     break;
             }

@@ -34,7 +34,7 @@ use \ArrayAccess;
  * Iccv1tokensEnrollmentReferenceData Class Doc Comment
  *
  * @category    Class
- * @description Enrollment Reference Data. Links the enrollment to an existing token reference.
+ * @description (Required) Enrollment Reference Data. Links the enrollment to an existing token reference.
  * @package     CyberSource
  * @author      Swagger Codegen team
  * @link        https://github.com/swagger-api/swagger-codegen
@@ -183,7 +183,7 @@ class Iccv1tokensEnrollmentReferenceData implements ArrayAccess
 
     /**
      * Sets enrollmentReferenceType
-     * @param string $enrollmentReferenceType Type of Enrollment Reference Data.
+     * @param string $enrollmentReferenceType (Required) Type of Enrollment Reference Data.
      * @return $this
      */
     public function setEnrollmentReferenceType($enrollmentReferenceType)
@@ -204,7 +204,7 @@ class Iccv1tokensEnrollmentReferenceData implements ArrayAccess
 
     /**
      * Sets enrollmentReferenceProvider
-     * @param string $enrollmentReferenceProvider Provider of Enrollment Reference Data.
+     * @param string $enrollmentReferenceProvider (Optional) Provider of Enrollment Reference Data.
      * @return $this
      */
     public function setEnrollmentReferenceProvider($enrollmentReferenceProvider)

@@ -54,7 +54,8 @@ class Ucv1sessionsDataOrderInformationShippingDetails implements ArrayAccess
       */
     protected static $swaggerTypes = [
         'shippingMethod' => 'string',
-        'shipFromPostalCode' => 'string'
+        'shipFromPostalCode' => 'string',
+        'shippingPreference' => 'string'
     ];
 
     /**
@@ -63,7 +64,8 @@ class Ucv1sessionsDataOrderInformationShippingDetails implements ArrayAccess
       */
     protected static $swaggerFormats = [
         'shippingMethod' => null,
-        'shipFromPostalCode' => null
+        'shipFromPostalCode' => null,
+        'shippingPreference' => null
     ];
 
     public static function swaggerTypes()
@@ -82,7 +84,8 @@ class Ucv1sessionsDataOrderInformationShippingDetails implements ArrayAccess
      */
     protected static $attributeMap = [
         'shippingMethod' => 'shippingMethod',
-        'shipFromPostalCode' => 'shipFromPostalCode'
+        'shipFromPostalCode' => 'shipFromPostalCode',
+        'shippingPreference' => 'shippingPreference'
     ];
 
 
@@ -92,7 +95,8 @@ class Ucv1sessionsDataOrderInformationShippingDetails implements ArrayAccess
      */
     protected static $setters = [
         'shippingMethod' => 'setShippingMethod',
-        'shipFromPostalCode' => 'setShipFromPostalCode'
+        'shipFromPostalCode' => 'setShipFromPostalCode',
+        'shippingPreference' => 'setShippingPreference'
     ];
 
 
@@ -102,7 +106,8 @@ class Ucv1sessionsDataOrderInformationShippingDetails implements ArrayAccess
      */
     protected static $getters = [
         'shippingMethod' => 'getShippingMethod',
-        'shipFromPostalCode' => 'getShipFromPostalCode'
+        'shipFromPostalCode' => 'getShipFromPostalCode',
+        'shippingPreference' => 'getShippingPreference'
     ];
 
     public static function attributeMap()
@@ -138,6 +143,7 @@ class Ucv1sessionsDataOrderInformationShippingDetails implements ArrayAccess
     {
         $this->container['shippingMethod'] = isset($data['shippingMethod']) ? $data['shippingMethod'] : null;
         $this->container['shipFromPostalCode'] = isset($data['shipFromPostalCode']) ? $data['shipFromPostalCode'] : null;
+        $this->container['shippingPreference'] = isset($data['shippingPreference']) ? $data['shippingPreference'] : null;
     }
 
     /**
@@ -203,6 +209,27 @@ class Ucv1sessionsDataOrderInformationShippingDetails implements ArrayAccess
     public function setShipFromPostalCode($shipFromPostalCode)
     {
         $this->container['shipFromPostalCode'] = $shipFromPostalCode;
+
+        return $this;
+    }
+
+    /**
+     * Gets shippingPreference
+     * @return string
+     */
+    public function getShippingPreference()
+    {
+        return $this->container['shippingPreference'];
+    }
+
+    /**
+     * Sets shippingPreference
+     * @param string $shippingPreference Optional field that specifies how the shipping address is handled during PayPal checkout.  Possible values (case-sensitive): - `GET_FROM_FILE`: Uses the shipping address available from the customer's PayPal account. - `SET_PROVIDED_ADDRESS`: Uses the shipping address supplied in the `shipTo` object. The customer cannot change this address during PayPal checkout. A `shipTo` address must be provided when using this value; otherwise, PayPal will not be presented as an available payment option within Unified Checkout. - `NO_SHIPPING`: No shipping address is required. Use this value for transactions such as digital goods or services.  **Default behavior**  If `shippingPreference` is omitted: - If `requestShipping` = `false`, Unified Checkout uses `NO_SHIPPING`. - If `requestShipping` is `true` and a `shipTo` address is provided, Unified Checkout uses `SET_PROVIDED_ADDRESS`. - If `requestShipping` is `true` and no `shipTo` address is provided, Unified Checkout uses `GET_FROM_FILE`.
+     * @return $this
+     */
+    public function setShippingPreference($shippingPreference)
+    {
+        $this->container['shippingPreference'] = $shippingPreference;
 
         return $this;
     }

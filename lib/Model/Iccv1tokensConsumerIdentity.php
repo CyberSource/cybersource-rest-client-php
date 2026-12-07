@@ -34,7 +34,7 @@ use \ArrayAccess;
  * Iccv1tokensConsumerIdentity Class Doc Comment
  *
  * @category    Class
- * @description Consumer Identity data. Identifies the consumer using an email address or phone number.
+ * @description Consumer Identity data. Identifies the consumer by email address, phone number, or user name when enrolling a card (Enroll a card, inline enrollment in Autofill transaction, or Credentials for instruction). Not accepted on Initiate, Update, or Cancel a purchase intent.
  * @package     CyberSource
  * @author      Swagger Codegen team
  * @link        https://github.com/swagger-api/swagger-codegen
@@ -201,7 +201,7 @@ class Iccv1tokensConsumerIdentity implements ArrayAccess
 
     /**
      * Sets identityType
-     * @param string $identityType Type of Consumer Identity transmitted or collected.   Possible values:     - `EMAIL_ADDRESS`   - `MOBILE_PHONE_NUMBER`
+     * @param string $identityType (Required) Type of Consumer Identity transmitted or collected.   Possible values:     - `EMAIL_ADDRESS`   - `MOBILE_PHONE_NUMBER`   - `USER_NAME`
      * @return $this
      */
     public function setIdentityType($identityType)
@@ -222,7 +222,7 @@ class Iccv1tokensConsumerIdentity implements ArrayAccess
 
     /**
      * Sets identityValue
-     * @param string $identityValue Consumer Identity value that corresponds to the Consumer Identity Type.
+     * @param string $identityValue (Required) Consumer Identity value that corresponds to the Consumer Identity Type.
      * @return $this
      */
     public function setIdentityValue($identityValue)
@@ -243,7 +243,7 @@ class Iccv1tokensConsumerIdentity implements ArrayAccess
 
     /**
      * Sets identityProvider
-     * @param string $identityProvider Identity provider of the Consumer Identity.   Possible values:     - `VISA`   - `PARTNER` (Default)
+     * @param string $identityProvider (Optional) Identity provider of the Consumer Identity.   Possible values:     - `VISA`   - `PARTNER` (Default)
      * @return $this
      */
     public function setIdentityProvider($identityProvider)
@@ -264,7 +264,7 @@ class Iccv1tokensConsumerIdentity implements ArrayAccess
 
     /**
      * Sets identityProviderUrl
-     * @param string $identityProviderUrl Domain Name/URL(iss) of the Identity provider of the Consumer Identity.
+     * @param string $identityProviderUrl (Optional) Domain Name/URL(iss) of the Identity provider of the Consumer Identity.
      * @return $this
      */
     public function setIdentityProviderUrl($identityProviderUrl)

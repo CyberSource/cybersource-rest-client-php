@@ -32,7 +32,7 @@ namespace CyberSource;
  * Iccv1tokensPaymentInformationInstrumentIdentifierTest Class Doc Comment
  *
  * @category    Class */
-// * @description Instrument Identifier data.
+// * @description (Conditional) Instrument Identifier data. At least one of customer, paymentInstrument, instrumentIdentifier, or tokenizedCard must be provided.
 /**
  * @package     CyberSource
  * @author      Swagger Codegen team

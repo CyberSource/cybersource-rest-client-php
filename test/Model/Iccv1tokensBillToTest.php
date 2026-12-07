@@ -32,7 +32,7 @@ namespace CyberSource;
  * Iccv1tokensBillToTest Class Doc Comment
  *
  * @category    Class */
-// * @description Consumer billing information.  Required during card enrollment to identify the cardholder.
+// * @description Consumer billing information.  Required during card enrollment to identify the cardholder. Only accepted on Enroll a card; the purchase-intent operations do not accept billTo.
 /**
  * @package     CyberSource
  * @author      Swagger Codegen team

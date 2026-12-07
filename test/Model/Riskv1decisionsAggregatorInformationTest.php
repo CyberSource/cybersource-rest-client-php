@@ -77,9 +77,9 @@ class Riskv1decisionsAggregatorInformationTest extends \PHPUnit\Framework\TestCa
     }
 
     /**
-     * Test attribute "serviceProviderName"
+     * Test attribute "serviceProvidername"
      */
-    public function testPropertyServiceProviderName()
+    public function testPropertyServiceProvidername()
     {
     }
 }

@@ -84,6 +84,20 @@ class Iccv1instructionsinstructionIdconfirmationsConfirmationDataTest extends \P
     }
 
     /**
+     * Test attribute "mandateReferenceData"
+     */
+    public function testPropertyMandateReferenceData()
+    {
+    }
+
+    /**
+     * Test attribute "encryptedPurchaseData"
+     */
+    public function testPropertyEncryptedPurchaseData()
+    {
+    }
+
+    /**
      * Test attribute "orderInformation"
      */
     public function testPropertyOrderInformation()

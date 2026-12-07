@@ -76,7 +76,7 @@ class UnderwritingConfigurationOrganizationInformationBusinessInformation implem
         'businessContact' => '\CyberSource\Model\UnderwritingConfigurationOrganizationInformationBusinessInformationBusinessContact',
         'businessDetails' => '\CyberSource\Model\UnderwritingConfigurationBusinessDetails',
         'ownerInformation' => '\CyberSource\Model\UnderwritingConfigurationOwnerInformation[]',
-        'directorInformation' => '\CyberSource\Model\UnderwritingConfigurationOrganizationInformationBusinessInformationDirectorInformation[]'
+        'directorInformation' => '\CyberSource\Model\UnderwritingConfigurationDirectorInformation[]'
     ];
 
     /**
@@ -848,7 +848,7 @@ class UnderwritingConfigurationOrganizationInformationBusinessInformation implem
 
     /**
      * Gets directorInformation
-     * @return \CyberSource\Model\UnderwritingConfigurationOrganizationInformationBusinessInformationDirectorInformation[]
+     * @return \CyberSource\Model\UnderwritingConfigurationDirectorInformation[]
      */
     public function getDirectorInformation()
     {
@@ -857,7 +857,7 @@ class UnderwritingConfigurationOrganizationInformationBusinessInformation implem
 
     /**
      * Sets directorInformation
-     * @param \CyberSource\Model\UnderwritingConfigurationOrganizationInformationBusinessInformationDirectorInformation[] $directorInformation
+     * @param \CyberSource\Model\UnderwritingConfigurationDirectorInformation[] $directorInformation
      * @return $this
      */
     public function setDirectorInformation($directorInformation)

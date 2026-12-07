@@ -54,11 +54,11 @@ class AgenticCardEnrollmentRequest implements ArrayAccess
       */
     protected static $swaggerTypes = [
         'clientCorrelationId' => 'string',
-        'deviceInformation' => '\CyberSource\Model\Iccv1tokensDeviceInformation',
+        'deviceInformation' => '\CyberSource\Model\Iccv1tokensEnrollDeviceInformation',
         'buyerInformation' => '\CyberSource\Model\Iccv1tokensBuyerInformation',
         'billTo' => '\CyberSource\Model\Iccv1tokensBillTo',
         'consumerIdentity' => '\CyberSource\Model\Iccv1tokensConsumerIdentity',
-        'paymentInformation' => '\CyberSource\Model\Iccv1tokensPaymentInformation',
+        'paymentInformation' => '\CyberSource\Model\Iccv1tokensEnrollPaymentInformation',
         'enrollmentReferenceData' => '\CyberSource\Model\Iccv1tokensEnrollmentReferenceData',
         'assuranceData' => '\CyberSource\Model\Iccv1tokensAssuranceData[]',
         'consentData' => '\CyberSource\Model\Iccv1tokensConsentData[]'
@@ -209,6 +209,9 @@ class AgenticCardEnrollmentRequest implements ArrayAccess
         if ($this->container['paymentInformation'] === null) {
             $invalid_properties[] = "'paymentInformation' can't be null";
         }
+        if ($this->container['enrollmentReferenceData'] === null) {
+            $invalid_properties[] = "'enrollmentReferenceData' can't be null";
+        }
         return $invalid_properties;
     }
 
@@ -239,6 +242,9 @@ class AgenticCardEnrollmentRequest implements ArrayAccess
         if ($this->container['paymentInformation'] === null) {
             return false;
         }
+        if ($this->container['enrollmentReferenceData'] === null) {
+            return false;
+        }
         return true;
     }
 
@@ -254,7 +260,7 @@ class AgenticCardEnrollmentRequest implements ArrayAccess
 
     /**
      * Sets clientCorrelationId
-     * @param string $clientCorrelationId Client Correlation Id used during the tokenization or during FIDO assertion.
+     * @param string $clientCorrelationId (Required) Client Correlation Id used during the tokenization or during FIDO assertion. You may reuse a value, but if you do, use the same value consistently across all associated ICC calls.
      * @return $this
      */
     public function setClientCorrelationId($clientCorrelationId)
@@ -266,7 +272,7 @@ class AgenticCardEnrollmentRequest implements ArrayAccess
 
     /**
      * Gets deviceInformation
-     * @return \CyberSource\Model\Iccv1tokensDeviceInformation
+     * @return \CyberSource\Model\Iccv1tokensEnrollDeviceInformation
      */
     public function getDeviceInformation()
     {
@@ -275,7 +281,7 @@ class AgenticCardEnrollmentRequest implements ArrayAccess
 
     /**
      * Sets deviceInformation
-     * @param \CyberSource\Model\Iccv1tokensDeviceInformation $deviceInformation
+     * @param \CyberSource\Model\Iccv1tokensEnrollDeviceInformation $deviceInformation
      * @return $this
      */
     public function setDeviceInformation($deviceInformation)
@@ -350,7 +356,7 @@ class AgenticCardEnrollmentRequest implements ArrayAccess
 
     /**
      * Gets paymentInformation
-     * @return \CyberSource\Model\Iccv1tokensPaymentInformation
+     * @return \CyberSource\Model\Iccv1tokensEnrollPaymentInformation
      */
     public function getPaymentInformation()
     {
@@ -359,7 +365,7 @@ class AgenticCardEnrollmentRequest implements ArrayAccess
 
     /**
      * Sets paymentInformation
-     * @param \CyberSource\Model\Iccv1tokensPaymentInformation $paymentInformation
+     * @param \CyberSource\Model\Iccv1tokensEnrollPaymentInformation $paymentInformation
      * @return $this
      */
     public function setPaymentInformation($paymentInformation)
@@ -401,7 +407,7 @@ class AgenticCardEnrollmentRequest implements ArrayAccess
 
     /**
      * Sets assuranceData
-     * @param \CyberSource\Model\Iccv1tokensAssuranceData[] $assuranceData Assurance data.
+     * @param \CyberSource\Model\Iccv1tokensAssuranceData[] $assuranceData (Optional) Assurance data.
      * @return $this
      */
     public function setAssuranceData($assuranceData)
@@ -422,7 +428,7 @@ class AgenticCardEnrollmentRequest implements ArrayAccess
 
     /**
      * Sets consentData
-     * @param \CyberSource\Model\Iccv1tokensConsentData[] $consentData Consent data.
+     * @param \CyberSource\Model\Iccv1tokensConsentData[] $consentData (Optional) Consent data.
      * @return $this
      */
     public function setConsentData($consentData)

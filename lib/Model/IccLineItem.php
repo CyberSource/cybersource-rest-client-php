@@ -34,6 +34,7 @@ use \ArrayAccess;
  * IccLineItem Class Doc Comment
  *
  * @category    Class
+ * @description (Optional)
  * @package     CyberSource
  * @author      Swagger Codegen team
  * @link        https://github.com/swagger-api/swagger-codegen
@@ -218,7 +219,7 @@ class IccLineItem implements ArrayAccess
 
     /**
      * Sets productSku
-     * @param string $productSku Unique identifier for the product.
+     * @param string $productSku (Optional) Unique identifier for the product.
      * @return $this
      */
     public function setProductSku($productSku)
@@ -239,7 +240,7 @@ class IccLineItem implements ArrayAccess
 
     /**
      * Sets productName
-     * @param string $productName Name of the product.
+     * @param string $productName (Optional) Name of the product.
      * @return $this
      */
     public function setProductName($productName)
@@ -281,7 +282,7 @@ class IccLineItem implements ArrayAccess
 
     /**
      * Sets unitPrice
-     * @param string $unitPrice The price of a single unit.
+     * @param string $unitPrice (Optional) The price of a single unit.
      * @return $this
      */
     public function setUnitPrice($unitPrice)
@@ -302,7 +303,7 @@ class IccLineItem implements ArrayAccess
 
     /**
      * Sets unitPriceCurrency
-     * @param string $unitPriceCurrency ISO 4217 currency code. Currency in which the unit price is expressed.
+     * @param string $unitPriceCurrency (Optional) ISO 4217 currency code. Currency in which the unit price is expressed.
      * @return $this
      */
     public function setUnitPriceCurrency($unitPriceCurrency)
@@ -344,7 +345,7 @@ class IccLineItem implements ArrayAccess
 
     /**
      * Sets productUrl
-     * @param string $productUrl URL of the product.
+     * @param string $productUrl (Optional) URL of the product.
      * @return $this
      */
     public function setProductUrl($productUrl)
@@ -386,7 +387,7 @@ class IccLineItem implements ArrayAccess
 
     /**
      * Sets additionalInfo
-     * @param \CyberSource\Model\IccLineItemAdditionalInfo[] $additionalInfo
+     * @param \CyberSource\Model\IccLineItemAdditionalInfo[] $additionalInfo (Optional)
      * @return $this
      */
     public function setAdditionalInfo($additionalInfo)

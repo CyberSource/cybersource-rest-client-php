@@ -54,6 +54,7 @@ class Ptsv2paymentsBuyerInformation implements ArrayAccess
       */
     protected static $swaggerTypes = [
         'merchantCustomerId' => 'string',
+        'customerAccountId' => 'string',
         'dateOfBirth' => 'string',
         'vatRegistrationNumber' => 'string',
         'companyTaxId' => 'string',
@@ -73,6 +74,7 @@ class Ptsv2paymentsBuyerInformation implements ArrayAccess
       */
     protected static $swaggerFormats = [
         'merchantCustomerId' => null,
+        'customerAccountId' => null,
         'dateOfBirth' => null,
         'vatRegistrationNumber' => null,
         'companyTaxId' => null,
@@ -102,6 +104,7 @@ class Ptsv2paymentsBuyerInformation implements ArrayAccess
      */
     protected static $attributeMap = [
         'merchantCustomerId' => 'merchantCustomerId',
+        'customerAccountId' => 'customerAccountId',
         'dateOfBirth' => 'dateOfBirth',
         'vatRegistrationNumber' => 'vatRegistrationNumber',
         'companyTaxId' => 'companyTaxId',
@@ -122,6 +125,7 @@ class Ptsv2paymentsBuyerInformation implements ArrayAccess
      */
     protected static $setters = [
         'merchantCustomerId' => 'setMerchantCustomerId',
+        'customerAccountId' => 'setCustomerAccountId',
         'dateOfBirth' => 'setDateOfBirth',
         'vatRegistrationNumber' => 'setVatRegistrationNumber',
         'companyTaxId' => 'setCompanyTaxId',
@@ -142,6 +146,7 @@ class Ptsv2paymentsBuyerInformation implements ArrayAccess
      */
     protected static $getters = [
         'merchantCustomerId' => 'getMerchantCustomerId',
+        'customerAccountId' => 'getCustomerAccountId',
         'dateOfBirth' => 'getDateOfBirth',
         'vatRegistrationNumber' => 'getVatRegistrationNumber',
         'companyTaxId' => 'getCompanyTaxId',
@@ -187,6 +192,7 @@ class Ptsv2paymentsBuyerInformation implements ArrayAccess
     public function __construct(array $data = null)
     {
         $this->container['merchantCustomerId'] = isset($data['merchantCustomerId']) ? $data['merchantCustomerId'] : null;
+        $this->container['customerAccountId'] = isset($data['customerAccountId']) ? $data['customerAccountId'] : null;
         $this->container['dateOfBirth'] = isset($data['dateOfBirth']) ? $data['dateOfBirth'] : null;
         $this->container['vatRegistrationNumber'] = isset($data['vatRegistrationNumber']) ? $data['vatRegistrationNumber'] : null;
         $this->container['companyTaxId'] = isset($data['companyTaxId']) ? $data['companyTaxId'] : null;
@@ -242,6 +248,27 @@ class Ptsv2paymentsBuyerInformation implements ArrayAccess
     public function setMerchantCustomerId($merchantCustomerId)
     {
         $this->container['merchantCustomerId'] = $merchantCustomerId;
+
+        return $this;
+    }
+
+    /**
+     * Gets customerAccountId
+     * @return string
+     */
+    public function getCustomerAccountId()
+    {
+        return $this->container['customerAccountId'];
+    }
+
+    /**
+     * Sets customerAccountId
+     * @param string $customerAccountId Your identifier for the customer, used to identify the customer account associated with the transaction.
+     * @return $this
+     */
+    public function setCustomerAccountId($customerAccountId)
+    {
+        $this->container['customerAccountId'] = $customerAccountId;
 
         return $this;
     }

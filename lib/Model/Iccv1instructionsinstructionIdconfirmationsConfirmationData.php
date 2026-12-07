@@ -54,6 +54,8 @@ class Iccv1instructionsinstructionIdconfirmationsConfirmationData implements Arr
       */
     protected static $swaggerTypes = [
         'clientReferenceInformation' => '\CyberSource\Model\Iccv1instructionsinstructionIdcredentialsClientReferenceInformation',
+        'mandateReferenceData' => '\CyberSource\Model\Iccv1instructionsinstructionIdconfirmationsMandateReferenceData[]',
+        'encryptedPurchaseData' => 'string',
         'orderInformation' => '\CyberSource\Model\Iccv1instructionsinstructionIdconfirmationsOrderInformation',
         'merchantInformation' => '\CyberSource\Model\Iccv1instructionsinstructionIdconfirmationsMerchantInformation',
         'processorInformation' => '\CyberSource\Model\Iccv1instructionsinstructionIdconfirmationsProcessorInformation'
@@ -65,6 +67,8 @@ class Iccv1instructionsinstructionIdconfirmationsConfirmationData implements Arr
       */
     protected static $swaggerFormats = [
         'clientReferenceInformation' => null,
+        'mandateReferenceData' => null,
+        'encryptedPurchaseData' => null,
         'orderInformation' => null,
         'merchantInformation' => null,
         'processorInformation' => null
@@ -86,6 +90,8 @@ class Iccv1instructionsinstructionIdconfirmationsConfirmationData implements Arr
      */
     protected static $attributeMap = [
         'clientReferenceInformation' => 'clientReferenceInformation',
+        'mandateReferenceData' => 'mandateReferenceData',
+        'encryptedPurchaseData' => 'encryptedPurchaseData',
         'orderInformation' => 'orderInformation',
         'merchantInformation' => 'merchantInformation',
         'processorInformation' => 'processorInformation'
@@ -98,6 +104,8 @@ class Iccv1instructionsinstructionIdconfirmationsConfirmationData implements Arr
      */
     protected static $setters = [
         'clientReferenceInformation' => 'setClientReferenceInformation',
+        'mandateReferenceData' => 'setMandateReferenceData',
+        'encryptedPurchaseData' => 'setEncryptedPurchaseData',
         'orderInformation' => 'setOrderInformation',
         'merchantInformation' => 'setMerchantInformation',
         'processorInformation' => 'setProcessorInformation'
@@ -110,6 +118,8 @@ class Iccv1instructionsinstructionIdconfirmationsConfirmationData implements Arr
      */
     protected static $getters = [
         'clientReferenceInformation' => 'getClientReferenceInformation',
+        'mandateReferenceData' => 'getMandateReferenceData',
+        'encryptedPurchaseData' => 'getEncryptedPurchaseData',
         'orderInformation' => 'getOrderInformation',
         'merchantInformation' => 'getMerchantInformation',
         'processorInformation' => 'getProcessorInformation'
@@ -147,6 +157,8 @@ class Iccv1instructionsinstructionIdconfirmationsConfirmationData implements Arr
     public function __construct(array $data = null)
     {
         $this->container['clientReferenceInformation'] = isset($data['clientReferenceInformation']) ? $data['clientReferenceInformation'] : null;
+        $this->container['mandateReferenceData'] = isset($data['mandateReferenceData']) ? $data['mandateReferenceData'] : null;
+        $this->container['encryptedPurchaseData'] = isset($data['encryptedPurchaseData']) ? $data['encryptedPurchaseData'] : null;
         $this->container['orderInformation'] = isset($data['orderInformation']) ? $data['orderInformation'] : null;
         $this->container['merchantInformation'] = isset($data['merchantInformation']) ? $data['merchantInformation'] : null;
         $this->container['processorInformation'] = isset($data['processorInformation']) ? $data['processorInformation'] : null;
@@ -206,6 +218,48 @@ class Iccv1instructionsinstructionIdconfirmationsConfirmationData implements Arr
     public function setClientReferenceInformation($clientReferenceInformation)
     {
         $this->container['clientReferenceInformation'] = $clientReferenceInformation;
+
+        return $this;
+    }
+
+    /**
+     * Gets mandateReferenceData
+     * @return \CyberSource\Model\Iccv1instructionsinstructionIdconfirmationsMandateReferenceData[]
+     */
+    public function getMandateReferenceData()
+    {
+        return $this->container['mandateReferenceData'];
+    }
+
+    /**
+     * Sets mandateReferenceData
+     * @param \CyberSource\Model\Iccv1instructionsinstructionIdconfirmationsMandateReferenceData[] $mandateReferenceData (Conditional) Required with exactly one entry for purchase intents created with Credentials for instruction; optional for other purchase intents.
+     * @return $this
+     */
+    public function setMandateReferenceData($mandateReferenceData)
+    {
+        $this->container['mandateReferenceData'] = $mandateReferenceData;
+
+        return $this;
+    }
+
+    /**
+     * Gets encryptedPurchaseData
+     * @return string
+     */
+    public function getEncryptedPurchaseData()
+    {
+        return $this->container['encryptedPurchaseData'];
+    }
+
+    /**
+     * Sets encryptedPurchaseData
+     * @param string $encryptedPurchaseData (Optional) For purchase intents created with Credentials for instruction only. Order and shipping data in JWE form; decrypted only in the event of a dispute. Optional even for the VIC V2 bundle API, where the instruction was created by /icc/v1/credentials-for-instruction; send it when you want the order and shipping details kept on record for dispute resolution.
+     * @return $this
+     */
+    public function setEncryptedPurchaseData($encryptedPurchaseData)
+    {
+        $this->container['encryptedPurchaseData'] = $encryptedPurchaseData;
 
         return $this;
     }

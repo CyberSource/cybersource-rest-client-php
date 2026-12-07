@@ -32,7 +32,7 @@ namespace CyberSource;
  * IccPaymentInstrumentVerificationResultsTest Class Doc Comment
  *
  * @category    Class */
-// * @description IccPaymentInstrumentVerificationResults
+// * @description (Optional)
 /**
  * @package     CyberSource
  * @author      Swagger Codegen team

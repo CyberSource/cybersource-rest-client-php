@@ -57,7 +57,7 @@ class TssV2TransactionsGet200ResponseConsumerAuthenticationInformation implement
         'cavv' => 'string',
         'xid' => 'string',
         'transactionId' => 'string',
-        'strongAuthentication' => '\CyberSource\Model\TssV2TransactionsGet200ResponseConsumerAuthenticationInformationStrongAuthentication'
+        'strongAuthentication' => '\CyberSource\Model\ConsumerAuthenticationInformationStrongAuthentication'
     ];
 
     /**
@@ -269,7 +269,7 @@ class TssV2TransactionsGet200ResponseConsumerAuthenticationInformation implement
 
     /**
      * Gets strongAuthentication
-     * @return \CyberSource\Model\TssV2TransactionsGet200ResponseConsumerAuthenticationInformationStrongAuthentication
+     * @return \CyberSource\Model\ConsumerAuthenticationInformationStrongAuthentication
      */
     public function getStrongAuthentication()
     {
@@ -278,7 +278,7 @@ class TssV2TransactionsGet200ResponseConsumerAuthenticationInformation implement
 
     /**
      * Sets strongAuthentication
-     * @param \CyberSource\Model\TssV2TransactionsGet200ResponseConsumerAuthenticationInformationStrongAuthentication $strongAuthentication
+     * @param \CyberSource\Model\ConsumerAuthenticationInformationStrongAuthentication $strongAuthentication
      * @return $this
      */
     public function setStrongAuthentication($strongAuthentication)

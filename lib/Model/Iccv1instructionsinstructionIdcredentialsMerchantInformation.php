@@ -234,7 +234,7 @@ class Iccv1instructionsinstructionIdcredentialsMerchantInformation implements Ar
 
     /**
      * Sets merchantName
-     * @param string $merchantName Merchant name. Required for the Network's system to facilitate authentication.
+     * @param string $merchantName (Required) Merchant name. Required for the Network's system to facilitate authentication. Maximum length 40 characters. There is no separate merchantDescriptor.name field — provide the merchant name only here.
      * @return $this
      */
     public function setMerchantName($merchantName)
@@ -255,7 +255,7 @@ class Iccv1instructionsinstructionIdcredentialsMerchantInformation implements Ar
 
     /**
      * Sets categoryCode
-     * @param string $categoryCode (Conditional) Code associated with Merchant Category. Describes the merchant's type of business, product or service. If it is checked, it has to be valid value. Ex, \"5311\"
+     * @param string $categoryCode (Conditional) Code associated with Merchant Category. Describes the merchant's type of business, product or service. If it is checked, it has to be valid value. Ex, \"5311\"   Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setCategoryCode($categoryCode)
@@ -318,7 +318,7 @@ class Iccv1instructionsinstructionIdcredentialsMerchantInformation implements Ar
 
     /**
      * Sets language
-     * @param string $language Merchant's preferred locale. For example:[\"en_US\",\"fr_CA\"] ISO language country pair. [ISO 639-1 Code] [ISO 3166-1 alpha-2 country code]
+     * @param string $language (Optional) Merchant's preferred locale. For example:[\"en_US\",\"fr_CA\"] ISO language country pair. [ISO 639-1 Code] [ISO 3166-1 alpha-2 country code]
      * @return $this
      */
     public function setLanguage($language)

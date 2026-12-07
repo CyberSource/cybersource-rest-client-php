@@ -159,4 +159,11 @@ class Ucv1sessionsDataSenderInformationTest extends \PHPUnit\Framework\TestCase
     public function testPropertyAccount()
     {
     }
+
+    /**
+     * Test attribute "email"
+     */
+    public function testPropertyEmail()
+    {
+    }
 }

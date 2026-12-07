@@ -61,7 +61,7 @@ class Ucv1sessionsDataAggregatorInformation implements ArrayAccess
         'state' => 'string',
         'postalCode' => 'string',
         'country' => 'string',
-        'serviceProvidername' => 'string'
+        'serviceProviderName' => 'string'
     ];
 
     /**
@@ -77,7 +77,7 @@ class Ucv1sessionsDataAggregatorInformation implements ArrayAccess
         'state' => null,
         'postalCode' => null,
         'country' => null,
-        'serviceProvidername' => null
+        'serviceProviderName' => null
     ];
 
     public static function swaggerTypes()
@@ -103,7 +103,7 @@ class Ucv1sessionsDataAggregatorInformation implements ArrayAccess
         'state' => 'state',
         'postalCode' => 'postalCode',
         'country' => 'country',
-        'serviceProvidername' => 'serviceProvidername'
+        'serviceProviderName' => 'serviceProviderName'
     ];
 
 
@@ -120,7 +120,7 @@ class Ucv1sessionsDataAggregatorInformation implements ArrayAccess
         'state' => 'setState',
         'postalCode' => 'setPostalCode',
         'country' => 'setCountry',
-        'serviceProvidername' => 'setServiceProvidername'
+        'serviceProviderName' => 'setServiceProviderName'
     ];
 
 
@@ -137,7 +137,7 @@ class Ucv1sessionsDataAggregatorInformation implements ArrayAccess
         'state' => 'getState',
         'postalCode' => 'getPostalCode',
         'country' => 'getCountry',
-        'serviceProvidername' => 'getServiceProvidername'
+        'serviceProviderName' => 'getServiceProviderName'
     ];
 
     public static function attributeMap()
@@ -179,7 +179,7 @@ class Ucv1sessionsDataAggregatorInformation implements ArrayAccess
         $this->container['state'] = isset($data['state']) ? $data['state'] : null;
         $this->container['postalCode'] = isset($data['postalCode']) ? $data['postalCode'] : null;
         $this->container['country'] = isset($data['country']) ? $data['country'] : null;
-        $this->container['serviceProvidername'] = isset($data['serviceProvidername']) ? $data['serviceProvidername'] : null;
+        $this->container['serviceProviderName'] = isset($data['serviceProviderName']) ? $data['serviceProviderName'] : null;
     }
 
     /**
@@ -376,22 +376,22 @@ class Ucv1sessionsDataAggregatorInformation implements ArrayAccess
     }
 
     /**
-     * Gets serviceProvidername
+     * Gets serviceProviderName
      * @return string
      */
-    public function getServiceProvidername()
+    public function getServiceProviderName()
     {
-        return $this->container['serviceProvidername'];
+        return $this->container['serviceProviderName'];
     }
 
     /**
-     * Sets serviceProvidername
-     * @param string $serviceProvidername Contains transfer service provider name.
+     * Sets serviceProviderName
+     * @param string $serviceProviderName Contains transfer service provider name.
      * @return $this
      */
-    public function setServiceProvidername($serviceProvidername)
+    public function setServiceProviderName($serviceProviderName)
     {
-        $this->container['serviceProvidername'] = $serviceProvidername;
+        $this->container['serviceProviderName'] = $serviceProviderName;
 
         return $this;
     }

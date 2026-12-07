@@ -189,7 +189,7 @@ class IccMerchantDescriptor implements ArrayAccess
 
     /**
      * Sets country
-     * @param string $country ISO 3166-1 alpha-2 country code.
+     * @param string $country (Required) ISO 3166-1 alpha-2 country code of the merchant. This is the merchant's own country — it is not derived from the consumer's IP address or device country.
      * @return $this
      */
     public function setCountry($country)
@@ -210,7 +210,7 @@ class IccMerchantDescriptor implements ArrayAccess
 
     /**
      * Sets url
-     * @param string $url Merchant URL.
+     * @param string $url (Required) Merchant URL.
      * @return $this
      */
     public function setUrl($url)

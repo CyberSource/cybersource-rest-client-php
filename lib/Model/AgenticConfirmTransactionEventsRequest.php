@@ -55,7 +55,10 @@ class AgenticConfirmTransactionEventsRequest implements ArrayAccess
     protected static $swaggerTypes = [
         'clientCorrelationId' => 'string',
         'paymentInformation' => '\CyberSource\Model\Iccv1tokensPaymentInformation',
-        'confirmationData' => '\CyberSource\Model\Iccv1instructionsinstructionIdconfirmationsConfirmationData[]'
+        'confirmationData' => '\CyberSource\Model\Iccv1instructionsinstructionIdconfirmationsConfirmationData[]',
+        'agent' => '\CyberSource\Model\Iccv1credentialsforinstructionAgent',
+        'instructionCompleted' => 'bool',
+        'mandatesCompleted' => 'bool'
     ];
 
     /**
@@ -65,7 +68,10 @@ class AgenticConfirmTransactionEventsRequest implements ArrayAccess
     protected static $swaggerFormats = [
         'clientCorrelationId' => null,
         'paymentInformation' => null,
-        'confirmationData' => null
+        'confirmationData' => null,
+        'agent' => null,
+        'instructionCompleted' => null,
+        'mandatesCompleted' => null
     ];
 
     public static function swaggerTypes()
@@ -85,7 +91,10 @@ class AgenticConfirmTransactionEventsRequest implements ArrayAccess
     protected static $attributeMap = [
         'clientCorrelationId' => 'clientCorrelationId',
         'paymentInformation' => 'paymentInformation',
-        'confirmationData' => 'confirmationData'
+        'confirmationData' => 'confirmationData',
+        'agent' => 'agent',
+        'instructionCompleted' => 'instructionCompleted',
+        'mandatesCompleted' => 'mandatesCompleted'
     ];
 
 
@@ -96,7 +105,10 @@ class AgenticConfirmTransactionEventsRequest implements ArrayAccess
     protected static $setters = [
         'clientCorrelationId' => 'setClientCorrelationId',
         'paymentInformation' => 'setPaymentInformation',
-        'confirmationData' => 'setConfirmationData'
+        'confirmationData' => 'setConfirmationData',
+        'agent' => 'setAgent',
+        'instructionCompleted' => 'setInstructionCompleted',
+        'mandatesCompleted' => 'setMandatesCompleted'
     ];
 
 
@@ -107,7 +119,10 @@ class AgenticConfirmTransactionEventsRequest implements ArrayAccess
     protected static $getters = [
         'clientCorrelationId' => 'getClientCorrelationId',
         'paymentInformation' => 'getPaymentInformation',
-        'confirmationData' => 'getConfirmationData'
+        'confirmationData' => 'getConfirmationData',
+        'agent' => 'getAgent',
+        'instructionCompleted' => 'getInstructionCompleted',
+        'mandatesCompleted' => 'getMandatesCompleted'
     ];
 
     public static function attributeMap()
@@ -144,6 +159,9 @@ class AgenticConfirmTransactionEventsRequest implements ArrayAccess
         $this->container['clientCorrelationId'] = isset($data['clientCorrelationId']) ? $data['clientCorrelationId'] : null;
         $this->container['paymentInformation'] = isset($data['paymentInformation']) ? $data['paymentInformation'] : null;
         $this->container['confirmationData'] = isset($data['confirmationData']) ? $data['confirmationData'] : null;
+        $this->container['agent'] = isset($data['agent']) ? $data['agent'] : null;
+        $this->container['instructionCompleted'] = isset($data['instructionCompleted']) ? $data['instructionCompleted'] : null;
+        $this->container['mandatesCompleted'] = isset($data['mandatesCompleted']) ? $data['mandatesCompleted'] : null;
     }
 
     /**
@@ -200,7 +218,7 @@ class AgenticConfirmTransactionEventsRequest implements ArrayAccess
 
     /**
      * Sets clientCorrelationId
-     * @param string $clientCorrelationId Client Correlation Id used during the tokenization or during FIDO assertion.
+     * @param string $clientCorrelationId (Required) Client Correlation Id used during the tokenization or during FIDO assertion. You may reuse a value, but if you do, use the same value consistently across all associated ICC calls.
      * @return $this
      */
     public function setClientCorrelationId($clientCorrelationId)
@@ -248,6 +266,69 @@ class AgenticConfirmTransactionEventsRequest implements ArrayAccess
     public function setConfirmationData($confirmationData)
     {
         $this->container['confirmationData'] = $confirmationData;
+
+        return $this;
+    }
+
+    /**
+     * Gets agent
+     * @return \CyberSource\Model\Iccv1credentialsforinstructionAgent
+     */
+    public function getAgent()
+    {
+        return $this->container['agent'];
+    }
+
+    /**
+     * Sets agent
+     * @param \CyberSource\Model\Iccv1credentialsforinstructionAgent $agent
+     * @return $this
+     */
+    public function setAgent($agent)
+    {
+        $this->container['agent'] = $agent;
+
+        return $this;
+    }
+
+    /**
+     * Gets instructionCompleted
+     * @return bool
+     */
+    public function getInstructionCompleted()
+    {
+        return $this->container['instructionCompleted'];
+    }
+
+    /**
+     * Sets instructionCompleted
+     * @param bool $instructionCompleted (Optional) For purchase intents created with Credentials for instruction only. Set to true to mark the purchase intent COMPLETED and prevent further credential retrievals. Ignored for other purchase intents. Optional even for the VIC V2 bundle API, where the instruction was created by /icc/v1/credentials-for-instruction; when omitted or false, the purchase intent stays ACTIVE. Send true only when no further credential retrievals are needed; it also overrides the mandateReferenceData status values.
+     * @return $this
+     */
+    public function setInstructionCompleted($instructionCompleted)
+    {
+        $this->container['instructionCompleted'] = $instructionCompleted;
+
+        return $this;
+    }
+
+    /**
+     * Gets mandatesCompleted
+     * @return bool
+     */
+    public function getMandatesCompleted()
+    {
+        return $this->container['mandatesCompleted'];
+    }
+
+    /**
+     * Sets mandatesCompleted
+     * @param bool $mandatesCompleted (Optional) For other purchase intents only; ignored for purchase intents created with Credentials for instruction. Set to true to mark all mandates linked to this purchase intent as completed, with your agent treated as the authoritative source for reconciliation.
+     * @return $this
+     */
+    public function setMandatesCompleted($mandatesCompleted)
+    {
+        $this->container['mandatesCompleted'] = $mandatesCompleted;
 
         return $this;
     }

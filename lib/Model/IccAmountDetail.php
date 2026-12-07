@@ -213,7 +213,7 @@ class IccAmountDetail implements ArrayAccess
 
     /**
      * Sets totalAmount
-     * @param string $totalAmount The final amount that the customer needs to pay or paid.
+     * @param string $totalAmount (Required) The final amount that the customer needs to pay or paid.
      * @return $this
      */
     public function setTotalAmount($totalAmount)
@@ -255,7 +255,7 @@ class IccAmountDetail implements ArrayAccess
 
     /**
      * Sets subTotalAmount
-     * @param string $subTotalAmount The total transaction amount before any taxes or discounts are applied.
+     * @param string $subTotalAmount (Optional) The total transaction amount before any taxes or discounts are applied.
      * @return $this
      */
     public function setSubTotalAmount($subTotalAmount)
@@ -276,7 +276,7 @@ class IccAmountDetail implements ArrayAccess
 
     /**
      * Sets discountAmount
-     * @param string $discountAmount The total discount amount applied to the transaction.
+     * @param string $discountAmount (Optional) The total discount amount applied to the transaction.
      * @return $this
      */
     public function setDiscountAmount($discountAmount)
@@ -297,7 +297,7 @@ class IccAmountDetail implements ArrayAccess
 
     /**
      * Sets shippingAmount
-     * @param string $shippingAmount The total shipping and handling cost(amount) applied to the transaction.
+     * @param string $shippingAmount (Optional) The total shipping and handling cost(amount) applied to the transaction.
      * @return $this
      */
     public function setShippingAmount($shippingAmount)
@@ -318,7 +318,7 @@ class IccAmountDetail implements ArrayAccess
 
     /**
      * Sets handlingAmount
-     * @param string $handlingAmount The total shipping and handling cost(amount) applied to the transaction.
+     * @param string $handlingAmount (Optional) The total shipping and handling cost(amount) applied to the transaction.
      * @return $this
      */
     public function setHandlingAmount($handlingAmount)

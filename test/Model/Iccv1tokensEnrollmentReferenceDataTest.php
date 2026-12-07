@@ -32,7 +32,7 @@ namespace CyberSource;
  * Iccv1tokensEnrollmentReferenceDataTest Class Doc Comment
  *
  * @category    Class */
-// * @description Enrollment Reference Data. Links the enrollment to an existing token reference.
+// * @description (Required) Enrollment Reference Data. Links the enrollment to an existing token reference.
 /**
  * @package     CyberSource
  * @author      Swagger Codegen team

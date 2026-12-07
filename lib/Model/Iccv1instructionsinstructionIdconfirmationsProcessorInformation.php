@@ -210,11 +210,11 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation implements
     {
         $invalid_properties = [];
 
-        if ($this->container['transactionType'] === null) {
-            $invalid_properties[] = "'transactionType' can't be null";
-        }
         if ($this->container['transactionStatus'] === null) {
             $invalid_properties[] = "'transactionStatus' can't be null";
+        }
+        if ($this->container['transactionTimestamp'] === null) {
+            $invalid_properties[] = "'transactionTimestamp' can't be null";
         }
         return $invalid_properties;
     }
@@ -228,10 +228,10 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation implements
     public function valid()
     {
 
-        if ($this->container['transactionType'] === null) {
+        if ($this->container['transactionStatus'] === null) {
             return false;
         }
-        if ($this->container['transactionStatus'] === null) {
+        if ($this->container['transactionTimestamp'] === null) {
             return false;
         }
         return true;
@@ -249,7 +249,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation implements
 
     /**
      * Sets dynamicDataId
-     * @param string $dynamicDataId A unique reference ID that represents the dynamic data associated with a transaction
+     * @param string $dynamicDataId (Optional) A unique reference ID that represents the dynamic data associated with a transaction. Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setDynamicDataId($dynamicDataId)
@@ -270,7 +270,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation implements
 
     /**
      * Sets transactionType
-     * @param string $transactionType Type of payment transaction Possible values:   - 'PURCHASE'   - 'AUTHORIZATION'   - 'CAPTURE'   - 'REFUND'   - 'REVERSAL'   - 'VERIFICATION'   - 'CHARGEBACK'   - 'FRAUD'
+     * @param string $transactionType (Conditional) Type of payment transaction. Required for other purchase intents; ignored for purchase intents created with Credentials for instruction. Purchase intents created with Credentials for instruction are those whose instruction was created by /icc/v1/credentials-for-instruction (the VIC V2 bundle API), which has no transaction type.   Possible values:   - 'PURCHASE'   - 'AUTHORIZATION'   - 'CAPTURE'   - 'REFUND'   - 'REVERSAL'   - 'VERIFICATION'   - 'CHARGEBACK'   - 'FRAUD'
      * @return $this
      */
     public function setTransactionType($transactionType)
@@ -291,7 +291,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation implements
 
     /**
      * Sets transactionStatus
-     * @param string $transactionStatus Status of payment transaction Possible values:   - 'APPROVED'   - 'DECLINED'   - 'PENDING'   - 'ERROR'   - 'CANCELLED'
+     * @param string $transactionStatus (Required) Status of payment transaction   Possible values:   - 'APPROVED'   - 'DECLINED'   - 'PENDING'   - 'ERROR'   - 'CANCELLED'    For purchase intents created with Credentials for instruction, only `APPROVED`, `DECLINED`, and `CANCELLED` are accepted.
      * @return $this
      */
     public function setTransactionStatus($transactionStatus)
@@ -312,7 +312,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation implements
 
     /**
      * Sets responseCode
-     * @param string $responseCode 2 Digit Response code sent directly from the payment processor
+     * @param string $responseCode (Optional) 2 Digit Response code sent directly from the payment processor. Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setResponseCode($responseCode)
@@ -333,7 +333,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation implements
 
     /**
      * Sets transactionTimestamp
-     * @param string $transactionTimestamp Date and time of the transaction (UTC time in Epoch format)
+     * @param string $transactionTimestamp (Required) Date and time of the transaction (UTC time in Epoch format)
      * @return $this
      */
     public function setTransactionTimestamp($transactionTimestamp)
@@ -354,7 +354,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation implements
 
     /**
      * Sets approvalCode
-     * @param string $approvalCode Authorization code. Returned when the processor returns this value
+     * @param string $approvalCode (Optional) Authorization code. Returned when the processor returns this value. Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setApprovalCode($approvalCode)
@@ -375,7 +375,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation implements
 
     /**
      * Sets retrievalReferenceNumber
-     * @param string $retrievalReferenceNumber Unique number to identify the transaction. It is used with other data elements to identify and track all messages related to a transaction
+     * @param string $retrievalReferenceNumber (Optional) Unique number to identify the transaction. It is used with other data elements to identify and track all messages related to a transaction. Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setRetrievalReferenceNumber($retrievalReferenceNumber)
@@ -396,7 +396,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation implements
 
     /**
      * Sets systemTraceAuditNumber
-     * @param string $systemTraceAuditNumber System Trace Audit Number. Audit number assigned by the payment network
+     * @param string $systemTraceAuditNumber (Optional) System Trace Audit Number. Audit number assigned by the payment network. Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setSystemTraceAuditNumber($systemTraceAuditNumber)
@@ -417,7 +417,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation implements
 
     /**
      * Sets acquirerReferenceNumber
-     * @param string $acquirerReferenceNumber Acquirer Reference Number. Reference number assigned by the acquirer
+     * @param string $acquirerReferenceNumber (Optional) Acquirer Reference Number. Reference number assigned by the acquirer. Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setAcquirerReferenceNumber($acquirerReferenceNumber)
@@ -459,7 +459,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation implements
 
     /**
      * Sets entryMode
-     * @param string $entryMode Method of entering payment card information Possible values:     - 'EMV'   - 'CONTACTLESS'   - 'MANUAL'   - 'ECOMMERCE'   - 'WALLET'
+     * @param string $entryMode (Optional) Method of entering payment card information   Possible values:     - 'EMV'   - 'CONTACTLESS'   - 'MANUAL'   - 'ECOMMERCE'   - 'WALLET'    Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setEntryMode($entryMode)

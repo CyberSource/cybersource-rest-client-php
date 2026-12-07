@@ -56,7 +56,7 @@ class PaymentsProductsServiceFeeConfigurationInformationConfigurations implement
         'products' => 'map[string,\CyberSource\Model\PaymentsProductsServiceFeeConfigurationInformationConfigurationsProducts]',
         'terminalId' => 'string',
         'merchantId' => 'string',
-        'merchantInformation' => '\CyberSource\Model\PaymentsProductsServiceFeeConfigurationInformationConfigurationsMerchantInformation',
+        'merchantInformation' => '\CyberSource\Model\ConfigurationsMerchantInformation',
         'paymentInformation' => '\CyberSource\Model\PaymentsProductsServiceFeeConfigurationInformationConfigurationsPaymentInformation[]'
     ];
 
@@ -248,7 +248,7 @@ class PaymentsProductsServiceFeeConfigurationInformationConfigurations implement
 
     /**
      * Gets merchantInformation
-     * @return \CyberSource\Model\PaymentsProductsServiceFeeConfigurationInformationConfigurationsMerchantInformation
+     * @return \CyberSource\Model\ConfigurationsMerchantInformation
      */
     public function getMerchantInformation()
     {
@@ -257,7 +257,7 @@ class PaymentsProductsServiceFeeConfigurationInformationConfigurations implement
 
     /**
      * Sets merchantInformation
-     * @param \CyberSource\Model\PaymentsProductsServiceFeeConfigurationInformationConfigurationsMerchantInformation $merchantInformation
+     * @param \CyberSource\Model\ConfigurationsMerchantInformation $merchantInformation
      * @return $this
      */
     public function setMerchantInformation($merchantInformation)

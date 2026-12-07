@@ -58,7 +58,7 @@ class UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsights i
         'name' => 'string',
         'type' => 'string',
         'score' => 'int',
-        'insights' => '\CyberSource\Model\UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsightsInsights',
+        'insights' => '\CyberSource\Model\RISKINSIGHTSPackagesTransactionInsightsInsights',
         'additionalData' => '\CyberSource\Model\VpriTransactionInsightsAdditionalData'
     ];
 
@@ -276,7 +276,7 @@ class UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsights i
 
     /**
      * Gets insights
-     * @return \CyberSource\Model\UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsightsInsights
+     * @return \CyberSource\Model\RISKINSIGHTSPackagesTransactionInsightsInsights
      */
     public function getInsights()
     {
@@ -285,7 +285,7 @@ class UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsights i
 
     /**
      * Sets insights
-     * @param \CyberSource\Model\UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsightsInsights $insights
+     * @param \CyberSource\Model\RISKINSIGHTSPackagesTransactionInsightsInsights $insights
      * @return $this
      */
     public function setInsights($insights)

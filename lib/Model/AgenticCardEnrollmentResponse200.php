@@ -54,7 +54,8 @@ class AgenticCardEnrollmentResponse200 implements ArrayAccess
       */
     protected static $swaggerTypes = [
         'clientCorrelationId' => 'string',
-        'status' => 'string'
+        'status' => 'string',
+        'tokenizedCardId' => 'string'
     ];
 
     /**
@@ -63,7 +64,8 @@ class AgenticCardEnrollmentResponse200 implements ArrayAccess
       */
     protected static $swaggerFormats = [
         'clientCorrelationId' => null,
-        'status' => null
+        'status' => null,
+        'tokenizedCardId' => null
     ];
 
     public static function swaggerTypes()
@@ -82,7 +84,8 @@ class AgenticCardEnrollmentResponse200 implements ArrayAccess
      */
     protected static $attributeMap = [
         'clientCorrelationId' => 'clientCorrelationId',
-        'status' => 'status'
+        'status' => 'status',
+        'tokenizedCardId' => 'tokenizedCardId'
     ];
 
 
@@ -92,7 +95,8 @@ class AgenticCardEnrollmentResponse200 implements ArrayAccess
      */
     protected static $setters = [
         'clientCorrelationId' => 'setClientCorrelationId',
-        'status' => 'setStatus'
+        'status' => 'setStatus',
+        'tokenizedCardId' => 'setTokenizedCardId'
     ];
 
 
@@ -102,7 +106,8 @@ class AgenticCardEnrollmentResponse200 implements ArrayAccess
      */
     protected static $getters = [
         'clientCorrelationId' => 'getClientCorrelationId',
-        'status' => 'getStatus'
+        'status' => 'getStatus',
+        'tokenizedCardId' => 'getTokenizedCardId'
     ];
 
     public static function attributeMap()
@@ -138,6 +143,7 @@ class AgenticCardEnrollmentResponse200 implements ArrayAccess
     {
         $this->container['clientCorrelationId'] = isset($data['clientCorrelationId']) ? $data['clientCorrelationId'] : null;
         $this->container['status'] = isset($data['status']) ? $data['status'] : null;
+        $this->container['tokenizedCardId'] = isset($data['tokenizedCardId']) ? $data['tokenizedCardId'] : null;
     }
 
     /**
@@ -203,12 +209,33 @@ class AgenticCardEnrollmentResponse200 implements ArrayAccess
 
     /**
      * Sets status
-     * @param string $status Enrollment status.
+     * @param string $status Enrollment status.   Possible values:   - `ACTIVE` - enrollment completed. The card is ready to use as a payment reference in subsequent requests.
      * @return $this
      */
     public function setStatus($status)
     {
         $this->container['status'] = $status;
+
+        return $this;
+    }
+
+    /**
+     * Gets tokenizedCardId
+     * @return string
+     */
+    public function getTokenizedCardId()
+    {
+        return $this->container['tokenizedCardId'];
+    }
+
+    /**
+     * Sets tokenizedCardId
+     * @param string $tokenizedCardId Resolved tokenizedCardId when the enroll request used paymentInformation.transientToken. Not present when the request used another payment reference. Use this value as paymentInformation.tokenizedCard.id in subsequent purchase-intent and credential operations.
+     * @return $this
+     */
+    public function setTokenizedCardId($tokenizedCardId)
+    {
+        $this->container['tokenizedCardId'] = $tokenizedCardId;
 
         return $this;
     }

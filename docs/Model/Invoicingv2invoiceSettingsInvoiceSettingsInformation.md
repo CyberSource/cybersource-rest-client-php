@@ -19,7 +19,7 @@ Name | Type | Description | Notes
 **enableMerchantEmailNotifications** | **bool** | Whether you would like to receive payment notification for successful transaction | [optional] [default to false]
 **merchantEmail** | **string** | The merchant&#39;s email address for receiving payment notifications. | [optional] 
 **customLabels** | [**\CyberSource\Model\InvoicingV2InvoicesPost201ResponseInvoiceInformationCustomLabels[]**](InvoicingV2InvoicesPost201ResponseInvoiceInformationCustomLabels.md) | A list of custom labels that allows you to override (rename) default field names and control the visibility of specific fields on invoices and items. If the list is empty, the labels will not be overwritten. | [optional] 
-**customRedirectUrls** | [**\CyberSource\Model\InvoicingV2InvoiceSettingsGet200ResponseInvoiceSettingsInformationCustomRedirectUrls**](InvoicingV2InvoiceSettingsGet200ResponseInvoiceSettingsInformationCustomRedirectUrls.md) |  | [optional] 
+**customRedirectUrls** | [**\CyberSource\Model\InvoiceSettingsInformationCustomRedirectUrls**](InvoiceSettingsInformationCustomRedirectUrls.md) |  | [optional] 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

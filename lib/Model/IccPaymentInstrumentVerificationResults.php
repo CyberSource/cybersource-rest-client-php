@@ -34,6 +34,7 @@ use \ArrayAccess;
  * IccPaymentInstrumentVerificationResults Class Doc Comment
  *
  * @category    Class
+ * @description (Optional)
  * @package     CyberSource
  * @author      Swagger Codegen team
  * @link        https://github.com/swagger-api/swagger-codegen
@@ -176,7 +177,7 @@ class IccPaymentInstrumentVerificationResults implements ArrayAccess
 
     /**
      * Sets cvv2VerificationCode
-     * @param string $cvv2VerificationCode Cvv2 verification result
+     * @param string $cvv2VerificationCode (Optional) Cvv2 verification result
      * @return $this
      */
     public function setCvv2VerificationCode($cvv2VerificationCode)
@@ -197,7 +198,7 @@ class IccPaymentInstrumentVerificationResults implements ArrayAccess
 
     /**
      * Sets addressVerificationCode
-     * @param string $addressVerificationCode Address verification result
+     * @param string $addressVerificationCode (Optional) Address verification result
      * @return $this
      */
     public function setAddressVerificationCode($addressVerificationCode)

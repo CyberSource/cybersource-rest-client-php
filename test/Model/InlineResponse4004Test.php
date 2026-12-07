@@ -77,23 +77,16 @@ class InlineResponse4004Test extends \PHPUnit\Framework\TestCase
     }
 
     /**
-     * Test attribute "correlationId"
+     * Test attribute "submitTimeUtc"
      */
-    public function testPropertyCorrelationId()
+    public function testPropertySubmitTimeUtc()
     {
     }
 
     /**
-     * Test attribute "details"
+     * Test attribute "status"
      */
-    public function testPropertyDetails()
-    {
-    }
-
-    /**
-     * Test attribute "informationLink"
-     */
-    public function testPropertyInformationLink()
+    public function testPropertyStatus()
     {
     }
 
@@ -108,6 +101,13 @@ class InlineResponse4004Test extends \PHPUnit\Framework\TestCase
      * Test attribute "reason"
      */
     public function testPropertyReason()
+    {
+    }
+
+    /**
+     * Test attribute "details"
+     */
+    public function testPropertyDetails()
     {
     }
 }

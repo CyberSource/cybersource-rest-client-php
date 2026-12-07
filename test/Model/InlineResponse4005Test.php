@@ -77,6 +77,13 @@ class InlineResponse4005Test extends \PHPUnit\Framework\TestCase
     }
 
     /**
+     * Test attribute "id"
+     */
+    public function testPropertyId()
+    {
+    }
+
+    /**
      * Test attribute "submitTimeUtc"
      */
     public function testPropertySubmitTimeUtc()
@@ -91,16 +98,16 @@ class InlineResponse4005Test extends \PHPUnit\Framework\TestCase
     }
 
     /**
-     * Test attribute "message"
+     * Test attribute "reason"
      */
-    public function testPropertyMessage()
+    public function testPropertyReason()
     {
     }
 
     /**
-     * Test attribute "reason"
+     * Test attribute "message"
      */
-    public function testPropertyReason()
+    public function testPropertyMessage()
     {
     }
 

@@ -54,7 +54,8 @@ class Ptsv2paymentsidrefundsProcessingInformationRefundOptions implements ArrayA
       */
     protected static $swaggerTypes = [
         'reason' => 'string',
-        'reconciliationIdAlternate' => 'string'
+        'reconciliationIdAlternate' => 'string',
+        'skipFastRefund' => 'bool'
     ];
 
     /**
@@ -63,7 +64,8 @@ class Ptsv2paymentsidrefundsProcessingInformationRefundOptions implements ArrayA
       */
     protected static $swaggerFormats = [
         'reason' => null,
-        'reconciliationIdAlternate' => null
+        'reconciliationIdAlternate' => null,
+        'skipFastRefund' => null
     ];
 
     public static function swaggerTypes()
@@ -82,7 +84,8 @@ class Ptsv2paymentsidrefundsProcessingInformationRefundOptions implements ArrayA
      */
     protected static $attributeMap = [
         'reason' => 'reason',
-        'reconciliationIdAlternate' => 'reconciliationIdAlternate'
+        'reconciliationIdAlternate' => 'reconciliationIdAlternate',
+        'skipFastRefund' => 'skipFastRefund'
     ];
 
 
@@ -92,7 +95,8 @@ class Ptsv2paymentsidrefundsProcessingInformationRefundOptions implements ArrayA
      */
     protected static $setters = [
         'reason' => 'setReason',
-        'reconciliationIdAlternate' => 'setReconciliationIdAlternate'
+        'reconciliationIdAlternate' => 'setReconciliationIdAlternate',
+        'skipFastRefund' => 'setSkipFastRefund'
     ];
 
 
@@ -102,7 +106,8 @@ class Ptsv2paymentsidrefundsProcessingInformationRefundOptions implements ArrayA
      */
     protected static $getters = [
         'reason' => 'getReason',
-        'reconciliationIdAlternate' => 'getReconciliationIdAlternate'
+        'reconciliationIdAlternate' => 'getReconciliationIdAlternate',
+        'skipFastRefund' => 'getSkipFastRefund'
     ];
 
     public static function attributeMap()
@@ -138,6 +143,7 @@ class Ptsv2paymentsidrefundsProcessingInformationRefundOptions implements ArrayA
     {
         $this->container['reason'] = isset($data['reason']) ? $data['reason'] : null;
         $this->container['reconciliationIdAlternate'] = isset($data['reconciliationIdAlternate']) ? $data['reconciliationIdAlternate'] : null;
+        $this->container['skipFastRefund'] = isset($data['skipFastRefund']) ? $data['skipFastRefund'] : null;
     }
 
     /**
@@ -203,6 +209,27 @@ class Ptsv2paymentsidrefundsProcessingInformationRefundOptions implements ArrayA
     public function setReconciliationIdAlternate($reconciliationIdAlternate)
     {
         $this->container['reconciliationIdAlternate'] = $reconciliationIdAlternate;
+
+        return $this;
+    }
+
+    /**
+     * Gets skipFastRefund
+     * @return bool
+     */
+    public function getSkipFastRefund()
+    {
+        return $this->container['skipFastRefund'];
+    }
+
+    /**
+     * Sets skipFastRefund
+     * @param bool $skipFastRefund Indicates whether to skip fast refund processing for this refund request.  Applicable to follow-on refunds for merchants in India that use VPC processors.  Possible values: - `true`: Process the refund as a standard batch file refund. - `false`: Process the refund as a fast refund.
+     * @return $this
+     */
+    public function setSkipFastRefund($skipFastRefund)
+    {
+        $this->container['skipFastRefund'] = $skipFastRefund;
 
         return $this;
     }

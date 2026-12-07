@@ -32,7 +32,7 @@ namespace CyberSource;
  * Iccv1instructionsinstructionIdconfirmationsMerchantInformationTest Class Doc Comment
  *
  * @category    Class */
-// * @description Merchant Information data
+// * @description (Optional) Merchant Information data
 /**
  * @package     CyberSource
  * @author      Swagger Codegen team
@@ -94,6 +94,13 @@ class Iccv1instructionsinstructionIdconfirmationsMerchantInformationTest extends
      * Test attribute "categoryCode"
      */
     public function testPropertyCategoryCode()
+    {
+    }
+
+    /**
+     * Test attribute "merchantDescriptor"
+     */
+    public function testPropertyMerchantDescriptor()
     {
     }
 }

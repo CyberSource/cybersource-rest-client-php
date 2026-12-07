@@ -89,4 +89,11 @@ class Ptsv2creditsProcessingInformationRefundOptionsTest extends \PHPUnit\Framew
     public function testPropertyReconciliationIdAlternate()
     {
     }
+
+    /**
+     * Test attribute "skipFastRefund"
+     */
+    public function testPropertySkipFastRefund()
+    {
+    }
 }

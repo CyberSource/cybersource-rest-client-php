@@ -82,4 +82,11 @@ class TssV2TransactionsGet200ResponseMerchantInformationTest extends \PHPUnit\Fr
     public function testPropertyMerchantDescriptor()
     {
     }
+
+    /**
+     * Test attribute "acquirerId"
+     */
+    public function testPropertyAcquirerId()
+    {
+    }
 }

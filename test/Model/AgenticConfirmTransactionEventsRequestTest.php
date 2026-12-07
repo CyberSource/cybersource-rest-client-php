@@ -96,4 +96,25 @@ class AgenticConfirmTransactionEventsRequestTest extends \PHPUnit\Framework\Test
     public function testPropertyConfirmationData()
     {
     }
+
+    /**
+     * Test attribute "agent"
+     */
+    public function testPropertyAgent()
+    {
+    }
+
+    /**
+     * Test attribute "instructionCompleted"
+     */
+    public function testPropertyInstructionCompleted()
+    {
+    }
+
+    /**
+     * Test attribute "mandatesCompleted"
+     */
+    public function testPropertyMandatesCompleted()
+    {
+    }
 }

@@ -166,4 +166,11 @@ class Ucv1sessionsDataOrderInformationShipToTest extends \PHPUnit\Framework\Test
     public function testPropertyEmail()
     {
     }
+
+    /**
+     * Test attribute "method"
+     */
+    public function testPropertyMethod()
+    {
+    }
 }

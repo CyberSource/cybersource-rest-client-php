@@ -224,7 +224,7 @@ class Iccv1tokensConsentData implements ArrayAccess
 
     /**
      * Sets id
-     * @param string $id Unique identifier for the consent.
+     * @param string $id (Required) Unique identifier for the consent.
      * @return $this
      */
     public function setId($id)
@@ -245,7 +245,7 @@ class Iccv1tokensConsentData implements ArrayAccess
 
     /**
      * Sets type
-     * @param string $type Type of the consent.   Possible value:     - `PERSONALIZATION`
+     * @param string $type (Required) Type of the consent.   Possible value:     - `PERSONALIZATION`
      * @return $this
      */
     public function setType($type)
@@ -266,7 +266,7 @@ class Iccv1tokensConsentData implements ArrayAccess
 
     /**
      * Sets source
-     * @param string $source Source of the consent.
+     * @param string $source (Required) Source of the consent.
      * @return $this
      */
     public function setSource($source)
@@ -287,7 +287,7 @@ class Iccv1tokensConsentData implements ArrayAccess
 
     /**
      * Sets acceptedTime
-     * @param string $acceptedTime Date and time when the consent was accepted by the consumer. UTC time in Unix epoch format.
+     * @param string $acceptedTime (Required) Date and time when the consent was accepted by the consumer. UTC time in Unix epoch format.
      * @return $this
      */
     public function setAcceptedTime($acceptedTime)
@@ -308,7 +308,7 @@ class Iccv1tokensConsentData implements ArrayAccess
 
     /**
      * Sets effectiveUntil
-     * @param string $effectiveUntil Date and time until which the consent remains effective. UTC time in Unix epoch format.
+     * @param string $effectiveUntil (Required) Date and time until which the consent remains effective. UTC time in Unix epoch format.
      * @return $this
      */
     public function setEffectiveUntil($effectiveUntil)

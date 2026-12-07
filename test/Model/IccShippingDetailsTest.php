@@ -32,7 +32,7 @@ namespace CyberSource;
  * IccShippingDetailsTest Class Doc Comment
  *
  * @category    Class */
-// * @description Shipping Details data.
+// * @description (Optional) Ignored for purchase intents created with Credentials for instruction.
 /**
  * @package     CyberSource
  * @author      Swagger Codegen team

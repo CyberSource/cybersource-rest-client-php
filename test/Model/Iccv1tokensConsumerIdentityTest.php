@@ -32,7 +32,7 @@ namespace CyberSource;
  * Iccv1tokensConsumerIdentityTest Class Doc Comment
  *
  * @category    Class */
-// * @description Consumer Identity data. Identifies the consumer using an email address or phone number.
+// * @description Consumer Identity data. Identifies the consumer by email address, phone number, or user name when enrolling a card (Enroll a card, inline enrollment in Autofill transaction, or Credentials for instruction). Not accepted on Initiate, Update, or Cancel a purchase intent.
 /**
  * @package     CyberSource
  * @author      Swagger Codegen team
