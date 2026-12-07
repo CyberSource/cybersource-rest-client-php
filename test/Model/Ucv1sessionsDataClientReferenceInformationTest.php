@@ -103,4 +103,18 @@ class Ucv1sessionsDataClientReferenceInformationTest extends \PHPUnit\Framework\
     public function testPropertyPartner()
     {
     }
+
+    /**
+     * Test attribute "reconciliationId"
+     */
+    public function testPropertyReconciliationId()
+    {
+    }
+
+    /**
+     * Test attribute "apiKey"
+     */
+    public function testPropertyApiKey()
+    {
+    }
 }

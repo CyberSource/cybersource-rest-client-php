@@ -56,7 +56,8 @@ class AgenticCancelPurchaseIntentRequest implements ArrayAccess
         'clientCorrelationId' => 'string',
         'paymentInformation' => '\CyberSource\Model\Iccv1tokensPaymentInformation',
         'deviceInformation' => '\CyberSource\Model\Iccv1tokensDeviceInformation',
-        'assuranceData' => '\CyberSource\Model\Iccv1tokensAssuranceData[]'
+        'assuranceData' => '\CyberSource\Model\Iccv1tokensAssuranceData[]',
+        'agent' => '\CyberSource\Model\Iccv1credentialsforinstructionAgent'
     ];
 
     /**
@@ -67,7 +68,8 @@ class AgenticCancelPurchaseIntentRequest implements ArrayAccess
         'clientCorrelationId' => null,
         'paymentInformation' => null,
         'deviceInformation' => null,
-        'assuranceData' => null
+        'assuranceData' => null,
+        'agent' => null
     ];
 
     public static function swaggerTypes()
@@ -88,7 +90,8 @@ class AgenticCancelPurchaseIntentRequest implements ArrayAccess
         'clientCorrelationId' => 'clientCorrelationId',
         'paymentInformation' => 'paymentInformation',
         'deviceInformation' => 'deviceInformation',
-        'assuranceData' => 'assuranceData'
+        'assuranceData' => 'assuranceData',
+        'agent' => 'agent'
     ];
 
 
@@ -100,7 +103,8 @@ class AgenticCancelPurchaseIntentRequest implements ArrayAccess
         'clientCorrelationId' => 'setClientCorrelationId',
         'paymentInformation' => 'setPaymentInformation',
         'deviceInformation' => 'setDeviceInformation',
-        'assuranceData' => 'setAssuranceData'
+        'assuranceData' => 'setAssuranceData',
+        'agent' => 'setAgent'
     ];
 
 
@@ -112,7 +116,8 @@ class AgenticCancelPurchaseIntentRequest implements ArrayAccess
         'clientCorrelationId' => 'getClientCorrelationId',
         'paymentInformation' => 'getPaymentInformation',
         'deviceInformation' => 'getDeviceInformation',
-        'assuranceData' => 'getAssuranceData'
+        'assuranceData' => 'getAssuranceData',
+        'agent' => 'getAgent'
     ];
 
     public static function attributeMap()
@@ -150,6 +155,7 @@ class AgenticCancelPurchaseIntentRequest implements ArrayAccess
         $this->container['paymentInformation'] = isset($data['paymentInformation']) ? $data['paymentInformation'] : null;
         $this->container['deviceInformation'] = isset($data['deviceInformation']) ? $data['deviceInformation'] : null;
         $this->container['assuranceData'] = isset($data['assuranceData']) ? $data['assuranceData'] : null;
+        $this->container['agent'] = isset($data['agent']) ? $data['agent'] : null;
     }
 
     /**
@@ -163,6 +169,9 @@ class AgenticCancelPurchaseIntentRequest implements ArrayAccess
 
         if ($this->container['clientCorrelationId'] === null) {
             $invalid_properties[] = "'clientCorrelationId' can't be null";
+        }
+        if ($this->container['paymentInformation'] === null) {
+            $invalid_properties[] = "'paymentInformation' can't be null";
         }
         if ($this->container['deviceInformation'] === null) {
             $invalid_properties[] = "'deviceInformation' can't be null";
@@ -183,6 +192,9 @@ class AgenticCancelPurchaseIntentRequest implements ArrayAccess
     {
 
         if ($this->container['clientCorrelationId'] === null) {
+            return false;
+        }
+        if ($this->container['paymentInformation'] === null) {
             return false;
         }
         if ($this->container['deviceInformation'] === null) {
@@ -206,7 +218,7 @@ class AgenticCancelPurchaseIntentRequest implements ArrayAccess
 
     /**
      * Sets clientCorrelationId
-     * @param string $clientCorrelationId Client Correlation Id used during the tokenization or during FIDO assertion.
+     * @param string $clientCorrelationId (Required) Client Correlation Id used during the tokenization or during FIDO assertion. You may reuse a value, but if you do, use the same value consistently across all associated ICC calls.
      * @return $this
      */
     public function setClientCorrelationId($clientCorrelationId)
@@ -269,12 +281,33 @@ class AgenticCancelPurchaseIntentRequest implements ArrayAccess
 
     /**
      * Sets assuranceData
-     * @param \CyberSource\Model\Iccv1tokensAssuranceData[] $assuranceData Assurance data.
+     * @param \CyberSource\Model\Iccv1tokensAssuranceData[] $assuranceData (Required) Assurance data.   Not used for purchase intents created with Credentials for instruction, though it is still required; populate it the same way you would for other purchase intents.
      * @return $this
      */
     public function setAssuranceData($assuranceData)
     {
         $this->container['assuranceData'] = $assuranceData;
+
+        return $this;
+    }
+
+    /**
+     * Gets agent
+     * @return \CyberSource\Model\Iccv1credentialsforinstructionAgent
+     */
+    public function getAgent()
+    {
+        return $this->container['agent'];
+    }
+
+    /**
+     * Sets agent
+     * @param \CyberSource\Model\Iccv1credentialsforinstructionAgent $agent
+     * @return $this
+     */
+    public function setAgent($agent)
+    {
+        $this->container['agent'] = $agent;
 
         return $this;
     }

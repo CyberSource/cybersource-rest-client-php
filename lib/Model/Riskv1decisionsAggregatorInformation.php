@@ -53,7 +53,7 @@ class Riskv1decisionsAggregatorInformation implements ArrayAccess
       * @var string[]
       */
     protected static $swaggerTypes = [
-        'serviceProviderName' => 'string'
+        'serviceProvidername' => 'string'
     ];
 
     /**
@@ -61,7 +61,7 @@ class Riskv1decisionsAggregatorInformation implements ArrayAccess
       * @var string[]
       */
     protected static $swaggerFormats = [
-        'serviceProviderName' => null
+        'serviceProvidername' => null
     ];
 
     public static function swaggerTypes()
@@ -79,7 +79,7 @@ class Riskv1decisionsAggregatorInformation implements ArrayAccess
      * @var string[]
      */
     protected static $attributeMap = [
-        'serviceProviderName' => 'serviceProviderName'
+        'serviceProvidername' => 'serviceProvidername'
     ];
 
 
@@ -88,7 +88,7 @@ class Riskv1decisionsAggregatorInformation implements ArrayAccess
      * @var string[]
      */
     protected static $setters = [
-        'serviceProviderName' => 'setServiceProviderName'
+        'serviceProvidername' => 'setServiceProvidername'
     ];
 
 
@@ -97,7 +97,7 @@ class Riskv1decisionsAggregatorInformation implements ArrayAccess
      * @var string[]
      */
     protected static $getters = [
-        'serviceProviderName' => 'getServiceProviderName'
+        'serviceProvidername' => 'getServiceProvidername'
     ];
 
     public static function attributeMap()
@@ -131,7 +131,7 @@ class Riskv1decisionsAggregatorInformation implements ArrayAccess
      */
     public function __construct(array $data = null)
     {
-        $this->container['serviceProviderName'] = isset($data['serviceProviderName']) ? $data['serviceProviderName'] : null;
+        $this->container['serviceProvidername'] = isset($data['serviceProvidername']) ? $data['serviceProvidername'] : null;
     }
 
     /**
@@ -160,22 +160,22 @@ class Riskv1decisionsAggregatorInformation implements ArrayAccess
 
 
     /**
-     * Gets serviceProviderName
+     * Gets serviceProvidername
      * @return string
      */
-    public function getServiceProviderName()
+    public function getServiceProvidername()
     {
-        return $this->container['serviceProviderName'];
+        return $this->container['serviceProvidername'];
     }
 
     /**
-     * Sets serviceProviderName
-     * @param string $serviceProviderName Full payfac (payment facilitator) name required to assist issuer screening.
+     * Sets serviceProvidername
+     * @param string $serviceProvidername Full payfac (payment facilitator) name required to assist issuer screening.
      * @return $this
      */
-    public function setServiceProviderName($serviceProviderName)
+    public function setServiceProvidername($serviceProvidername)
     {
-        $this->container['serviceProviderName'] = $serviceProviderName;
+        $this->container['serviceProvidername'] = $serviceProvidername;
 
         return $this;
     }

@@ -32,7 +32,7 @@ namespace CyberSource;
  * Iccv1instructionsinstructionIdconfirmationsOrderInformationTest Class Doc Comment
  *
  * @category    Class */
-// * @description Iccv1instructionsinstructionIdconfirmationsOrderInformation
+// * @description (Conditional) Required (with amountDetail) for purchase intents created with Credentials for instruction; optional for other purchase intents.
 /**
  * @package     CyberSource
  * @author      Swagger Codegen team

@@ -13,6 +13,9 @@
         <testsuite name="authentication">
             <directory>./test/Authentication</directory>
         </testsuite>
+        <testsuite name="client">
+            <directory>./test/Client</directory>
+        </testsuite>
     </testsuites>
 
     <filter>

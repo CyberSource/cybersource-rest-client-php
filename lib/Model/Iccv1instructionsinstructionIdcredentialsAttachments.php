@@ -156,6 +156,15 @@ class Iccv1instructionsinstructionIdcredentialsAttachments implements ArrayAcces
     {
         $invalid_properties = [];
 
+        if ($this->container['name'] === null) {
+            $invalid_properties[] = "'name' can't be null";
+        }
+        if ($this->container['contentType'] === null) {
+            $invalid_properties[] = "'contentType' can't be null";
+        }
+        if ($this->container['content'] === null) {
+            $invalid_properties[] = "'content' can't be null";
+        }
         return $invalid_properties;
     }
 
@@ -168,6 +177,15 @@ class Iccv1instructionsinstructionIdcredentialsAttachments implements ArrayAcces
     public function valid()
     {
 
+        if ($this->container['name'] === null) {
+            return false;
+        }
+        if ($this->container['contentType'] === null) {
+            return false;
+        }
+        if ($this->container['content'] === null) {
+            return false;
+        }
         return true;
     }
 
@@ -183,7 +201,7 @@ class Iccv1instructionsinstructionIdcredentialsAttachments implements ArrayAcces
 
     /**
      * Sets name
-     * @param string $name Type/Name of the image. For example - product, payment confirmation, cart etc.
+     * @param string $name (Required when an attachment is sent) Type/Name of the image. For example - product, payment confirmation, cart etc.
      * @return $this
      */
     public function setName($name)
@@ -204,7 +222,7 @@ class Iccv1instructionsinstructionIdcredentialsAttachments implements ArrayAcces
 
     /**
      * Sets contentType
-     * @param string $contentType Content Type of the image. For example - image/jpeg, image/png, application/pdf etc.
+     * @param string $contentType (Required when an attachment is sent) Content Type of the image. For example - image/jpeg, image/png, application/pdf etc.
      * @return $this
      */
     public function setContentType($contentType)
@@ -225,7 +243,7 @@ class Iccv1instructionsinstructionIdcredentialsAttachments implements ArrayAcces
 
     /**
      * Sets content
-     * @param string $content Image(Binary) in Base64 encoded with no padding.
+     * @param string $content (Required when an attachment is sent) Image(Binary) in Base64 encoded with no padding.
      * @return $this
      */
     public function setContent($content)

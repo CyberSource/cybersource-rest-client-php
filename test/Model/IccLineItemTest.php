@@ -32,7 +32,7 @@ namespace CyberSource;
  * IccLineItemTest Class Doc Comment
  *
  * @category    Class */
-// * @description IccLineItem
+// * @description (Optional)
 /**
  * @package     CyberSource
  * @author      Swagger Codegen team

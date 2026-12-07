@@ -55,7 +55,7 @@ class ReportingV3InterchangeClearingLevelDetailsGet200Response implements ArrayA
     protected static $swaggerTypes = [
         'startDate' => '\DateTime',
         'endDate' => '\DateTime',
-        'interchangeClearingLevelDetails' => '\CyberSource\Model\ReportingV3InterchangeClearingLevelDetailsGet200ResponseInterchangeClearingLevelDetails[]'
+        'interchangeClearingLevelDetails' => '\CyberSource\Model\InterchangeClearingLevelDetails[]'
     ];
 
     /**
@@ -215,7 +215,7 @@ class ReportingV3InterchangeClearingLevelDetailsGet200Response implements ArrayA
 
     /**
      * Gets interchangeClearingLevelDetails
-     * @return \CyberSource\Model\ReportingV3InterchangeClearingLevelDetailsGet200ResponseInterchangeClearingLevelDetails[]
+     * @return \CyberSource\Model\InterchangeClearingLevelDetails[]
      */
     public function getInterchangeClearingLevelDetails()
     {
@@ -224,7 +224,7 @@ class ReportingV3InterchangeClearingLevelDetailsGet200Response implements ArrayA
 
     /**
      * Sets interchangeClearingLevelDetails
-     * @param \CyberSource\Model\ReportingV3InterchangeClearingLevelDetailsGet200ResponseInterchangeClearingLevelDetails[] $interchangeClearingLevelDetails List of InterchangeClearingLevelDetail
+     * @param \CyberSource\Model\InterchangeClearingLevelDetails[] $interchangeClearingLevelDetails List of InterchangeClearingLevelDetail
      * @return $this
      */
     public function setInterchangeClearingLevelDetails($interchangeClearingLevelDetails)

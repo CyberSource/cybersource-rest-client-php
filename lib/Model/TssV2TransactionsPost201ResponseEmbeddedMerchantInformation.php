@@ -53,7 +53,8 @@ class TssV2TransactionsPost201ResponseEmbeddedMerchantInformation implements Arr
       * @var string[]
       */
     protected static $swaggerTypes = [
-        'resellerId' => 'string'
+        'resellerId' => 'string',
+        'acquirerId' => 'string'
     ];
 
     /**
@@ -61,7 +62,8 @@ class TssV2TransactionsPost201ResponseEmbeddedMerchantInformation implements Arr
       * @var string[]
       */
     protected static $swaggerFormats = [
-        'resellerId' => null
+        'resellerId' => null,
+        'acquirerId' => null
     ];
 
     public static function swaggerTypes()
@@ -79,7 +81,8 @@ class TssV2TransactionsPost201ResponseEmbeddedMerchantInformation implements Arr
      * @var string[]
      */
     protected static $attributeMap = [
-        'resellerId' => 'resellerId'
+        'resellerId' => 'resellerId',
+        'acquirerId' => 'acquirerId'
     ];
 
 
@@ -88,7 +91,8 @@ class TssV2TransactionsPost201ResponseEmbeddedMerchantInformation implements Arr
      * @var string[]
      */
     protected static $setters = [
-        'resellerId' => 'setResellerId'
+        'resellerId' => 'setResellerId',
+        'acquirerId' => 'setAcquirerId'
     ];
 
 
@@ -97,7 +101,8 @@ class TssV2TransactionsPost201ResponseEmbeddedMerchantInformation implements Arr
      * @var string[]
      */
     protected static $getters = [
-        'resellerId' => 'getResellerId'
+        'resellerId' => 'getResellerId',
+        'acquirerId' => 'getAcquirerId'
     ];
 
     public static function attributeMap()
@@ -132,6 +137,7 @@ class TssV2TransactionsPost201ResponseEmbeddedMerchantInformation implements Arr
     public function __construct(array $data = null)
     {
         $this->container['resellerId'] = isset($data['resellerId']) ? $data['resellerId'] : null;
+        $this->container['acquirerId'] = isset($data['acquirerId']) ? $data['acquirerId'] : null;
     }
 
     /**
@@ -176,6 +182,27 @@ class TssV2TransactionsPost201ResponseEmbeddedMerchantInformation implements Arr
     public function setResellerId($resellerId)
     {
         $this->container['resellerId'] = $resellerId;
+
+        return $this;
+    }
+
+    /**
+     * Gets acquirerId
+     * @return string
+     */
+    public function getAcquirerId()
+    {
+        return $this->container['acquirerId'];
+    }
+
+    /**
+     * Sets acquirerId
+     * @param string $acquirerId Identifier for the Acquirer Organization
+     * @return $this
+     */
+    public function setAcquirerId($acquirerId)
+    {
+        $this->container['acquirerId'] = $acquirerId;
 
         return $this;
     }

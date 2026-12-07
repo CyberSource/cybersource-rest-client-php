@@ -84,6 +84,13 @@ class Ptsv2paymentsidcapturesBuyerInformationTest extends \PHPUnit\Framework\Tes
     }
 
     /**
+     * Test attribute "customerAccountId"
+     */
+    public function testPropertyCustomerAccountId()
+    {
+    }
+
+    /**
      * Test attribute "vatRegistrationNumber"
      */
     public function testPropertyVatRegistrationNumber()

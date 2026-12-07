@@ -32,7 +32,7 @@ namespace CyberSource;
  * InlineResponse4006Test Class Doc Comment
  *
  * @category    Class */
-// * @description InlineResponse4006
+// * @description Standard error response returned for all 4xx and 5xx status codes.
 /**
  * @package     CyberSource
  * @author      Swagger Codegen team
@@ -77,30 +77,9 @@ class InlineResponse4006Test extends \PHPUnit\Framework\TestCase
     }
 
     /**
-     * Test attribute "id"
+     * Test attribute "error"
      */
-    public function testPropertyId()
-    {
-    }
-
-    /**
-     * Test attribute "submitTimeUtc"
-     */
-    public function testPropertySubmitTimeUtc()
-    {
-    }
-
-    /**
-     * Test attribute "status"
-     */
-    public function testPropertyStatus()
-    {
-    }
-
-    /**
-     * Test attribute "reason"
-     */
-    public function testPropertyReason()
+    public function testPropertyError()
     {
     }
 
@@ -112,9 +91,23 @@ class InlineResponse4006Test extends \PHPUnit\Framework\TestCase
     }
 
     /**
-     * Test attribute "details"
+     * Test attribute "status"
      */
-    public function testPropertyDetails()
+    public function testPropertyStatus()
+    {
+    }
+
+    /**
+     * Test attribute "timestamp"
+     */
+    public function testPropertyTimestamp()
+    {
+    }
+
+    /**
+     * Test attribute "path"
+     */
+    public function testPropertyPath()
     {
     }
 }

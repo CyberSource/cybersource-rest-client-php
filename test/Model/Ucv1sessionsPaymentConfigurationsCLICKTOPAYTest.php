@@ -89,4 +89,25 @@ class Ucv1sessionsPaymentConfigurationsCLICKTOPAYTest extends \PHPUnit\Framework
     public function testPropertyAllowedCardNetworks()
     {
     }
+
+    /**
+     * Test attribute "recognitionTokens"
+     */
+    public function testPropertyRecognitionTokens()
+    {
+    }
+
+    /**
+     * Test attribute "networkConfigurations"
+     */
+    public function testPropertyNetworkConfigurations()
+    {
+    }
+
+    /**
+     * Test attribute "authenticationPreferences"
+     */
+    public function testPropertyAuthenticationPreferences()
+    {
+    }
 }

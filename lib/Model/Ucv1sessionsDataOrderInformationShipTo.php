@@ -65,7 +65,8 @@ class Ucv1sessionsDataOrderInformationShipTo implements ArrayAccess
         'postalCode' => 'string',
         'firstName' => 'string',
         'lastName' => 'string',
-        'email' => 'string'
+        'email' => 'string',
+        'method' => 'string'
     ];
 
     /**
@@ -85,7 +86,8 @@ class Ucv1sessionsDataOrderInformationShipTo implements ArrayAccess
         'postalCode' => null,
         'firstName' => null,
         'lastName' => null,
-        'email' => null
+        'email' => null,
+        'method' => null
     ];
 
     public static function swaggerTypes()
@@ -115,7 +117,8 @@ class Ucv1sessionsDataOrderInformationShipTo implements ArrayAccess
         'postalCode' => 'postalCode',
         'firstName' => 'firstName',
         'lastName' => 'lastName',
-        'email' => 'email'
+        'email' => 'email',
+        'method' => 'method'
     ];
 
 
@@ -136,7 +139,8 @@ class Ucv1sessionsDataOrderInformationShipTo implements ArrayAccess
         'postalCode' => 'setPostalCode',
         'firstName' => 'setFirstName',
         'lastName' => 'setLastName',
-        'email' => 'setEmail'
+        'email' => 'setEmail',
+        'method' => 'setMethod'
     ];
 
 
@@ -157,7 +161,8 @@ class Ucv1sessionsDataOrderInformationShipTo implements ArrayAccess
         'postalCode' => 'getPostalCode',
         'firstName' => 'getFirstName',
         'lastName' => 'getLastName',
-        'email' => 'getEmail'
+        'email' => 'getEmail',
+        'method' => 'getMethod'
     ];
 
     public static function attributeMap()
@@ -204,6 +209,7 @@ class Ucv1sessionsDataOrderInformationShipTo implements ArrayAccess
         $this->container['firstName'] = isset($data['firstName']) ? $data['firstName'] : null;
         $this->container['lastName'] = isset($data['lastName']) ? $data['lastName'] : null;
         $this->container['email'] = isset($data['email']) ? $data['email'] : null;
+        $this->container['method'] = isset($data['method']) ? $data['method'] : null;
     }
 
     /**
@@ -500,6 +506,27 @@ class Ucv1sessionsDataOrderInformationShipTo implements ArrayAccess
     public function setEmail($email)
     {
         $this->container['email'] = $email;
+
+        return $this;
+    }
+
+    /**
+     * Gets method
+     * @return string
+     */
+    public function getMethod()
+    {
+        return $this->container['method'];
+    }
+
+    /**
+     * Sets method
+     * @param string $method Shipping method for the product. Possible values: - lowcost: Lowest-cost service - sameday: Courier or same-day service - oneday: Next-day or overnight service - twoday: Two-day service - threeday: Three-day service - pickup: Store pick-up - other: Other shipping method - none: No shipping method because product is a service or subscription<br><br>  Required for American Express SafeKey (U.S.).<br><br>  Optional field.
+     * @return $this
+     */
+    public function setMethod($method)
+    {
+        $this->container['method'] = $method;
 
         return $this;
     }

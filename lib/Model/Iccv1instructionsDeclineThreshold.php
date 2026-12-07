@@ -150,6 +150,12 @@ class Iccv1instructionsDeclineThreshold implements ArrayAccess
     {
         $invalid_properties = [];
 
+        if ($this->container['amount'] === null) {
+            $invalid_properties[] = "'amount' can't be null";
+        }
+        if ($this->container['currencyCode'] === null) {
+            $invalid_properties[] = "'currencyCode' can't be null";
+        }
         return $invalid_properties;
     }
 
@@ -162,6 +168,12 @@ class Iccv1instructionsDeclineThreshold implements ArrayAccess
     public function valid()
     {
 
+        if ($this->container['amount'] === null) {
+            return false;
+        }
+        if ($this->container['currencyCode'] === null) {
+            return false;
+        }
         return true;
     }
 
@@ -177,7 +189,7 @@ class Iccv1instructionsDeclineThreshold implements ArrayAccess
 
     /**
      * Sets amount
-     * @param string $amount Transaction Decline Threshold amount.
+     * @param string $amount (Required) Transaction Decline Threshold amount.
      * @return $this
      */
     public function setAmount($amount)
@@ -198,7 +210,7 @@ class Iccv1instructionsDeclineThreshold implements ArrayAccess
 
     /**
      * Sets currencyCode
-     * @param string $currencyCode ISO 4217 currency code. Currency in which the Transaction Decline Threshold amount is expressed.
+     * @param string $currencyCode (Required) Any 3-character ISO 4217 currency code is accepted; there is no additional currency restriction. Currency in which the Transaction Decline Threshold amount is expressed.
      * @return $this
      */
     public function setCurrencyCode($currencyCode)

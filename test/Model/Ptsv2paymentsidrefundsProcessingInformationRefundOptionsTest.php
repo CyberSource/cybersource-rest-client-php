@@ -89,4 +89,11 @@ class Ptsv2paymentsidrefundsProcessingInformationRefundOptionsTest extends \PHPU
     public function testPropertyReconciliationIdAlternate()
     {
     }
+
+    /**
+     * Test attribute "skipFastRefund"
+     */
+    public function testPropertySkipFastRefund()
+    {
+    }
 }

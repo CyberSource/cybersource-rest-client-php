@@ -215,7 +215,7 @@ class AgenticCreatePurchaseIntentResponse200 implements ArrayAccess
 
     /**
      * Sets status
-     * @param string $status Purchase status.
+     * @param string $status Not returned on a 200 response. A 200 response means the request succeeded; status values are returned only on a 202 response.
      * @return $this
      */
     public function setStatus($status)

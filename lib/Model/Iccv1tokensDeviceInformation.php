@@ -231,7 +231,7 @@ class Iccv1tokensDeviceInformation implements ArrayAccess
 
     /**
      * Sets userAgent
-     * @param string $userAgent Base64 Encoded userAgent string of the connecting client application, with no padding.   User agent string of the connecting client application.   Conditionality:   - Required for browsers - Optional for non-browsers
+     * @param string $userAgent (Conditional) Base64 Encoded userAgent string of the connecting client application, with no padding.   User agent string of the connecting client application.   Maximum length: 2048 characters.   Conditionality:   - Required for browsers - Optional for non-browsers
      * @return $this
      */
     public function setUserAgent($userAgent)
@@ -252,7 +252,7 @@ class Iccv1tokensDeviceInformation implements ArrayAccess
 
     /**
      * Sets applicationName
-     * @param string $applicationName Name of the connecting client application.
+     * @param string $applicationName (Required) Name of the calling client or integration application — not necessarily the merchant name.
      * @return $this
      */
     public function setApplicationName($applicationName)
@@ -273,7 +273,7 @@ class Iccv1tokensDeviceInformation implements ArrayAccess
 
     /**
      * Sets fingerprintSessionId
-     * @param string $fingerprintSessionId Device Fingerprinting Session identifier.
+     * @param string $fingerprintSessionId (Required) Device Fingerprinting Session identifier.
      * @return $this
      */
     public function setFingerprintSessionId($fingerprintSessionId)
@@ -294,7 +294,7 @@ class Iccv1tokensDeviceInformation implements ArrayAccess
 
     /**
      * Sets country
-     * @param string $country ISO 3166-1 alpha-2 country code. The country where the Consumer is accessing the service from.
+     * @param string $country (Optional) ISO 3166-1 alpha-2 country code. The country where the Consumer is accessing the service from.
      * @return $this
      */
     public function setCountry($country)
@@ -336,7 +336,7 @@ class Iccv1tokensDeviceInformation implements ArrayAccess
 
     /**
      * Sets ipAddress
-     * @param string $ipAddress IP address of the consumer's device.
+     * @param string $ipAddress (Required) IP address of the consumer's device. Both IPv4 (for example, 192.168.0.100) and IPv6 (for example, 2001:db8::1) addresses are supported.
      * @return $this
      */
     public function setIpAddress($ipAddress)
@@ -357,7 +357,7 @@ class Iccv1tokensDeviceInformation implements ArrayAccess
 
     /**
      * Sets clientDeviceId
-     * @param string $clientDeviceId Unique identifier of the consumer's device.
+     * @param string $clientDeviceId (Optional) Unique identifier of the consumer's device.
      * @return $this
      */
     public function setClientDeviceId($clientDeviceId)

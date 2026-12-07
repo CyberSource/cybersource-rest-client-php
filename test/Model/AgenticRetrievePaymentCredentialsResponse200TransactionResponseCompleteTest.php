@@ -98,16 +98,44 @@ class AgenticRetrievePaymentCredentialsResponse200TransactionResponseCompleteTes
     }
 
     /**
-     * Test attribute "authorization"
+     * Test attribute "signedPayload"
      */
-    public function testPropertyAuthorization()
+    public function testPropertySignedPayload()
     {
     }
 
     /**
-     * Test attribute "signedPayload"
+     * Test attribute "network"
      */
-    public function testPropertySignedPayload()
+    public function testPropertyNetwork()
+    {
+    }
+
+    /**
+     * Test attribute "panLastFour"
+     */
+    public function testPropertyPanLastFour()
+    {
+    }
+
+    /**
+     * Test attribute "panExpirationMonth"
+     */
+    public function testPropertyPanExpirationMonth()
+    {
+    }
+
+    /**
+     * Test attribute "panExpirationYear"
+     */
+    public function testPropertyPanExpirationYear()
+    {
+    }
+
+    /**
+     * Test attribute "paymentAccountReference"
+     */
+    public function testPropertyPaymentAccountReference()
     {
     }
 }

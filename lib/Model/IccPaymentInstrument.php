@@ -34,7 +34,7 @@ use \ArrayAccess;
  * IccPaymentInstrument Class Doc Comment
  *
  * @category    Class
- * @description Details of the PAN associated with the enrolled card. Contains processor verification results.
+ * @description (Optional) Ignored for purchase intents created with Credentials for instruction.
  * @package     CyberSource
  * @author      Swagger Codegen team
  * @link        https://github.com/swagger-api/swagger-codegen

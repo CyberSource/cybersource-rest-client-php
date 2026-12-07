@@ -48,7 +48,7 @@ git checkout ..\lib\Model\CreateAccessTokenRequest.php
 git checkout ..\lib\Api\BatchUploadApi.php
 
 git checkout ..\test\Authentication
-
+git checkout ..\test\Client
 pause
 
 

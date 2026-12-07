@@ -64,7 +64,8 @@ class Ucv1sessionsDataSenderInformation implements ArrayAccess
         'phoneNumber' => 'string',
         'dateOfBirth' => 'string',
         'accountType' => 'string',
-        'account' => '\CyberSource\Model\Ucv1sessionsDataSenderInformationAccount'
+        'account' => '\CyberSource\Model\Ucv1sessionsDataSenderInformationAccount',
+        'email' => 'string'
     ];
 
     /**
@@ -83,7 +84,8 @@ class Ucv1sessionsDataSenderInformation implements ArrayAccess
         'phoneNumber' => null,
         'dateOfBirth' => null,
         'accountType' => null,
-        'account' => null
+        'account' => null,
+        'email' => null
     ];
 
     public static function swaggerTypes()
@@ -112,7 +114,8 @@ class Ucv1sessionsDataSenderInformation implements ArrayAccess
         'phoneNumber' => 'phoneNumber',
         'dateOfBirth' => 'dateOfBirth',
         'accountType' => 'accountType',
-        'account' => 'account'
+        'account' => 'account',
+        'email' => 'email'
     ];
 
 
@@ -132,7 +135,8 @@ class Ucv1sessionsDataSenderInformation implements ArrayAccess
         'phoneNumber' => 'setPhoneNumber',
         'dateOfBirth' => 'setDateOfBirth',
         'accountType' => 'setAccountType',
-        'account' => 'setAccount'
+        'account' => 'setAccount',
+        'email' => 'setEmail'
     ];
 
 
@@ -152,7 +156,8 @@ class Ucv1sessionsDataSenderInformation implements ArrayAccess
         'phoneNumber' => 'getPhoneNumber',
         'dateOfBirth' => 'getDateOfBirth',
         'accountType' => 'getAccountType',
-        'account' => 'getAccount'
+        'account' => 'getAccount',
+        'email' => 'getEmail'
     ];
 
     public static function attributeMap()
@@ -198,6 +203,7 @@ class Ucv1sessionsDataSenderInformation implements ArrayAccess
         $this->container['dateOfBirth'] = isset($data['dateOfBirth']) ? $data['dateOfBirth'] : null;
         $this->container['accountType'] = isset($data['accountType']) ? $data['accountType'] : null;
         $this->container['account'] = isset($data['account']) ? $data['account'] : null;
+        $this->container['email'] = isset($data['email']) ? $data['email'] : null;
     }
 
     /**
@@ -473,6 +479,27 @@ class Ucv1sessionsDataSenderInformation implements ArrayAccess
     public function setAccount($account)
     {
         $this->container['account'] = $account;
+
+        return $this;
+    }
+
+    /**
+     * Gets email
+     * @return string
+     */
+    public function getEmail()
+    {
+        return $this->container['email'];
+    }
+
+    /**
+     * Sets email
+     * @param string $email The email address of the sender.<br><br>  Optional field.
+     * @return $this
+     */
+    public function setEmail($email)
+    {
+        $this->container['email'] = $email;
 
         return $this;
     }

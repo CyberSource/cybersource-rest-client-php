@@ -64,7 +64,7 @@ class VpriTransactionInsightsAdditionalDataCardBinData implements ArrayAccess
         'cardProductID' => 'string',
         'cardProductDescription' => 'string',
         'status' => 'string',
-        'warnings' => '\CyberSource\Model\UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsightsInsightsWarnings[]'
+        'warnings' => '\CyberSource\Model\VpriInsightWarnings[]'
     ];
 
     /**
@@ -432,7 +432,7 @@ class VpriTransactionInsightsAdditionalDataCardBinData implements ArrayAccess
 
     /**
      * Gets warnings
-     * @return \CyberSource\Model\UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsightsInsightsWarnings[]
+     * @return \CyberSource\Model\VpriInsightWarnings[]
      */
     public function getWarnings()
     {
@@ -441,7 +441,7 @@ class VpriTransactionInsightsAdditionalDataCardBinData implements ArrayAccess
 
     /**
      * Sets warnings
-     * @param \CyberSource\Model\UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsightsInsightsWarnings[] $warnings BIN-lookup-specific warnings. An empty array indicates a clean lookup. Warning codes include BIN_NO_MATCH, BIN_INPUT_MISSING, BIN_LOOKUP_ERROR, BIN_AMBIGUOUS, BIN_LOOKUP_INPUT_ERROR.
+     * @param \CyberSource\Model\VpriInsightWarnings[] $warnings BIN-lookup-specific warnings. An empty array indicates a clean lookup. Warning codes include BIN_NO_MATCH, BIN_INPUT_MISSING, BIN_LOOKUP_ERROR, BIN_AMBIGUOUS, BIN_LOOKUP_INPUT_ERROR.
      * @return $this
      */
     public function setWarnings($warnings)

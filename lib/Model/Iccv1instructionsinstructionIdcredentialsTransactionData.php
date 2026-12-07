@@ -263,7 +263,7 @@ class Iccv1instructionsinstructionIdcredentialsTransactionData implements ArrayA
 
     /**
      * Sets mandateReferenceData
-     * @param \CyberSource\Model\Iccv1instructionsinstructionIdcredentialsMandateReferenceData[] $mandateReferenceData Mandate Reference Data.
+     * @param \CyberSource\Model\Iccv1instructionsinstructionIdcredentialsMandateReferenceData[] $mandateReferenceData (Conditional) Mandate Reference Data.   Required with exactly one entry for purchase intents created with Credentials for instruction; optional for other purchase intents.
      * @return $this
      */
     public function setMandateReferenceData($mandateReferenceData)
@@ -284,7 +284,7 @@ class Iccv1instructionsinstructionIdcredentialsTransactionData implements ArrayA
 
     /**
      * Sets type
-     * @param string $type (Conditional) Type of the transaction. This field is used to determine the type of transaction and the associated processing rules.   Possible values:     - `PURCHASE` (Default)   - `BILL_PAYMENT`   - `MONEY_TRANSFER`   - `DISBURSEMENT`   - `P2P`
+     * @param string $type (Conditional) Type of the transaction. This field is used to determine the type of transaction and the associated processing rules.   Possible values:     - `PURCHASE` (Default)   - `BILL_PAYMENT`   - `MONEY_TRANSFER`   - `DISBURSEMENT`   - `P2P`    Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setType($type)
@@ -326,7 +326,7 @@ class Iccv1instructionsinstructionIdcredentialsTransactionData implements ArrayA
 
     /**
      * Sets paymentServiceProviderUrl
-     * @param string $paymentServiceProviderUrl (Conditional) URL of the payment service provider.
+     * @param string $paymentServiceProviderUrl (Conditional) URL of the payment service provider. Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setPaymentServiceProviderUrl($paymentServiceProviderUrl)
@@ -347,7 +347,7 @@ class Iccv1instructionsinstructionIdcredentialsTransactionData implements ArrayA
 
     /**
      * Sets paymentServiceProviderName
-     * @param string $paymentServiceProviderName (Conditional) Name of the payment service provider.
+     * @param string $paymentServiceProviderName (Conditional) Name of the payment service provider. Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setPaymentServiceProviderName($paymentServiceProviderName)
@@ -368,7 +368,7 @@ class Iccv1instructionsinstructionIdcredentialsTransactionData implements ArrayA
 
     /**
      * Sets merchantOrderId
-     * @param string $merchantOrderId (Conditional) Digital Payment Application generated order/invoice number corresponding to a Consumer purchase.
+     * @param string $merchantOrderId (Conditional) Digital Payment Application generated order/invoice number corresponding to a Consumer purchase. Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setMerchantOrderId($merchantOrderId)
@@ -431,7 +431,7 @@ class Iccv1instructionsinstructionIdcredentialsTransactionData implements ArrayA
 
     /**
      * Sets attachments
-     * @param \CyberSource\Model\Iccv1instructionsinstructionIdcredentialsAttachments[] $attachments
+     * @param \CyberSource\Model\Iccv1instructionsinstructionIdcredentialsAttachments[] $attachments (Optional) Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setAttachments($attachments)

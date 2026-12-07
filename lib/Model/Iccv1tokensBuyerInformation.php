@@ -183,7 +183,7 @@ class Iccv1tokensBuyerInformation implements ArrayAccess
 
     /**
      * Sets merchantCustomerId
-     * @param string $merchantCustomerId Reference identifier of the Consumer.
+     * @param string $merchantCustomerId (Optional) Reference identifier of the Consumer.
      * @return $this
      */
     public function setMerchantCustomerId($merchantCustomerId)
@@ -204,7 +204,7 @@ class Iccv1tokensBuyerInformation implements ArrayAccess
 
     /**
      * Sets personalIdentification
-     * @param \CyberSource\Model\Iccv1tokensBuyerInformationPersonalIdentification[] $personalIdentification
+     * @param \CyberSource\Model\Iccv1tokensBuyerInformationPersonalIdentification[] $personalIdentification (Optional)
      * @return $this
      */
     public function setPersonalIdentification($personalIdentification)

@@ -236,7 +236,7 @@ class AgenticUpdatePurchaseIntentRequest implements ArrayAccess
 
     /**
      * Sets clientCorrelationId
-     * @param string $clientCorrelationId Client Correlation Id used during the tokenization or during FIDO assertion.
+     * @param string $clientCorrelationId (Required) Client Correlation Id used during the tokenization or during FIDO assertion. You may reuse a value, but if you do, use the same value consistently across all associated ICC calls.
      * @return $this
      */
     public function setClientCorrelationId($clientCorrelationId)
@@ -299,7 +299,7 @@ class AgenticUpdatePurchaseIntentRequest implements ArrayAccess
 
     /**
      * Sets assuranceData
-     * @param \CyberSource\Model\Iccv1tokensAssuranceData[] $assuranceData Assurance data.
+     * @param \CyberSource\Model\Iccv1tokensAssuranceData[] $assuranceData (Required) At least one entry must be provided. Your integration must populate these values; they are not populated automatically (for example, by the payment iframe). A FIDO (Passkey) assertion is valid for 8 minutes. If it has expired, re-authenticate the consumer with Passkey to obtain a new assertion before calling this operation.
      * @return $this
      */
     public function setAssuranceData($assuranceData)
@@ -320,7 +320,7 @@ class AgenticUpdatePurchaseIntentRequest implements ArrayAccess
 
     /**
      * Sets mandates
-     * @param \CyberSource\Model\Iccv1instructionsMandates[] $mandates
+     * @param \CyberSource\Model\Iccv1instructionsMandates[] $mandates (Required) Mandate data.
      * @return $this
      */
     public function setMandates($mandates)
@@ -362,7 +362,7 @@ class AgenticUpdatePurchaseIntentRequest implements ArrayAccess
 
     /**
      * Sets consumerPrompt
-     * @param string $consumerPrompt Recap - A summary or condensed version of user prompts that leads to the purchase.
+     * @param string $consumerPrompt (Optional) Recap - A summary or condensed version of user prompts that leads to the purchase.
      * @return $this
      */
     public function setConsumerPrompt($consumerPrompt)

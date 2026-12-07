@@ -59,6 +59,7 @@ class AgenticCreatePurchaseIntentRequest implements ArrayAccess
         'assuranceData' => '\CyberSource\Model\Iccv1tokensAssuranceData[]',
         'mandates' => '\CyberSource\Model\Iccv1instructionsMandates[]',
         'buyerInformation' => '\CyberSource\Model\Iccv1tokensBuyerInformation',
+        'consumer' => '\CyberSource\Model\Iccv1autofillConsumer',
         'isRecurring' => 'bool',
         'consumerPrompt' => 'string'
     ];
@@ -74,6 +75,7 @@ class AgenticCreatePurchaseIntentRequest implements ArrayAccess
         'assuranceData' => null,
         'mandates' => null,
         'buyerInformation' => null,
+        'consumer' => null,
         'isRecurring' => null,
         'consumerPrompt' => null
     ];
@@ -99,6 +101,7 @@ class AgenticCreatePurchaseIntentRequest implements ArrayAccess
         'assuranceData' => 'assuranceData',
         'mandates' => 'mandates',
         'buyerInformation' => 'buyerInformation',
+        'consumer' => 'consumer',
         'isRecurring' => 'isRecurring',
         'consumerPrompt' => 'consumerPrompt'
     ];
@@ -115,6 +118,7 @@ class AgenticCreatePurchaseIntentRequest implements ArrayAccess
         'assuranceData' => 'setAssuranceData',
         'mandates' => 'setMandates',
         'buyerInformation' => 'setBuyerInformation',
+        'consumer' => 'setConsumer',
         'isRecurring' => 'setIsRecurring',
         'consumerPrompt' => 'setConsumerPrompt'
     ];
@@ -131,6 +135,7 @@ class AgenticCreatePurchaseIntentRequest implements ArrayAccess
         'assuranceData' => 'getAssuranceData',
         'mandates' => 'getMandates',
         'buyerInformation' => 'getBuyerInformation',
+        'consumer' => 'getConsumer',
         'isRecurring' => 'getIsRecurring',
         'consumerPrompt' => 'getConsumerPrompt'
     ];
@@ -172,6 +177,7 @@ class AgenticCreatePurchaseIntentRequest implements ArrayAccess
         $this->container['assuranceData'] = isset($data['assuranceData']) ? $data['assuranceData'] : null;
         $this->container['mandates'] = isset($data['mandates']) ? $data['mandates'] : null;
         $this->container['buyerInformation'] = isset($data['buyerInformation']) ? $data['buyerInformation'] : null;
+        $this->container['consumer'] = isset($data['consumer']) ? $data['consumer'] : null;
         $this->container['isRecurring'] = isset($data['isRecurring']) ? $data['isRecurring'] : null;
         $this->container['consumerPrompt'] = isset($data['consumerPrompt']) ? $data['consumerPrompt'] : null;
     }
@@ -242,7 +248,7 @@ class AgenticCreatePurchaseIntentRequest implements ArrayAccess
 
     /**
      * Sets clientCorrelationId
-     * @param string $clientCorrelationId Client Correlation Id used during the tokenization or during FIDO assertion.
+     * @param string $clientCorrelationId (Required) Client Correlation Id used during the tokenization or during FIDO assertion. You may reuse a value, but if you do, use the same value consistently across all associated ICC calls.
      * @return $this
      */
     public function setClientCorrelationId($clientCorrelationId)
@@ -305,7 +311,7 @@ class AgenticCreatePurchaseIntentRequest implements ArrayAccess
 
     /**
      * Sets assuranceData
-     * @param \CyberSource\Model\Iccv1tokensAssuranceData[] $assuranceData Assurance data.
+     * @param \CyberSource\Model\Iccv1tokensAssuranceData[] $assuranceData (Required) At least one entry must be provided. Your integration must populate these values; they are not populated automatically (for example, by the payment iframe). A FIDO (Passkey) assertion is valid for 8 minutes. If it has expired, re-authenticate the consumer with Passkey to obtain a new assertion before calling this operation.
      * @return $this
      */
     public function setAssuranceData($assuranceData)
@@ -326,7 +332,7 @@ class AgenticCreatePurchaseIntentRequest implements ArrayAccess
 
     /**
      * Sets mandates
-     * @param \CyberSource\Model\Iccv1instructionsMandates[] $mandates Mandate data.
+     * @param \CyberSource\Model\Iccv1instructionsMandates[] $mandates (Required) Mandate data.
      * @return $this
      */
     public function setMandates($mandates)
@@ -358,6 +364,27 @@ class AgenticCreatePurchaseIntentRequest implements ArrayAccess
     }
 
     /**
+     * Gets consumer
+     * @return \CyberSource\Model\Iccv1autofillConsumer
+     */
+    public function getConsumer()
+    {
+        return $this->container['consumer'];
+    }
+
+    /**
+     * Sets consumer
+     * @param \CyberSource\Model\Iccv1autofillConsumer $consumer
+     * @return $this
+     */
+    public function setConsumer($consumer)
+    {
+        $this->container['consumer'] = $consumer;
+
+        return $this;
+    }
+
+    /**
      * Gets isRecurring
      * @return bool
      */
@@ -368,7 +395,7 @@ class AgenticCreatePurchaseIntentRequest implements ArrayAccess
 
     /**
      * Sets isRecurring
-     * @param bool $isRecurring Indicates whether the transaction is recurring. Default value is false.
+     * @param bool $isRecurring (Optional) Indicates whether the transaction is recurring. Default value is false.
      * @return $this
      */
     public function setIsRecurring($isRecurring)
@@ -389,7 +416,7 @@ class AgenticCreatePurchaseIntentRequest implements ArrayAccess
 
     /**
      * Sets consumerPrompt
-     * @param string $consumerPrompt Recap - A summary or condensed version of user prompts that leads to the purchase.
+     * @param string $consumerPrompt (Optional) Recap - A summary or condensed version of user prompts that leads to the purchase.
      * @return $this
      */
     public function setConsumerPrompt($consumerPrompt)

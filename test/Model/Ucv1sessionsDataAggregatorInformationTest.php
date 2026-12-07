@@ -133,9 +133,9 @@ class Ucv1sessionsDataAggregatorInformationTest extends \PHPUnit\Framework\TestC
     }
 
     /**
-     * Test attribute "serviceProvidername"
+     * Test attribute "serviceProviderName"
      */
-    public function testPropertyServiceProvidername()
+    public function testPropertyServiceProviderName()
     {
     }
 }

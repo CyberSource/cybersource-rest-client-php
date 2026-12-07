@@ -26,7 +26,7 @@ Name | Type | Description | Notes
 **businessContact** | [**\CyberSource\Model\UnderwritingConfigurationOrganizationInformationBusinessInformationBusinessContact**](UnderwritingConfigurationOrganizationInformationBusinessInformationBusinessContact.md) |  | [optional] 
 **businessDetails** | [**\CyberSource\Model\UnderwritingConfigurationBusinessDetails**](UnderwritingConfigurationBusinessDetails.md) |  | [optional] 
 **ownerInformation** | [**\CyberSource\Model\UnderwritingConfigurationOwnerInformation[]**](UnderwritingConfigurationOwnerInformation.md) |  | [optional] 
-**directorInformation** | [**\CyberSource\Model\UnderwritingConfigurationOrganizationInformationBusinessInformationDirectorInformation[]**](UnderwritingConfigurationOrganizationInformationBusinessInformationDirectorInformation.md) |  | [optional] 
+**directorInformation** | [**\CyberSource\Model\UnderwritingConfigurationDirectorInformation[]**](UnderwritingConfigurationDirectorInformation.md) |  | [optional] 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

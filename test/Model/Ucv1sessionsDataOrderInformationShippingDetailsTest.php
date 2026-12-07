@@ -89,4 +89,11 @@ class Ucv1sessionsDataOrderInformationShippingDetailsTest extends \PHPUnit\Frame
     public function testPropertyShipFromPostalCode()
     {
     }
+
+    /**
+     * Test attribute "shippingPreference"
+     */
+    public function testPropertyShippingPreference()
+    {
+    }
 }

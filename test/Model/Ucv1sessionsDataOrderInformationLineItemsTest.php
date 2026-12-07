@@ -294,6 +294,13 @@ class Ucv1sessionsDataOrderInformationLineItemsTest extends \PHPUnit\Framework\T
     }
 
     /**
+     * Test attribute "shippingPreference"
+     */
+    public function testPropertyShippingPreference()
+    {
+    }
+
+    /**
      * Test attribute "gift"
      */
     public function testPropertyGift()

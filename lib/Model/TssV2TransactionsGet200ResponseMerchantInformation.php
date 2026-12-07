@@ -53,7 +53,8 @@ class TssV2TransactionsGet200ResponseMerchantInformation implements ArrayAccess
       * @var string[]
       */
     protected static $swaggerTypes = [
-        'merchantDescriptor' => '\CyberSource\Model\TssV2TransactionsGet200ResponseMerchantInformationMerchantDescriptor'
+        'merchantDescriptor' => '\CyberSource\Model\TssV2TransactionsGet200ResponseMerchantInformationMerchantDescriptor',
+        'acquirerId' => 'string'
     ];
 
     /**
@@ -61,7 +62,8 @@ class TssV2TransactionsGet200ResponseMerchantInformation implements ArrayAccess
       * @var string[]
       */
     protected static $swaggerFormats = [
-        'merchantDescriptor' => null
+        'merchantDescriptor' => null,
+        'acquirerId' => null
     ];
 
     public static function swaggerTypes()
@@ -79,7 +81,8 @@ class TssV2TransactionsGet200ResponseMerchantInformation implements ArrayAccess
      * @var string[]
      */
     protected static $attributeMap = [
-        'merchantDescriptor' => 'merchantDescriptor'
+        'merchantDescriptor' => 'merchantDescriptor',
+        'acquirerId' => 'acquirerId'
     ];
 
 
@@ -88,7 +91,8 @@ class TssV2TransactionsGet200ResponseMerchantInformation implements ArrayAccess
      * @var string[]
      */
     protected static $setters = [
-        'merchantDescriptor' => 'setMerchantDescriptor'
+        'merchantDescriptor' => 'setMerchantDescriptor',
+        'acquirerId' => 'setAcquirerId'
     ];
 
 
@@ -97,7 +101,8 @@ class TssV2TransactionsGet200ResponseMerchantInformation implements ArrayAccess
      * @var string[]
      */
     protected static $getters = [
-        'merchantDescriptor' => 'getMerchantDescriptor'
+        'merchantDescriptor' => 'getMerchantDescriptor',
+        'acquirerId' => 'getAcquirerId'
     ];
 
     public static function attributeMap()
@@ -132,6 +137,7 @@ class TssV2TransactionsGet200ResponseMerchantInformation implements ArrayAccess
     public function __construct(array $data = null)
     {
         $this->container['merchantDescriptor'] = isset($data['merchantDescriptor']) ? $data['merchantDescriptor'] : null;
+        $this->container['acquirerId'] = isset($data['acquirerId']) ? $data['acquirerId'] : null;
     }
 
     /**
@@ -176,6 +182,27 @@ class TssV2TransactionsGet200ResponseMerchantInformation implements ArrayAccess
     public function setMerchantDescriptor($merchantDescriptor)
     {
         $this->container['merchantDescriptor'] = $merchantDescriptor;
+
+        return $this;
+    }
+
+    /**
+     * Gets acquirerId
+     * @return string
+     */
+    public function getAcquirerId()
+    {
+        return $this->container['acquirerId'];
+    }
+
+    /**
+     * Sets acquirerId
+     * @param string $acquirerId Identifier for the Acquirer Organization
+     * @return $this
+     */
+    public function setAcquirerId($acquirerId)
+    {
+        $this->container['acquirerId'] = $acquirerId;
 
         return $this;
     }

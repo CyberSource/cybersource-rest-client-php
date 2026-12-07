@@ -60,7 +60,7 @@ class PtsV2PaymentsRefundPost201Response implements ArrayAccess
         'reconciliationId' => 'string',
         'clientReferenceInformation' => '\CyberSource\Model\PtsV2PaymentsRefundPost201ResponseClientReferenceInformation',
         'refundAmountDetails' => '\CyberSource\Model\PtsV2PaymentsRefundPost201ResponseRefundAmountDetails',
-        'processingInformation' => '\CyberSource\Model\PtsV2PaymentsCapturesPost201ResponseProcessingInformation',
+        'processingInformation' => '\CyberSource\Model\PtsV2PaymentsRefundPost201ResponseProcessingInformation',
         'processorInformation' => '\CyberSource\Model\PtsV2PaymentsRefundPost201ResponseProcessorInformation',
         'orderInformation' => '\CyberSource\Model\PtsV2PaymentsRefundPost201ResponseOrderInformation',
         'pointOfSaleInformation' => '\CyberSource\Model\PtsV2PaymentsCapturesPost201ResponsePointOfSaleInformation',
@@ -374,7 +374,7 @@ class PtsV2PaymentsRefundPost201Response implements ArrayAccess
 
     /**
      * Gets processingInformation
-     * @return \CyberSource\Model\PtsV2PaymentsCapturesPost201ResponseProcessingInformation
+     * @return \CyberSource\Model\PtsV2PaymentsRefundPost201ResponseProcessingInformation
      */
     public function getProcessingInformation()
     {
@@ -383,7 +383,7 @@ class PtsV2PaymentsRefundPost201Response implements ArrayAccess
 
     /**
      * Sets processingInformation
-     * @param \CyberSource\Model\PtsV2PaymentsCapturesPost201ResponseProcessingInformation $processingInformation
+     * @param \CyberSource\Model\PtsV2PaymentsRefundPost201ResponseProcessingInformation $processingInformation
      * @return $this
      */
     public function setProcessingInformation($processingInformation)

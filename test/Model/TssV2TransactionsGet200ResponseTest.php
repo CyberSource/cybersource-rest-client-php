@@ -259,6 +259,13 @@ class TssV2TransactionsGet200ResponseTest extends \PHPUnit\Framework\TestCase
     }
 
     /**
+     * Test attribute "acquirerInformation"
+     */
+    public function testPropertyAcquirerInformation()
+    {
+    }
+
+    /**
      * Test attribute "recurringPaymentInformation"
      */
     public function testPropertyRecurringPaymentInformation()

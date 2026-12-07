@@ -176,7 +176,7 @@ class IccLineItemAdditionalInfo implements ArrayAccess
 
     /**
      * Sets key
-     * @param string $key Key for the additional information.
+     * @param string $key (Optional) Key for the additional information.
      * @return $this
      */
     public function setKey($key)
@@ -197,7 +197,7 @@ class IccLineItemAdditionalInfo implements ArrayAccess
 
     /**
      * Sets value
-     * @param string $value Value for the additional information.
+     * @param string $value (Optional) Value for the additional information.
      * @return $this
      */
     public function setValue($value)

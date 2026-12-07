@@ -96,4 +96,18 @@ class Ucv1sessionsPaymentConfigurationsPAYPALTest extends \PHPUnit\Framework\Tes
     public function testPropertyIndustryType()
     {
     }
+
+    /**
+     * Test attribute "senderInformation"
+     */
+    public function testPropertySenderInformation()
+    {
+    }
+
+    /**
+     * Test attribute "merchantInformation"
+     */
+    public function testPropertyMerchantInformation()
+    {
+    }
 }

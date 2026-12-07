@@ -159,4 +159,25 @@ class Ucv1sessionsDataOrderInformationAmountDetailsTest extends \PHPUnit\Framewo
     public function testPropertyTaxDetails()
     {
     }
+
+    /**
+     * Test attribute "insuranceAmount"
+     */
+    public function testPropertyInsuranceAmount()
+    {
+    }
+
+    /**
+     * Test attribute "exchangeRate"
+     */
+    public function testPropertyExchangeRate()
+    {
+    }
+
+    /**
+     * Test attribute "exchangeRateTimeStamp"
+     */
+    public function testPropertyExchangeRateTimeStamp()
+    {
+    }
 }

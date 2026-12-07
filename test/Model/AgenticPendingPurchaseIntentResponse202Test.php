@@ -103,11 +103,4 @@ class AgenticPendingPurchaseIntentResponse202Test extends \PHPUnit\Framework\Tes
     public function testPropertyPendingEvents()
     {
     }
-
-    /**
-     * Test attribute "propertyName"
-     */
-    public function testPropertyPropertyName()
-    {
-    }
 }

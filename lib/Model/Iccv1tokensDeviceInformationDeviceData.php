@@ -201,7 +201,7 @@ class Iccv1tokensDeviceInformationDeviceData implements ArrayAccess
 
     /**
      * Sets type
-     * @param string $type Type of device being used.   Example values are:   - Mobile Phone - Tablet - Tablet - Laptop - Personal Assistant - Connected Auto - Home Appliance - Wearable - Stationary Computer - E-Reader - Handheld Gaming Devices - Other
+     * @param string $type (Required) Type of device being used. This is a free-text field; the following are example values, not an exhaustive enumeration.   Channel labels such as PC, H5, or APP are not device types and should not be sent here.   Describe the physical device instead (for example, Stationary Computer, Laptop, or Mobile Phone).   Example values are:   - Mobile Phone - Tablet - Laptop - Personal Assistant - Connected Auto - Home Appliance - Wearable - Stationary Computer - E-Reader - Handheld Gaming Devices - Other
      * @return $this
      */
     public function setType($type)
@@ -222,7 +222,7 @@ class Iccv1tokensDeviceInformationDeviceData implements ArrayAccess
 
     /**
      * Sets manufacturer
-     * @param string $manufacturer Manufacturer of the device.
+     * @param string $manufacturer (Optional) Manufacturer of the device.
      * @return $this
      */
     public function setManufacturer($manufacturer)
@@ -243,7 +243,7 @@ class Iccv1tokensDeviceInformationDeviceData implements ArrayAccess
 
     /**
      * Sets brand
-     * @param string $brand Brand name of the device.
+     * @param string $brand (Required) Brand name of the device.
      * @return $this
      */
     public function setBrand($brand)
@@ -264,7 +264,7 @@ class Iccv1tokensDeviceInformationDeviceData implements ArrayAccess
 
     /**
      * Sets model
-     * @param string $model Specific model of the device.
+     * @param string $model (Optional) Specific model of the device.
      * @return $this
      */
     public function setModel($model)

@@ -56,8 +56,12 @@ class AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete im
         'clientCorrelationId' => 'string',
         'instructionId' => 'string',
         'status' => 'string',
-        'authorization' => 'string',
-        'signedPayload' => 'string'
+        'signedPayload' => 'string',
+        'network' => 'string',
+        'panLastFour' => 'string',
+        'panExpirationMonth' => 'string',
+        'panExpirationYear' => 'string',
+        'paymentAccountReference' => 'string'
     ];
 
     /**
@@ -68,8 +72,12 @@ class AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete im
         'clientCorrelationId' => null,
         'instructionId' => null,
         'status' => null,
-        'authorization' => null,
-        'signedPayload' => null
+        'signedPayload' => null,
+        'network' => null,
+        'panLastFour' => null,
+        'panExpirationMonth' => null,
+        'panExpirationYear' => null,
+        'paymentAccountReference' => null
     ];
 
     public static function swaggerTypes()
@@ -90,8 +98,12 @@ class AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete im
         'clientCorrelationId' => 'clientCorrelationId',
         'instructionId' => 'instructionId',
         'status' => 'status',
-        'authorization' => 'authorization',
-        'signedPayload' => 'signedPayload'
+        'signedPayload' => 'signedPayload',
+        'network' => 'network',
+        'panLastFour' => 'panLastFour',
+        'panExpirationMonth' => 'panExpirationMonth',
+        'panExpirationYear' => 'panExpirationYear',
+        'paymentAccountReference' => 'paymentAccountReference'
     ];
 
 
@@ -103,8 +115,12 @@ class AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete im
         'clientCorrelationId' => 'setClientCorrelationId',
         'instructionId' => 'setInstructionId',
         'status' => 'setStatus',
-        'authorization' => 'setAuthorization',
-        'signedPayload' => 'setSignedPayload'
+        'signedPayload' => 'setSignedPayload',
+        'network' => 'setNetwork',
+        'panLastFour' => 'setPanLastFour',
+        'panExpirationMonth' => 'setPanExpirationMonth',
+        'panExpirationYear' => 'setPanExpirationYear',
+        'paymentAccountReference' => 'setPaymentAccountReference'
     ];
 
 
@@ -116,8 +132,12 @@ class AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete im
         'clientCorrelationId' => 'getClientCorrelationId',
         'instructionId' => 'getInstructionId',
         'status' => 'getStatus',
-        'authorization' => 'getAuthorization',
-        'signedPayload' => 'getSignedPayload'
+        'signedPayload' => 'getSignedPayload',
+        'network' => 'getNetwork',
+        'panLastFour' => 'getPanLastFour',
+        'panExpirationMonth' => 'getPanExpirationMonth',
+        'panExpirationYear' => 'getPanExpirationYear',
+        'paymentAccountReference' => 'getPaymentAccountReference'
     ];
 
     public static function attributeMap()
@@ -154,8 +174,12 @@ class AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete im
         $this->container['clientCorrelationId'] = isset($data['clientCorrelationId']) ? $data['clientCorrelationId'] : null;
         $this->container['instructionId'] = isset($data['instructionId']) ? $data['instructionId'] : null;
         $this->container['status'] = isset($data['status']) ? $data['status'] : null;
-        $this->container['authorization'] = isset($data['authorization']) ? $data['authorization'] : null;
         $this->container['signedPayload'] = isset($data['signedPayload']) ? $data['signedPayload'] : null;
+        $this->container['network'] = isset($data['network']) ? $data['network'] : null;
+        $this->container['panLastFour'] = isset($data['panLastFour']) ? $data['panLastFour'] : null;
+        $this->container['panExpirationMonth'] = isset($data['panExpirationMonth']) ? $data['panExpirationMonth'] : null;
+        $this->container['panExpirationYear'] = isset($data['panExpirationYear']) ? $data['panExpirationYear'] : null;
+        $this->container['paymentAccountReference'] = isset($data['paymentAccountReference']) ? $data['paymentAccountReference'] : null;
     }
 
     /**
@@ -248,33 +272,12 @@ class AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete im
 
     /**
      * Sets status
-     * @param string $status Status of the Retrieve Payment Credentials request.
+     * @param string $status Status of the Retrieve Payment Credentials request.   Possible values:   - `COMPLETED` - the signed payload is present and ready for use by the merchant's payment processor.
      * @return $this
      */
     public function setStatus($status)
     {
         $this->container['status'] = $status;
-
-        return $this;
-    }
-
-    /**
-     * Gets authorization
-     * @return string
-     */
-    public function getAuthorization()
-    {
-        return $this->container['authorization'];
-    }
-
-    /**
-     * Sets authorization
-     * @param string $authorization First Party Authorization Token/code.
-     * @return $this
-     */
-    public function setAuthorization($authorization)
-    {
-        $this->container['authorization'] = $authorization;
 
         return $this;
     }
@@ -296,6 +299,111 @@ class AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete im
     public function setSignedPayload($signedPayload)
     {
         $this->container['signedPayload'] = $signedPayload;
+
+        return $this;
+    }
+
+    /**
+     * Gets network
+     * @return string
+     */
+    public function getNetwork()
+    {
+        return $this->container['network'];
+    }
+
+    /**
+     * Sets network
+     * @param string $network Card network of the credential. Returned for purchase intents created with Credentials for instruction.
+     * @return $this
+     */
+    public function setNetwork($network)
+    {
+        $this->container['network'] = $network;
+
+        return $this;
+    }
+
+    /**
+     * Gets panLastFour
+     * @return string
+     */
+    public function getPanLastFour()
+    {
+        return $this->container['panLastFour'];
+    }
+
+    /**
+     * Sets panLastFour
+     * @param string $panLastFour Last four digits of the card number. Returned for purchase intents created with Credentials for instruction.
+     * @return $this
+     */
+    public function setPanLastFour($panLastFour)
+    {
+        $this->container['panLastFour'] = $panLastFour;
+
+        return $this;
+    }
+
+    /**
+     * Gets panExpirationMonth
+     * @return string
+     */
+    public function getPanExpirationMonth()
+    {
+        return $this->container['panExpirationMonth'];
+    }
+
+    /**
+     * Sets panExpirationMonth
+     * @param string $panExpirationMonth Card expiration month, 2 digits. Returned for purchase intents created with Credentials for instruction.
+     * @return $this
+     */
+    public function setPanExpirationMonth($panExpirationMonth)
+    {
+        $this->container['panExpirationMonth'] = $panExpirationMonth;
+
+        return $this;
+    }
+
+    /**
+     * Gets panExpirationYear
+     * @return string
+     */
+    public function getPanExpirationYear()
+    {
+        return $this->container['panExpirationYear'];
+    }
+
+    /**
+     * Sets panExpirationYear
+     * @param string $panExpirationYear Card expiration year, 4 digits. Returned for purchase intents created with Credentials for instruction.
+     * @return $this
+     */
+    public function setPanExpirationYear($panExpirationYear)
+    {
+        $this->container['panExpirationYear'] = $panExpirationYear;
+
+        return $this;
+    }
+
+    /**
+     * Gets paymentAccountReference
+     * @return string
+     */
+    public function getPaymentAccountReference()
+    {
+        return $this->container['paymentAccountReference'];
+    }
+
+    /**
+     * Sets paymentAccountReference
+     * @param string $paymentAccountReference Payment Account Reference, returned when available, for purchase intents created with Credentials for instruction.
+     * @return $this
+     */
+    public function setPaymentAccountReference($paymentAccountReference)
+    {
+        $this->container['paymentAccountReference'] = $paymentAccountReference;
 
         return $this;
     }

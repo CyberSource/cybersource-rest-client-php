@@ -170,7 +170,7 @@ class Iccv1instructionsinstructionIdcredentialsMandateReferenceData implements A
 
     /**
      * Sets mandateId
-     * @param string $mandateId (Conditional) Unique Mandate identifier associated with the Transaction.
+     * @param string $mandateId (Conditional) Unique Mandate identifier associated with the Transaction. For purchase intents created with Credentials for instruction, must reference a mandate from the original instruction.
      * @return $this
      */
     public function setMandateId($mandateId)

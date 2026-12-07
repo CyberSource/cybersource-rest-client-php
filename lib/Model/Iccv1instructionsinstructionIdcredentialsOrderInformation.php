@@ -34,7 +34,7 @@ use \ArrayAccess;
  * Iccv1instructionsinstructionIdcredentialsOrderInformation Class Doc Comment
  *
  * @category    Class
- * @description Order information.
+ * @description (Required) Order information for this transaction.
  * @package     CyberSource
  * @author      Swagger Codegen team
  * @link        https://github.com/swagger-api/swagger-codegen
@@ -56,7 +56,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformation implements Array
     protected static $swaggerTypes = [
         'amountDetail' => '\CyberSource\Model\IccAmountDetail',
         'shipTo' => '\CyberSource\Model\Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo',
-        'lineItems' => '\CyberSource\Model\Iccv1instructionsinstructionIdcredentialsOrderInformationLineItems[]',
+        'lineItems' => '\CyberSource\Model\Iccv1instructionsinstructionIdcredentialsTransactionDataOrderInformationLineItems[]',
         'deliveryMethod' => 'string'
     ];
 
@@ -228,7 +228,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformation implements Array
 
     /**
      * Gets lineItems
-     * @return \CyberSource\Model\Iccv1instructionsinstructionIdcredentialsOrderInformationLineItems[]
+     * @return \CyberSource\Model\Iccv1instructionsinstructionIdcredentialsTransactionDataOrderInformationLineItems[]
      */
     public function getLineItems()
     {
@@ -237,7 +237,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformation implements Array
 
     /**
      * Sets lineItems
-     * @param \CyberSource\Model\Iccv1instructionsinstructionIdcredentialsOrderInformationLineItems[] $lineItems
+     * @param \CyberSource\Model\Iccv1instructionsinstructionIdcredentialsTransactionDataOrderInformationLineItems[] $lineItems (Optional) Ignored for purchase intents created with Credentials for instruction.
      * @return $this
      */
     public function setLineItems($lineItems)

@@ -69,7 +69,7 @@ class InvoicingV2InvoiceSettingsGet200ResponseInvoiceSettingsInformation impleme
         'enableMerchantEmailNotifications' => 'bool',
         'merchantEmail' => 'string',
         'customLabels' => '\CyberSource\Model\InvoicingV2InvoicesPost201ResponseInvoiceInformationCustomLabels[]',
-        'customRedirectUrls' => '\CyberSource\Model\InvoicingV2InvoiceSettingsGet200ResponseInvoiceSettingsInformationCustomRedirectUrls'
+        'customRedirectUrls' => '\CyberSource\Model\InvoiceSettingsInformationCustomRedirectUrls'
     ];
 
     /**
@@ -593,7 +593,7 @@ class InvoicingV2InvoiceSettingsGet200ResponseInvoiceSettingsInformation impleme
 
     /**
      * Gets customRedirectUrls
-     * @return \CyberSource\Model\InvoicingV2InvoiceSettingsGet200ResponseInvoiceSettingsInformationCustomRedirectUrls
+     * @return \CyberSource\Model\InvoiceSettingsInformationCustomRedirectUrls
      */
     public function getCustomRedirectUrls()
     {
@@ -602,7 +602,7 @@ class InvoicingV2InvoiceSettingsGet200ResponseInvoiceSettingsInformation impleme
 
     /**
      * Sets customRedirectUrls
-     * @param \CyberSource\Model\InvoicingV2InvoiceSettingsGet200ResponseInvoiceSettingsInformationCustomRedirectUrls $customRedirectUrls
+     * @param \CyberSource\Model\InvoiceSettingsInformationCustomRedirectUrls $customRedirectUrls
      * @return $this
      */
     public function setCustomRedirectUrls($customRedirectUrls)

@@ -54,7 +54,7 @@ class CommerceSolutionsProductsTokenManagementConfigurationInformationConfigurat
       */
     protected static $swaggerTypes = [
         'parentProfileId' => 'string',
-        'vault' => '\CyberSource\Model\CommerceSolutionsProductsTokenManagementConfigurationInformationConfigurationsVault',
+        'vault' => '\CyberSource\Model\TokenManagementConfigurationInformationConfigurationsVault',
         'networkTokenEnrollment' => '\CyberSource\Model\NetworkTokenEnrollment'
     ];
 
@@ -194,7 +194,7 @@ class CommerceSolutionsProductsTokenManagementConfigurationInformationConfigurat
 
     /**
      * Gets vault
-     * @return \CyberSource\Model\CommerceSolutionsProductsTokenManagementConfigurationInformationConfigurationsVault
+     * @return \CyberSource\Model\TokenManagementConfigurationInformationConfigurationsVault
      */
     public function getVault()
     {
@@ -203,7 +203,7 @@ class CommerceSolutionsProductsTokenManagementConfigurationInformationConfigurat
 
     /**
      * Sets vault
-     * @param \CyberSource\Model\CommerceSolutionsProductsTokenManagementConfigurationInformationConfigurationsVault $vault
+     * @param \CyberSource\Model\TokenManagementConfigurationInformationConfigurationsVault $vault
      * @return $this
      */
     public function setVault($vault)

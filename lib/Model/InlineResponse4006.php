@@ -34,6 +34,7 @@ use \ArrayAccess;
  * InlineResponse4006 Class Doc Comment
  *
  * @category    Class
+ * @description Standard error response returned for all 4xx and 5xx status codes.
  * @package     CyberSource
  * @author      Swagger Codegen team
  * @link        https://github.com/swagger-api/swagger-codegen
@@ -53,12 +54,11 @@ class InlineResponse4006 implements ArrayAccess
       * @var string[]
       */
     protected static $swaggerTypes = [
-        'id' => 'string',
-        'submitTimeUtc' => 'string',
-        'status' => 'string',
-        'reason' => 'string',
+        'error' => 'string',
         'message' => 'string',
-        'details' => '\CyberSource\Model\PushFunds400ResponseDetails[]'
+        'status' => 'int',
+        'timestamp' => '\DateTime',
+        'path' => 'string'
     ];
 
     /**
@@ -66,12 +66,11 @@ class InlineResponse4006 implements ArrayAccess
       * @var string[]
       */
     protected static $swaggerFormats = [
-        'id' => null,
-        'submitTimeUtc' => null,
-        'status' => null,
-        'reason' => null,
+        'error' => null,
         'message' => null,
-        'details' => null
+        'status' => null,
+        'timestamp' => 'date-time',
+        'path' => null
     ];
 
     public static function swaggerTypes()
@@ -89,12 +88,11 @@ class InlineResponse4006 implements ArrayAccess
      * @var string[]
      */
     protected static $attributeMap = [
-        'id' => 'id',
-        'submitTimeUtc' => 'submitTimeUtc',
-        'status' => 'status',
-        'reason' => 'reason',
+        'error' => 'error',
         'message' => 'message',
-        'details' => 'details'
+        'status' => 'status',
+        'timestamp' => 'timestamp',
+        'path' => 'path'
     ];
 
 
@@ -103,12 +101,11 @@ class InlineResponse4006 implements ArrayAccess
      * @var string[]
      */
     protected static $setters = [
-        'id' => 'setId',
-        'submitTimeUtc' => 'setSubmitTimeUtc',
-        'status' => 'setStatus',
-        'reason' => 'setReason',
+        'error' => 'setError',
         'message' => 'setMessage',
-        'details' => 'setDetails'
+        'status' => 'setStatus',
+        'timestamp' => 'setTimestamp',
+        'path' => 'setPath'
     ];
 
 
@@ -117,12 +114,11 @@ class InlineResponse4006 implements ArrayAccess
      * @var string[]
      */
     protected static $getters = [
-        'id' => 'getId',
-        'submitTimeUtc' => 'getSubmitTimeUtc',
-        'status' => 'getStatus',
-        'reason' => 'getReason',
+        'error' => 'getError',
         'message' => 'getMessage',
-        'details' => 'getDetails'
+        'status' => 'getStatus',
+        'timestamp' => 'getTimestamp',
+        'path' => 'getPath'
     ];
 
     public static function attributeMap()
@@ -156,12 +152,11 @@ class InlineResponse4006 implements ArrayAccess
      */
     public function __construct(array $data = null)
     {
-        $this->container['id'] = isset($data['id']) ? $data['id'] : null;
-        $this->container['submitTimeUtc'] = isset($data['submitTimeUtc']) ? $data['submitTimeUtc'] : null;
-        $this->container['status'] = isset($data['status']) ? $data['status'] : null;
-        $this->container['reason'] = isset($data['reason']) ? $data['reason'] : null;
+        $this->container['error'] = isset($data['error']) ? $data['error'] : null;
         $this->container['message'] = isset($data['message']) ? $data['message'] : null;
-        $this->container['details'] = isset($data['details']) ? $data['details'] : null;
+        $this->container['status'] = isset($data['status']) ? $data['status'] : null;
+        $this->container['timestamp'] = isset($data['timestamp']) ? $data['timestamp'] : null;
+        $this->container['path'] = isset($data['path']) ? $data['path'] : null;
     }
 
     /**
@@ -173,15 +168,6 @@ class InlineResponse4006 implements ArrayAccess
     {
         $invalid_properties = [];
 
-        if ($this->container['id'] === null) {
-            $invalid_properties[] = "'id' can't be null";
-        }
-        if ($this->container['submitTimeUtc'] === null) {
-            $invalid_properties[] = "'submitTimeUtc' can't be null";
-        }
-        if ($this->container['status'] === null) {
-            $invalid_properties[] = "'status' can't be null";
-        }
         return $invalid_properties;
     }
 
@@ -194,99 +180,27 @@ class InlineResponse4006 implements ArrayAccess
     public function valid()
     {
 
-        if ($this->container['id'] === null) {
-            return false;
-        }
-        if ($this->container['submitTimeUtc'] === null) {
-            return false;
-        }
-        if ($this->container['status'] === null) {
-            return false;
-        }
         return true;
     }
 
 
     /**
-     * Gets id
+     * Gets error
      * @return string
      */
-    public function getId()
+    public function getError()
     {
-        return $this->container['id'];
+        return $this->container['error'];
     }
 
     /**
-     * Sets id
-     * @param string $id Request ID generated by Cybersource. This was sent in the header on the request. Echo value from x-requestid
+     * Sets error
+     * @param string $error Machine-readable error code (e.g. `BAD_REQUEST`, `NOT_FOUND`, `INTERNAL_ERROR`).
      * @return $this
      */
-    public function setId($id)
+    public function setError($error)
     {
-        $this->container['id'] = $id;
-
-        return $this;
-    }
-
-    /**
-     * Gets submitTimeUtc
-     * @return string
-     */
-    public function getSubmitTimeUtc()
-    {
-        return $this->container['submitTimeUtc'];
-    }
-
-    /**
-     * Sets submitTimeUtc
-     * @param string $submitTimeUtc Time of request in UTC. Format: `YYYY-MM-DDThh:mm:ssZ`  **Example** `2023-05-17T22:47:57Z` equals May 17, 2023, at 22:47:57 (10:47:57 PM). The `T` separates the date and the time. The `Z` indicates UTC.
-     * @return $this
-     */
-    public function setSubmitTimeUtc($submitTimeUtc)
-    {
-        $this->container['submitTimeUtc'] = $submitTimeUtc;
-
-        return $this;
-    }
-
-    /**
-     * Gets status
-     * @return string
-     */
-    public function getStatus()
-    {
-        return $this->container['status'];
-    }
-
-    /**
-     * Sets status
-     * @param string $status Message describing the status of the currency conversion request.   Possible values: - INVALID_REQUEST
-     * @return $this
-     */
-    public function setStatus($status)
-    {
-        $this->container['status'] = $status;
-
-        return $this;
-    }
-
-    /**
-     * Gets reason
-     * @return string
-     */
-    public function getReason()
-    {
-        return $this->container['reason'];
-    }
-
-    /**
-     * Sets reason
-     * @param string $reason The reason of the status.   Possible values: - MISSING_FIELD - INVALID_DATA
-     * @return $this
-     */
-    public function setReason($reason)
-    {
-        $this->container['reason'] = $reason;
+        $this->container['error'] = $error;
 
         return $this;
     }
@@ -302,7 +216,7 @@ class InlineResponse4006 implements ArrayAccess
 
     /**
      * Sets message
-     * @param string $message Descriptive message to add more detail to the status
+     * @param string $message Human-readable description of what went wrong and how to fix it.
      * @return $this
      */
     public function setMessage($message)
@@ -313,22 +227,64 @@ class InlineResponse4006 implements ArrayAccess
     }
 
     /**
-     * Gets details
-     * @return \CyberSource\Model\PushFunds400ResponseDetails[]
+     * Gets status
+     * @return int
      */
-    public function getDetails()
+    public function getStatus()
     {
-        return $this->container['details'];
+        return $this->container['status'];
     }
 
     /**
-     * Sets details
-     * @param \CyberSource\Model\PushFunds400ResponseDetails[] $details
+     * Sets status
+     * @param int $status HTTP status code.
      * @return $this
      */
-    public function setDetails($details)
+    public function setStatus($status)
     {
-        $this->container['details'] = $details;
+        $this->container['status'] = $status;
+
+        return $this;
+    }
+
+    /**
+     * Gets timestamp
+     * @return \DateTime
+     */
+    public function getTimestamp()
+    {
+        return $this->container['timestamp'];
+    }
+
+    /**
+     * Sets timestamp
+     * @param \DateTime $timestamp ISO 8601 timestamp when the error occurred.
+     * @return $this
+     */
+    public function setTimestamp($timestamp)
+    {
+        $this->container['timestamp'] = $timestamp;
+
+        return $this;
+    }
+
+    /**
+     * Gets path
+     * @return string
+     */
+    public function getPath()
+    {
+        return $this->container['path'];
+    }
+
+    /**
+     * Sets path
+     * @param string $path The request path that produced this error.
+     * @return $this
+     */
+    public function setPath($path)
+    {
+        $this->container['path'] = $path;
 
         return $this;
     }

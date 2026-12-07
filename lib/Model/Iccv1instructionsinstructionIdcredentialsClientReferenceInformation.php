@@ -177,7 +177,7 @@ class Iccv1instructionsinstructionIdcredentialsClientReferenceInformation implem
 
     /**
      * Sets code
-     * @param string $code A distinct identifier for this order/line item. This ID will act as a reference to connect this line item with payment details,  payment transactions, and confirmation events.
+     * @param string $code (Required) A distinct identifier for this order/line item. This ID will act as a reference to connect this line item with payment details,  payment transactions, and confirmation events.
      * @return $this
      */
     public function setCode($code)

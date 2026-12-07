@@ -297,16 +297,19 @@ class ApiClient
         self::$logger->debug("Request Headers :\n" . \CyberSource\Utilities\Helpers\DataMasker::maskAuthenticationData(\CyberSource\Utilities\Helpers\ListHelper::toString($reqHeaders)));
 
         $curl = curl_init();
+        $isFileDownload = isset($this->downloadFilePath) && trim($this->downloadFilePath ?? '') !== '';
 
         curl_setopt($curl, CURLOPT_SHARE, self::$shareHandle);
-        // set timeout, if needed
-        if ($this->config->getCurlTimeout() !== 0) {
+        // Bound total hold time (connect + transfer) so a vendor brown-out
+        // or hang cannot occupy a merchant thread indefinitely.
+        if ($isFileDownload) {
+            curl_setopt($curl, CURLOPT_TIMEOUT, 0);
+        } else {
             curl_setopt($curl, CURLOPT_TIMEOUT, $this->config->getCurlTimeout());
         }
-        // set connect timeout, if needed
-        if ($this->config->getCurlConnectTimeout() != 0) {
-            curl_setopt($curl, CURLOPT_CONNECTTIMEOUT, $this->config->getCurlConnectTimeout());
-        }
+
+        // Bound the connect phase separately.
+        curl_setopt($curl, CURLOPT_CONNECTTIMEOUT, $this->config->getCurlConnectTimeout());
 
         // return the result on success, rather than just true
         curl_setopt($curl, CURLOPT_RETURNTRANSFER, true);
@@ -420,7 +423,7 @@ class ApiClient
 
         // File download functionality
         $fileHandle = Null;
-        if (isset($this->downloadFilePath) && trim($this->downloadFilePath ?? '') != '') {
+        if ($isFileDownload) {
             // obtain the HTTP response headers
             curl_setopt($curl, CURLOPT_HEADER, 0);
             curl_setopt($curl, CURLOPT_HEADERFUNCTION, array($this, 'header_callback'));
@@ -445,7 +448,7 @@ class ApiClient
         // Make the request
         $response = curl_exec($curl);
 
-        if (!isset($this->downloadFilePath) && trim($this->downloadFilePath ?? '') == '') {
+        if (!$isFileDownload) {
             $http_header_size = curl_getinfo($curl, CURLINFO_HEADER_SIZE);
             $http_header = $this->httpParseHeaders(substr($response, 0, $http_header_size));
             $http_body = substr($response, $http_header_size);

@@ -207,7 +207,7 @@ class IccLineItemPolicies implements ArrayAccess
 
     /**
      * Sets termsAndConditions
-     * @param string $termsAndConditions Any specific terms and conditions related to the sale, payment, use of the product.
+     * @param string $termsAndConditions (Optional) Any specific terms and conditions related to the sale, payment, use of the product.
      * @return $this
      */
     public function setTermsAndConditions($termsAndConditions)
@@ -228,7 +228,7 @@ class IccLineItemPolicies implements ArrayAccess
 
     /**
      * Sets cancellationPolicy
-     * @param string $cancellationPolicy Any specific terms and conditions related to the cancellation of the order.
+     * @param string $cancellationPolicy (Optional) Any specific terms and conditions related to the cancellation of the order.
      * @return $this
      */
     public function setCancellationPolicy($cancellationPolicy)
@@ -249,7 +249,7 @@ class IccLineItemPolicies implements ArrayAccess
 
     /**
      * Sets refundPolicy
-     * @param string $refundPolicy Any specific terms and conditions related to the refund.
+     * @param string $refundPolicy (Optional) Any specific terms and conditions related to the refund.
      * @return $this
      */
     public function setRefundPolicy($refundPolicy)
@@ -270,7 +270,7 @@ class IccLineItemPolicies implements ArrayAccess
 
     /**
      * Sets disputePolicy
-     * @param string $disputePolicy Any specific terms and conditions related to the dispute.
+     * @param string $disputePolicy (Optional) Any specific terms and conditions related to the dispute.
      * @return $this
      */
     public function setDisputePolicy($disputePolicy)
@@ -291,7 +291,7 @@ class IccLineItemPolicies implements ArrayAccess
 
     /**
      * Sets shippingPolicy
-     * @param string $shippingPolicy Any specific terms and conditions related to the shipping.
+     * @param string $shippingPolicy (Optional) Any specific terms and conditions related to the shipping.
      * @return $this
      */
     public function setShippingPolicy($shippingPolicy)
@@ -312,7 +312,7 @@ class IccLineItemPolicies implements ArrayAccess
 
     /**
      * Sets discountAndPromotions
-     * @param string $discountAndPromotions Any specific terms and conditions related to the discount.
+     * @param string $discountAndPromotions (Optional) Any specific terms and conditions related to the discount.
      * @return $this
      */
     public function setDiscountAndPromotions($discountAndPromotions)
@@ -333,7 +333,7 @@ class IccLineItemPolicies implements ArrayAccess
 
     /**
      * Sets propertyName
-     * @param object $propertyName
+     * @param object $propertyName (Optional)
      * @return $this
      */
     public function setPropertyName($propertyName)

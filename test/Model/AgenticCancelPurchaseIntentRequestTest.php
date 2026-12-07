@@ -103,4 +103,11 @@ class AgenticCancelPurchaseIntentRequestTest extends \PHPUnit\Framework\TestCase
     public function testPropertyAssuranceData()
     {
     }
+
+    /**
+     * Test attribute "agent"
+     */
+    public function testPropertyAgent()
+    {
+    }
 }

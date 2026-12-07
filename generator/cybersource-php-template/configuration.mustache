@@ -92,18 +92,23 @@ class Configuration
     protected $host = '{{{host}}}';
 
     /**
-     * Timeout (second) of the HTTP request, by default set to 0, no timeout
+     * Timeout (second) of the HTTP request, bounding the total hold time
+     * (connect + transfer) on the merchant's calling thread. Defaults to a
+     * finite value so a vendor brown-out or hang cannot hold a merchant
+     * thread indefinitely; a merchant can still override this.
      *
      * @var string
      */
-    protected $curlTimeout = 0;
+    protected $curlTimeout = 12;
 
     /**
-     * Timeout (second) of the HTTP connection, by default set to 0, no timeout
+     * Timeout (second) of the HTTP connection, bounding only the TCP/TLS
+     * connect phase. Defaults to a finite value for the same reason as
+     * curlTimeout; a merchant can still override this.
      *
      * @var string
      */
-    protected $curlConnectTimeout = 0;
+    protected $curlConnectTimeout = 2;
 
     /**
      * User agent of the HTTP request, set to "PHP-Swagger" by default
@@ -483,17 +488,19 @@ class Configuration
     /**
      * Sets the HTTP timeout value
      *
-     * @param integer $seconds Number of seconds before timing out [set to 0 for no timeout]
+     * @param integer $seconds Number of seconds before timing out. Must be a
+     *                         positive number; a call must never be allowed
+     *                         to hold a merchant thread indefinitely.
      *
      * @throws \InvalidArgumentException
      * @return $this
      */
     public function setCurlTimeout($seconds)
     {
-        if (!is_numeric($seconds) || $seconds < 0) {
-            self::$logger->error("InvalidArgumentException : Timeout value must be numeric and a non-negative number.");
+        if (!is_numeric($seconds) || $seconds <= 0) {
+            self::$logger->error("InvalidArgumentException : Timeout value must be numeric and a positive number.");
             self::$logger->close();
-            throw new \InvalidArgumentException('Timeout value must be numeric and a non-negative number.');
+            throw new \InvalidArgumentException('Timeout value must be numeric and a positive number.');
         }
 
         $this->curlTimeout = $seconds;
@@ -513,17 +520,19 @@ class Configuration
     /**
      * Sets the HTTP connect timeout value
      *
-     * @param integer $seconds Number of seconds before connection times out [set to 0 for no timeout]
+     * @param integer $seconds Number of seconds before connection times out.
+     *                         Must be a positive number; a call must never
+     *                         be allowed to hold a merchant thread indefinitely.
      *
      * @throws \InvalidArgumentException
      * @return $this
      */
     public function setCurlConnectTimeout($seconds)
     {
-        if (!is_numeric($seconds) || $seconds < 0) {
-            self::$logger->error("InvalidArgumentException : Connect timeout value must be numeric and a non-negative number.");
+        if (!is_numeric($seconds) || $seconds <= 0) {
+            self::$logger->error("InvalidArgumentException : Connect timeout value must be numeric and a positive number.");
             self::$logger->close();
-            throw new \InvalidArgumentException('Connect timeout value must be numeric and a non-negative number.');
+            throw new \InvalidArgumentException('Connect timeout value must be numeric and a positive number.');
         }
 
         $this->curlConnectTimeout = $seconds;

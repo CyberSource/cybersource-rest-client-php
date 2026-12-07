@@ -55,7 +55,9 @@ class Ucv1sessionsPaymentConfigurationsPAYPAL implements ArrayAccess
     protected static $swaggerTypes = [
         'vaultingEnabled' => 'bool',
         'tokenizedPaymentMethod' => '\CyberSource\Model\Ucv1sessionsPaymentConfigurationsPAYPALTokenizedPaymentMethod',
-        'industryType' => 'string'
+        'industryType' => 'string',
+        'senderInformation' => '\CyberSource\Model\Ucv1sessionsPaymentConfigurationsPAYPALSenderInformation',
+        'merchantInformation' => '\CyberSource\Model\Ucv1sessionsPaymentConfigurationsPAYPALMerchantInformation'
     ];
 
     /**
@@ -65,7 +67,9 @@ class Ucv1sessionsPaymentConfigurationsPAYPAL implements ArrayAccess
     protected static $swaggerFormats = [
         'vaultingEnabled' => null,
         'tokenizedPaymentMethod' => null,
-        'industryType' => null
+        'industryType' => null,
+        'senderInformation' => null,
+        'merchantInformation' => null
     ];
 
     public static function swaggerTypes()
@@ -85,7 +89,9 @@ class Ucv1sessionsPaymentConfigurationsPAYPAL implements ArrayAccess
     protected static $attributeMap = [
         'vaultingEnabled' => 'vaultingEnabled',
         'tokenizedPaymentMethod' => 'tokenizedPaymentMethod',
-        'industryType' => 'industryType'
+        'industryType' => 'industryType',
+        'senderInformation' => 'senderInformation',
+        'merchantInformation' => 'merchantInformation'
     ];
 
 
@@ -96,7 +102,9 @@ class Ucv1sessionsPaymentConfigurationsPAYPAL implements ArrayAccess
     protected static $setters = [
         'vaultingEnabled' => 'setVaultingEnabled',
         'tokenizedPaymentMethod' => 'setTokenizedPaymentMethod',
-        'industryType' => 'setIndustryType'
+        'industryType' => 'setIndustryType',
+        'senderInformation' => 'setSenderInformation',
+        'merchantInformation' => 'setMerchantInformation'
     ];
 
 
@@ -107,7 +115,9 @@ class Ucv1sessionsPaymentConfigurationsPAYPAL implements ArrayAccess
     protected static $getters = [
         'vaultingEnabled' => 'getVaultingEnabled',
         'tokenizedPaymentMethod' => 'getTokenizedPaymentMethod',
-        'industryType' => 'getIndustryType'
+        'industryType' => 'getIndustryType',
+        'senderInformation' => 'getSenderInformation',
+        'merchantInformation' => 'getMerchantInformation'
     ];
 
     public static function attributeMap()
@@ -144,6 +154,8 @@ class Ucv1sessionsPaymentConfigurationsPAYPAL implements ArrayAccess
         $this->container['vaultingEnabled'] = isset($data['vaultingEnabled']) ? $data['vaultingEnabled'] : null;
         $this->container['tokenizedPaymentMethod'] = isset($data['tokenizedPaymentMethod']) ? $data['tokenizedPaymentMethod'] : null;
         $this->container['industryType'] = isset($data['industryType']) ? $data['industryType'] : null;
+        $this->container['senderInformation'] = isset($data['senderInformation']) ? $data['senderInformation'] : null;
+        $this->container['merchantInformation'] = isset($data['merchantInformation']) ? $data['merchantInformation'] : null;
     }
 
     /**
@@ -230,6 +242,48 @@ class Ucv1sessionsPaymentConfigurationsPAYPAL implements ArrayAccess
     public function setIndustryType($industryType)
     {
         $this->container['industryType'] = $industryType;
+
+        return $this;
+    }
+
+    /**
+     * Gets senderInformation
+     * @return \CyberSource\Model\Ucv1sessionsPaymentConfigurationsPAYPALSenderInformation
+     */
+    public function getSenderInformation()
+    {
+        return $this->container['senderInformation'];
+    }
+
+    /**
+     * Sets senderInformation
+     * @param \CyberSource\Model\Ucv1sessionsPaymentConfigurationsPAYPALSenderInformation $senderInformation
+     * @return $this
+     */
+    public function setSenderInformation($senderInformation)
+    {
+        $this->container['senderInformation'] = $senderInformation;
+
+        return $this;
+    }
+
+    /**
+     * Gets merchantInformation
+     * @return \CyberSource\Model\Ucv1sessionsPaymentConfigurationsPAYPALMerchantInformation
+     */
+    public function getMerchantInformation()
+    {
+        return $this->container['merchantInformation'];
+    }
+
+    /**
+     * Sets merchantInformation
+     * @param \CyberSource\Model\Ucv1sessionsPaymentConfigurationsPAYPALMerchantInformation $merchantInformation
+     * @return $this
+     */
+    public function setMerchantInformation($merchantInformation)
+    {
+        $this->container['merchantInformation'] = $merchantInformation;
 
         return $this;
     }

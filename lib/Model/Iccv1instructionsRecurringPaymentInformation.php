@@ -171,7 +171,7 @@ class Iccv1instructionsRecurringPaymentInformation implements ArrayAccess
 
     /**
      * Sets occurrence
-     * @param string $occurrence Frequency of the transaction.   Possible values:     - `WEEKLY`   - `MONTHLY`   - `YEARLY`
+     * @param string $occurrence (Optional) Frequency of the transaction.   Possible values:     - `WEEKLY`   - `MONTHLY`   - `YEARLY`
      * @return $this
      */
     public function setOccurrence($occurrence)

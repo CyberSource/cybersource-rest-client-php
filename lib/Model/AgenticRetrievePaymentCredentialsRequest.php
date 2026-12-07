@@ -55,7 +55,8 @@ class AgenticRetrievePaymentCredentialsRequest implements ArrayAccess
     protected static $swaggerTypes = [
         'clientCorrelationId' => 'string',
         'paymentInformation' => '\CyberSource\Model\Iccv1tokensPaymentInformation',
-        'transactionData' => '\CyberSource\Model\Iccv1instructionsinstructionIdcredentialsTransactionData[]'
+        'transactionData' => '\CyberSource\Model\Iccv1instructionsinstructionIdcredentialsTransactionData[]',
+        'agent' => '\CyberSource\Model\Iccv1credentialsforinstructionAgent'
     ];
 
     /**
@@ -65,7 +66,8 @@ class AgenticRetrievePaymentCredentialsRequest implements ArrayAccess
     protected static $swaggerFormats = [
         'clientCorrelationId' => null,
         'paymentInformation' => null,
-        'transactionData' => null
+        'transactionData' => null,
+        'agent' => null
     ];
 
     public static function swaggerTypes()
@@ -85,7 +87,8 @@ class AgenticRetrievePaymentCredentialsRequest implements ArrayAccess
     protected static $attributeMap = [
         'clientCorrelationId' => 'clientCorrelationId',
         'paymentInformation' => 'paymentInformation',
-        'transactionData' => 'transactionData'
+        'transactionData' => 'transactionData',
+        'agent' => 'agent'
     ];
 
 
@@ -96,7 +99,8 @@ class AgenticRetrievePaymentCredentialsRequest implements ArrayAccess
     protected static $setters = [
         'clientCorrelationId' => 'setClientCorrelationId',
         'paymentInformation' => 'setPaymentInformation',
-        'transactionData' => 'setTransactionData'
+        'transactionData' => 'setTransactionData',
+        'agent' => 'setAgent'
     ];
 
 
@@ -107,7 +111,8 @@ class AgenticRetrievePaymentCredentialsRequest implements ArrayAccess
     protected static $getters = [
         'clientCorrelationId' => 'getClientCorrelationId',
         'paymentInformation' => 'getPaymentInformation',
-        'transactionData' => 'getTransactionData'
+        'transactionData' => 'getTransactionData',
+        'agent' => 'getAgent'
     ];
 
     public static function attributeMap()
@@ -144,6 +149,7 @@ class AgenticRetrievePaymentCredentialsRequest implements ArrayAccess
         $this->container['clientCorrelationId'] = isset($data['clientCorrelationId']) ? $data['clientCorrelationId'] : null;
         $this->container['paymentInformation'] = isset($data['paymentInformation']) ? $data['paymentInformation'] : null;
         $this->container['transactionData'] = isset($data['transactionData']) ? $data['transactionData'] : null;
+        $this->container['agent'] = isset($data['agent']) ? $data['agent'] : null;
     }
 
     /**
@@ -200,7 +206,7 @@ class AgenticRetrievePaymentCredentialsRequest implements ArrayAccess
 
     /**
      * Sets clientCorrelationId
-     * @param string $clientCorrelationId Client Correlation Id used during the tokenization or during FIDO assertion.
+     * @param string $clientCorrelationId (Required) Client Correlation Id used during the tokenization or during FIDO assertion. You may reuse a value, but if you do, use the same value consistently across all associated ICC calls.
      * @return $this
      */
     public function setClientCorrelationId($clientCorrelationId)
@@ -242,12 +248,33 @@ class AgenticRetrievePaymentCredentialsRequest implements ArrayAccess
 
     /**
      * Sets transactionData
-     * @param \CyberSource\Model\Iccv1instructionsinstructionIdcredentialsTransactionData[] $transactionData List of transaction data.
+     * @param \CyberSource\Model\Iccv1instructionsinstructionIdcredentialsTransactionData[] $transactionData (Required) List of transaction data.   For purchase intents created with Credentials for instruction, exactly one entry is accepted; sending more than one is rejected with HTTP 400.
      * @return $this
      */
     public function setTransactionData($transactionData)
     {
         $this->container['transactionData'] = $transactionData;
+
+        return $this;
+    }
+
+    /**
+     * Gets agent
+     * @return \CyberSource\Model\Iccv1credentialsforinstructionAgent
+     */
+    public function getAgent()
+    {
+        return $this->container['agent'];
+    }
+
+    /**
+     * Sets agent
+     * @param \CyberSource\Model\Iccv1credentialsforinstructionAgent $agent
+     * @return $this
+     */
+    public function setAgent($agent)
+    {
+        $this->container['agent'] = $agent;
 
         return $this;
     }

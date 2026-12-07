@@ -96,4 +96,11 @@ class AgenticRetrievePaymentCredentialsRequestTest extends \PHPUnit\Framework\Te
     public function testPropertyTransactionData()
     {
     }
+
+    /**
+     * Test attribute "agent"
+     */
+    public function testPropertyAgent()
+    {
+    }
 }

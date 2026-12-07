@@ -89,4 +89,11 @@ class AgenticCardEnrollmentResponse200Test extends \PHPUnit\Framework\TestCase
     public function testPropertyStatus()
     {
     }
+
+    /**
+     * Test attribute "tokenizedCardId"
+     */
+    public function testPropertyTokenizedCardId()
+    {
+    }
 }

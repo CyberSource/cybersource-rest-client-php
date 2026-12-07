@@ -182,7 +182,7 @@ class Iccv1tokensBuyerInformationPersonalIdentification implements ArrayAccess
 
     /**
      * Sets type
-     * @param string $type The type of the identification
+     * @param string $type (Optional) The type of the identification
      * @return $this
      */
     public function setType($type)
@@ -203,7 +203,7 @@ class Iccv1tokensBuyerInformationPersonalIdentification implements ArrayAccess
 
     /**
      * Sets id
-     * @param string $id The value of the identification type
+     * @param string $id (Optional) The value of the identification type
      * @return $this
      */
     public function setId($id)
@@ -224,7 +224,7 @@ class Iccv1tokensBuyerInformationPersonalIdentification implements ArrayAccess
 
     /**
      * Sets issuedBy
-     * @param string $issuedBy The government agency that issued the driver's license or passport.  If `**type** = DRIVER_LICENSE`, this is the State or province where the customer's driver's license was issued.  If `**type** = PASSPORT`, this is the Issuing country for the cardholder's passport.
+     * @param string $issuedBy (Optional) The government agency that issued the driver's license or passport.  If `**type** = DRIVER_LICENSE`, this is the State or province where the customer's driver's license was issued.  If `**type** = PASSPORT`, this is the Issuing country for the cardholder's passport.
      * @return $this
      */
     public function setIssuedBy($issuedBy)

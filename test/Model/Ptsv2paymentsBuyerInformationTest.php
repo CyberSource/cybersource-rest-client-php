@@ -84,6 +84,13 @@ class Ptsv2paymentsBuyerInformationTest extends \PHPUnit\Framework\TestCase
     }
 
     /**
+     * Test attribute "customerAccountId"
+     */
+    public function testPropertyCustomerAccountId()
+    {
+    }
+
+    /**
      * Test attribute "dateOfBirth"
      */
     public function testPropertyDateOfBirth()
